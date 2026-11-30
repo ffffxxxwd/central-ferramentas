@@ -4,12 +4,13 @@ window.MODELOS_EMAIL = [
     nome: "Continuidade do processo de reembolso",
     assunto: "Continuidade do processo de reembolso",
     numeros: [
+      { whatsapp: "5562910237102", exibicao: "(62) 91023-7102" },
       { whatsapp: "5562910237230", exibicao: "(62) 91023-7230" }
     ],
     campos: [
       { chave: "nome",      rotulo: "Nome do cliente", padrao: "" },
-      { chave: "whatsapp",  rotulo: "Número WhatsApp (só dígitos, com DDD e DDI)", padrao: "5562910237230" },
-      { chave: "exibicao",  rotulo: "Número para exibir", padrao: "(62) 91023-7230" },
+      { chave: "whatsapp",  rotulo: "Número WhatsApp (só dígitos, com DDD e DDI)", padrao: "5562910237102" },
+      { chave: "exibicao",  rotulo: "Número para exibir", padrao: "(62) 91023-7102" },
       { chave: "textoBotao", rotulo: "Texto do botão", padrao: "CLIQUE AQUI PARA DAR CONTINUIDADE" },
       { chave: "mensagemPre", rotulo: "Mensagem pré-preenchida no WhatsApp", padrao: "Olá! Gostaria de dar continuidade ao meu processo de reembolso." }
     ],
@@ -42,13 +43,14 @@ window.MODELOS_EMAIL = [
     nome: "Distrato assinado — entrar em contato",
     assunto: "Recebemos seu termo de distrato assinado",
     numeros: [
+      { whatsapp: "5562910237102", exibicao: "(62) 91023-7102" },
       { whatsapp: "5562910237230", exibicao: "(62) 91023-7230" }
     ],
     campos: [
       { chave: "nome",       rotulo: "Nome do cliente", padrao: "" },
       { chave: "referencia", rotulo: "Empreendimento e cota (ajuda o cliente a reconhecer)", padrao: "" },
-      { chave: "whatsapp",   rotulo: "Número WhatsApp (só dígitos, com DDD e DDI)", padrao: "5562910237230" },
-      { chave: "exibicao",   rotulo: "Número para exibir", padrao: "(62) 91023-7230" },
+      { chave: "whatsapp",   rotulo: "Número WhatsApp (só dígitos, com DDD e DDI)", padrao: "5562910237102" },
+      { chave: "exibicao",   rotulo: "Número para exibir", padrao: "(62) 91023-7102" },
       { chave: "textoBotao", rotulo: "Texto do botão", padrao: "CLIQUE AQUI PARA FALAR COMIGO" },
       { chave: "mensagemPre", rotulo: "Mensagem que já vem digitada no WhatsApp dela (use {nome} e {referencia})",
         padrao: "Olá! O termo de distrato já foi assinado. Gostaria de dar continuidade ao processo de reembolso do contrato de {nome}{referencia}." }
