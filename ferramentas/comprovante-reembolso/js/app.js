@@ -173,6 +173,9 @@ $(document).ready(function() {
         destino = [banco, agencia && `Ag. ${agencia}`, conta && `C/C ${conta}`].filter(Boolean).join(' · ');
       } else if (forma === 'Estorno no cartão') {
         destino = 'Estorno na fatura do cartão de origem';
+      } else if (forma === 'Saldo congelado') {
+        // nao ha credito em conta: o valor fica retido como saldo do cliente
+        destino = 'Saldo congelado em nome do cliente';
       }
 
       Swal.fire({
