@@ -23422,5 +23422,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/494--contrato.pdf" }
     ]
+  },
+  {
+    id: 495,
+    nome: "Juliana da Silva Correa",
+    cpf: "392.387.278-05",
+    rg: "47350562 SSP/SP",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Empresária",
+    empresa: "WAM",
+    razaoSocial: "W50 Empreendimentos Imobiliários Ltda.",
+    cnpj: "33.770.634/0001-82",
+    empreendimento: "Búzios Fractional Resort",
+    bloco: "10",
+    apartamento: "10204",
+    andar: "",
+    cota: "12",
+    fracao: "1/52",
+    localizacao: "Armação dos Búzios/RJ",
+    valorTotal: "R$ 53.827,58",
+    valorPago: "R$ 4.100,00",
+    formaPagamentoEntrada: "Sem entrada. Intermediação de R$ 4.100,00 em 10x R$ 410,00 no cartão de crédito Cielo. O preço da cota é 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 558,10 em boleto a partir de 20/05/2027 — nenhum boleto venceu ainda.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-26",
+    telefone: "(11) 98238-0916",
+    email: "julianasilvacorreia1991@gmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Búzios Fractional Resort — Avenida Tucuns, 0, Hotel Residência, São José, Lote 01, Quadra H, Loteamento Nova Geribá, Tucuns, Armação dos Búzios/RJ. Bloco 10, unidade 10204, Cota 12. Matrícula 5.721, Ofício Único de Registro de Imóveis de Armação de Búzios/RJ. Memorial de incorporação R23-5.721. 2 semanas de uso por ano. Cota cabecel da unidade é a de número 26, da vendedora.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 26/11/2026, o 7º dia cai em 03/12/2026. É o caso mais folgado da base agora.\nO ARREPENDIMENTO DEVOLVE A INTERMEDIAÇÃO. O contrato retém a intermediação em distrato comum, mas abre exceção expressa: \"salvo na hipótese de comprovado exercício do Direito de Arrependimento, o valor dos Serviços de Intermediação será integralmente retido\". Exercido no prazo, os R$ 4.100,00 voltam. Fora do prazo, não voltam — é o padrão WAM, diferente dos contratos GAV das fichas 490 a 494.\nVALOR PAGO = R$ 4.100,00, a intermediação inteira. São 10x R$ 410,00 no cartão de crédito Cielo e, pela regra do cartão, entra o valor cheio. Como é cartão, a devolução é por ESTORNO.\nNADA MAIS FOI PAGO: o preço da cota é 5x R$ 50,00 em boleto a partir de 15/12/2026 e 96x R$ 558,10 em boleto a partir de 20/05/2027. Nenhum boleto venceu — o primeiro é só em dezembro. AVISAR PARA NÃO PAGAR se o cancelamento sair agora.\nELA NÃO CONHECEU O EMPREENDIMENTO. No quadro-resumo, a pergunta \"A parte ADQUIRENTE conheceu pessoalmente a Unidade Imobiliária e o Empreendimento?\" está marcada NÃO. Isso importa: o próprio item 6 condiciona o arrependimento a ter sido o contrato firmado em estande de vendas e fora da sede, e acrescenta que o adquirente perde o arrependimento \"se tiver conhecido o Empreendimento\". Como ela marcou que NÃO conheceu, esse argumento contra ela não existe. É o oposto do caso do Flávio (fichas 480/481), que declarou ter conhecido.\nEMPREENDIMENTO PRONTO DESDE 2010: habite-se 002/2010, de 13/03/2010 — dezesseis anos antes da compra. E o contrato diz expressamente que é SEM PATRIMÔNIO DE AFETAÇÃO. As duas coisas juntas esvaziam a tese de que o dinheiro está preso em obra.\nIntermediadora: WAM Comercialização S.A., CNPJ 17.919.649/0001-03. Vendedora: W50 Empreendimentos Imobiliários Ltda., CNPJ 33.770.634/0001-82, Goiânia/GO — a mesma das outras fichas de Búzios Fractional da base.\nO E-MAIL NÃO BATE COM O NOME: o contrato traz julianasilvacorreia1991@gmail.com, com CORREIA, mas ela é CORREA no nome e no CPF. Pode ser só erro de digitação dela, mas confirmar antes de mandar qualquer coisa.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento 061A1PTCIR-QT8BZ85-CAQWM95XEMVJVK-PH0IL) e a página de assinaturas em branco, sem o relatório com data, hora e IP. A data de 26/11/2026 saiu do quadro-resumo, não de um certificado. PEDIR O PDF ASSINADO do GSign para fixar a data com segurança — mesmo problema da Suzana, ficha 476.\nTestemunhas do contrato: Nelson Augusto da Costa e Alan Guilherme Guimarães (CPF 416.740.568-77).\nReajuste pelo IGP-M mais juros de 0,5% ao mês. Solteira, nascida em 16/03/1991, empresária. O contrato não traz o endereço residencial dela.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/495--contrato.pdf" }
+    ]
   }
 ];
