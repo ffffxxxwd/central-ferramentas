@@ -23638,5 +23638,43 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/500--contrato.pdf" }
     ]
+  },
+  {
+    id: 501,
+    nome: "Daniele Cristina Tavares dos Santos",
+    cpf: "099.697.116-52",
+    rg: "MG16524111 SSP/MG",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Administradora",
+    empresa: "WAM",
+    razaoSocial: "W-20 Empreendimentos Imobiliários Ltda",
+    cnpj: "30.123.187/0001-81",
+    empreendimento: "Ondas Praia Resort",
+    bloco: "A",
+    apartamento: "A148",
+    andar: "",
+    cota: "06",
+    fracao: "1/52",
+    localizacao: "Porto Seguro/BA",
+    valorTotal: "R$ 62.663,17",
+    valorPago: "R$ 765,00",
+    formaPagamentoEntrada: "Sem entrada. Intermediação de R$ 7.650,00 em 1x R$ 765,00 no cartão de débito (pago em 25/11/2026, comprovante Nubank anexado) + 11x R$ 625,90 em boleto (cobrança W Palmerston, nenhum vencido). O preço da cota é 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 650,14 a partir de 15/06/2027.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-25",
+    telefone: "(31) 98545-0647",
+    email: "danieletavares.2011@hotmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Ondas Praia Resort — Avenida Beira Mar (BR 367), desmembramento da Praia do Mutá, Porto Seguro/BA. Bloco A, unidade A148, Cota 06. Matrícula 38.236, memorial R2-38.236. Incorporação sob patrimônio de afetação.\nARREPENDIMENTO JÁ EXERCIDO, E DENTRO DO PRAZO. Contrato assinado em 25/11/2026, o 7º dia cai em 02/12/2026, e a notificação extrajudicial é de 27/11/2026 — dois dias depois da assinatura, com cinco dias de folga. Não é distrato por desistência, é exercício tempestivo do direito de arrependimento, e a notificação diz isso com todas as letras.\nA NOTIFICAÇÃO ESTÁ BEM FEITA e já está anexada aqui. Foi endereçada à vendedora W-20, com cópia à WAM Comercialização, e se apoia no artigo 67-A, §§ 10 e 11, da Lei 4.591/1964. Registra que a venda foi feita em estande da WAM fora do resort e fora da sede da incorporadora, e que o quadro-resumo marca que ela NÃO conheceu pessoalmente a unidade — os dois fatos que sustentam o arrependimento. Pede o cancelamento integral, a restituição dos R$ 765,00 e de qualquer outro valor inclusive a corretagem, sem retenção nem multa, o cancelamento das parcelas futuras e dos débitos autorizados, confirmação por escrito e o prazo da devolução.\nVALOR PAGO = R$ 765,00, a primeira parcela da intermediação, no cartão de débito. Comprovante Nubank anexado: 25/11/2026 às 14:39, estabelecimento WAM BRASIL NEGOCIOS, NSU 451838, ID da transação 6b071d67-86bd-4ab4-a3a3-6db0e05b24f5. Cartão de débito é cartão, então a devolução é por ESTORNO.\nQUEM PAGOU NÃO FOI ELA. O comprovante traz como titular do cartão GUSTAVO HENRIQUE REIS, CPF ***.429.676-**, cartão Nubank final 9611. O CPF dela é 099.697.116-52, que mascarado seria ***.697.116-** — é outra pessoa. Isso tem três consequências práticas: (a) o estorno volta para o cartão do Gustavo, não para a conta dela; (b) a notificação pede \"a restituição integral dos R$ 765,00 já pagos por cartão de débito\" sem dizer que o cartão é de terceiro, e a empresa pode usar isso para empurrar com a barriga; (c) se a devolução acabar saindo por PIX em vez de estorno, definir desde já para a chave de quem ela vai — dela ou dele. DESCOBRIR QUEM É O GUSTAVO e se ele autoriza receber de volta. Mesmo padrão de pagador terceiro das fichas 452, 454, 459, 460, 474 e 488.\nNADA ALÉM DOS R$ 765,00 FOI PAGO. A intermediação é de R$ 7.650,00 em 1x R$ 765,00 no débito mais 11x R$ 625,90 em boleto, cobrança da W Palmerston — a mesma que cobra o Flávio (fichas 480/481) e a Valquíria (479). O preço da cota é 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 650,14 a partir de 15/06/2027. Nenhum boleto venceu. AVISAR PARA NÃO PAGAR NADA enquanto o cancelamento não for confirmado.\nO TOTAL EM JOGO É R$ 70.313,17 nominais, somando a cota e a intermediação, como a própria notificação aponta. Exercido o arrependimento no prazo, o contrato manda devolver tudo, inclusive a intermediação — a retenção da corretagem só vale \"salvo na hipótese de comprovado exercício do Direito de Arrependimento\".\nA CNH DELA VEIO NO MESMO ZIP MAS NÃO FOI GUARDADA AQUI DE PROPÓSITO: a pasta contratos-pdf é publicada no GitHub Pages e fica acessível por URL. Documento de identidade com foto e assinatura não deve ir para lá. O arquivo continua com o escritório; se precisar anexar, guardar fora da pasta publicada.\nVendedora: W-20 Empreendimentos Imobiliários Ltda, CNPJ 30.123.187/0001-81, Av. Deputado Jamel Cecílio 2690, Edifício Metropolitan, Goiânia/GO — o mesmo endereço das outras vendedoras do grupo. Intermediadora: WAM Comercialização S.A., CNPJ 17.919.649/0001-03.\nPRÓXIMO PASSO: confirmar o recebimento da notificação pela W-20 e pela WAM, exigir resposta por escrito com o prazo da devolução, e em paralelo pedir o cancelamento das parcelas futuras e dos boletos antes de 15/12.\nSolteira, administradora, nascida em 08/10/1994.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/501--contrato.pdf" },
+      { titulo: "Notificação de arrependimento (27/11/2026)", arquivo: "contratos-pdf/501--notificacao-arrependimento.pdf" },
+      { titulo: "Comprovante do pagamento de R$ 765,00", arquivo: "contratos-pdf/501--comprovante-765.jpeg" }
+    ]
   }
 ];
