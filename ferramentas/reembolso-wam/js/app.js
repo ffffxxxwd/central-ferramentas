@@ -44,6 +44,7 @@ $(document).ready(function() {
   const AVISO_PROCESSAMENTO = 'O reembolso está <strong>em processamento</strong>. O valor <strong>será creditado</strong> na forma selecionada assim que o processamento for concluído.';
   const AVISO_ANALISE = 'A solicitação está <strong>em análise</strong>. Após a aprovação, o valor <strong>será creditado</strong> na forma selecionada.';
   const AVISO_PENDENTE = 'A solicitação está <strong>pendente</strong> de processamento. O valor <strong>será creditado</strong> após a confirmação.';
+  const AVISO_CONGELADO = 'O valor permanece <strong>congelado</strong> em nome do cliente e <strong>não foi creditado</strong>. O saldo fica retido até a definição da destinação.';
   const AVISO_NEGADO = 'Reembolso <strong>não aprovado</strong> por <strong>falha técnica no sistema de pagamentos</strong>. Não foi possível concluir o processamento, portanto <strong>nenhum valor será creditado</strong>.';
   const AVISO_CANCELADO = 'Esta solicitação de reembolso foi <strong>cancelada</strong> e <strong>nenhum valor será creditado</strong>. Se necessário, gere uma nova solicitação.';
 
@@ -51,7 +52,8 @@ $(document).ready(function() {
   const ICONES = {
     check:   '<polyline points="4 12 10 18 20 6" stroke-linecap="round" stroke-linejoin="round"></polyline>',
     x:       '<line x1="7" y1="7" x2="17" y2="17" stroke-linecap="round"></line><line x1="17" y1="7" x2="7" y2="17" stroke-linecap="round"></line>',
-    relogio: '<circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14" stroke-linecap="round" stroke-linejoin="round"></polyline>'
+    relogio: '<circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14" stroke-linecap="round" stroke-linejoin="round"></polyline>',
+    cadeado: '<rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke-linecap="round"></path>'
   };
 
   const STATUS_CFG = {
@@ -59,6 +61,7 @@ $(document).ready(function() {
     'Aprovado':         { fg: '#0b7a33', bg: '#e6f4ea', icone: 'check',   titulo: 'Reembolso aprovado',         aviso: AVISO_OK },
     'Concluído':        { fg: '#0b7a33', bg: '#e6f4ea', icone: 'check',   titulo: 'Reembolso concluído',        aviso: AVISO_OK },
     'Estornado':        { fg: '#0b7a33', bg: '#e6f4ea', icone: 'check',   titulo: 'Reembolso estornado',        aviso: AVISO_OK },
+    'Saldo congelado':  { fg: '#0e7490', bg: '#e3f2f7', icone: 'cadeado', titulo: 'Saldo congelado',            aviso: AVISO_CONGELADO },
     'Em processamento': { fg: '#0d5bbf', bg: '#e7f0fb', icone: 'relogio', titulo: 'Reembolso em processamento', aviso: AVISO_PROCESSAMENTO },
     'Em análise':       { fg: '#a9720a', bg: '#fdf3e0', icone: 'relogio', titulo: 'Reembolso em análise',       aviso: AVISO_ANALISE },
     'Pendente':         { fg: '#a9720a', bg: '#fdf3e0', icone: 'relogio', titulo: 'Reembolso pendente',         aviso: AVISO_PENDENTE },

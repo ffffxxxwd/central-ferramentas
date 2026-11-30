@@ -43,7 +43,8 @@ $(document).ready(function() {
   const ICONES = {
     check:   '<polyline points="4 12 10 18 20 6" stroke-linecap="round" stroke-linejoin="round"></polyline>',
     x:       '<line x1="7" y1="7" x2="17" y2="17" stroke-linecap="round"></line><line x1="17" y1="7" x2="7" y2="17" stroke-linecap="round"></line>',
-    relogio: '<circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14" stroke-linecap="round" stroke-linejoin="round"></polyline>'
+    relogio: '<circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14" stroke-linecap="round" stroke-linejoin="round"></polyline>',
+    cadeado: '<rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke-linecap="round"></path>'
   };
 
   const VERDE = '#1a8a3f';
@@ -53,6 +54,7 @@ $(document).ready(function() {
     'Aprovado':         { fg: '#0B306B', bg: '#e8eef6', icone: 'check',   origem: 'Solicitação aprovada pelo setor financeiro.', fluxo: 'Crédito Aprovado',                    fluxoIcone: 'check',   fluxoFg: VERDE,     rodape: 'O valor será creditado em breve.' },
     'Concluído':        { fg: '#0B306B', bg: '#e8eef6', icone: 'check',   origem: 'Processamento finalizado.',                   fluxo: 'Reembolso Concluído',                 fluxoIcone: 'check',   fluxoFg: VERDE,     rodape: 'O valor foi creditado na forma selecionada.' },
     'Estornado':        { fg: '#0B306B', bg: '#e8eef6', icone: 'check',   origem: 'Estorno processado com sucesso.',             fluxo: 'Estorno Finalizado',                  fluxoIcone: 'check',   fluxoFg: VERDE,     rodape: 'O valor foi estornado na forma original.' },
+    'Saldo congelado':  { fg: '#0e7490', bg: '#e3f2f7', icone: 'cadeado', origem: 'Valor retido como saldo do cliente.',          fluxo: 'Saldo Congelado',                     fluxoIcone: 'cadeado', fluxoFg: '#0e7490', rodape: 'O valor permanece congelado e não foi creditado.' },
     'Em processamento': { fg: '#0d5bbf', bg: '#e7f0fb', icone: 'relogio', origem: 'Solicitação recebida pelo sistema.',          fluxo: 'Processamento em Andamento',          fluxoIcone: 'relogio', fluxoFg: '#0d5bbf', rodape: 'Aguardando conclusão do processamento.' },
     'Em análise':       { fg: '#a9720a', bg: '#fdf3e0', icone: 'relogio', origem: 'Solicitação em análise pelo setor financeiro.', fluxo: 'Análise Financeira',                fluxoIcone: 'relogio', fluxoFg: '#a9720a', rodape: 'Aguardando parecer do setor financeiro.' },
     'Pendente':         { fg: '#a9720a', bg: '#fdf3e0', icone: 'relogio', origem: 'Solicitação pendente de processamento.',      fluxo: 'Processamento Pendente',              fluxoIcone: 'relogio', fluxoFg: '#a9720a', rodape: 'Aguardando início do processamento.' },
