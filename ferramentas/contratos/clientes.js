@@ -23748,5 +23748,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/503--contrato.pdf" }
     ]
+  },
+  {
+    id: 504,
+    nome: "Maria das Graças Sousa Nery",
+    cpf: "795.739.321-72",
+    rg: "1533429 SESP/DF",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Diarista",
+    empresa: "WAM",
+    razaoSocial: "NG20 Empreendimentos Imobiliários S/A",
+    cnpj: "19.829.219/0001-26",
+    empreendimento: "Praias do Lago Eco Resort",
+    bloco: "D",
+    apartamento: "201",
+    andar: "",
+    cota: "26",
+    fracao: "1/52",
+    localizacao: "Caldas Novas/GO",
+    valorTotal: "R$ 35.071,08",
+    valorPago: "R$ 3.960,00",
+    formaPagamentoEntrada: "Sem entrada. Intermediação de R$ 3.960,00 em 6x R$ 660,00 no cartão de crédito Cielo. O preço da cota é 4x R$ 50,00 em boleto a partir de 10/11/2026 — 1 já venceu, quitação não confirmada — mais 84x R$ 415,13 em boleto a partir de 20/03/2027, nenhuma vencida.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-10-11",
+    telefone: "(61) 98430-7749",
+    email: "Gracagodriguis@hotmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Praias do Lago Eco Resort, Caldas Novas/GO. Bloco D, unidade 201, Cota 26. 2 semanas de uso por ano. É a 32ª ficha de Praias do Lago na base.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 11/10/2026, em Caldas Novas, e o 7º dia venceu em 18/10/2026, há mais de um mês. É distrato comum.\nVALOR PAGO = R$ 3.960,00, a intermediação inteira. São 6x R$ 660,00 no cartão de crédito Cielo e, pela regra do cartão, entra o valor cheio.\nA JANELA DO ESTORNO AINDA ESTÁ ABERTA, e com folga. O contrato é de 11/10/2026, então o chargeback junto à bandeira, de uns 90 dias, vai até por volta de 09/01/2027, e o estorno pedido pelo lojista, de uns 180 dias, até perto de 09/04/2027. Diferente da Tatiane (ficha 500), aqui dá tempo dos dois caminhos — vale acionar o banco em paralelo ao pedido à WAM.\nCOMO SÃO 6 PARCELAS, HÁ COBRANÇAS FUTURAS NO CARTÃO. Começando em outubro ou novembro de 2026, as últimas caem por volta de março ou abril de 2027. Confirmar quantas já entraram na fatura: as que ainda não caíram podem ser canceladas em vez de estornadas, o que é mais rápido e reduz o valor a devolver.\n1 BOLETO DE R$ 50,00 JÁ VENCEU, quitação não confirmada: o primeiro dos 4, em 10/11/2026. Os outros três vencem em dezembro, janeiro e fevereiro. Se ela tiver pago, o valor sobe para R$ 4.010,00.\nO GROSSO DA COTA SÓ COMEÇA EM 20/03/2027: são 84 parcelas de R$ 415,13 em boleto. Nenhuma vencida. AVISAR PARA NÃO PAGAR enquanto o cancelamento não sair.\nATENÇÃO: ELA DECLAROU QUE CONHECEU O EMPREENDIMENTO. No quadro-resumo, a pergunta \"A parte ADQUIRENTE conheceu pessoalmente a Unidade Imobiliária e o Empreendimento?\" está marcada SIM. Isso é o oposto da Juliana (495), da Tatiane (500) e da Rosangela (502/503), e tira um argumento — mas como o prazo de arrependimento já tinha vencido de qualquer forma, não muda o desfecho deste caso.\nELA É DIARISTA. O contrato soma R$ 39.031,08 entre cota e intermediação, com 84 parcelas de R$ 415,13 a partir de 2027. Vale levantar a capacidade de pagamento na hora de negociar — é argumento de desproporção, e o perfil dela pesa.\nO EMPREENDIMENTO ESTÁ PRONTO DESDE 2020: habite-se 2020001124, de 20/11/2020, seis anos antes da compra. Não há obra a proteger, o que esvazia a lógica do patrimônio de afetação.\nCUIDADO COM A DEDUÇÃO DE FRUIÇÃO: a cláusula 5 prevê descontar 0,5% do valor atualizado do contrato por mês decorrido após o habite-se. Como o habite-se é de 2020, eles podem tentar contar desde então, o que seria absurdo — o contrato dela é de outubro de 2026. Se insistirem, a contagem só pode correr da assinatura, e fruição pressupõe uso efetivo, que precisa ser provado por eles.\nVendedora: NG20 Empreendimentos Imobiliários S/A, CNPJ 19.829.219/0001-26. Intermediadora: WAM Comercialização S.A., CNPJ 17.919.649/0001-03.\nO E-MAIL PARECE TER ERRO DE DIGITAÇÃO: consta Gracagodriguis@hotmail.com. Pelo nome dela, o provável seria algo como \"gracarodrigues\". Confirmar o endereço antes de mandar qualquer coisa.\nSolteira, diarista, nascida em 01/04/1973. O contrato não traz o endereço residencial dela.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/504--contrato.pdf" }
+    ]
   }
 ];
