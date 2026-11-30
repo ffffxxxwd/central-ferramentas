@@ -23602,5 +23602,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/499--contrato.pdf" }
     ]
+  },
+  {
+    id: 500,
+    nome: "Tatiane Goncalves Mazzuco",
+    cpf: "388.070.128-80",
+    rg: "49504122 SSP/SP",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Policial Militar",
+    empresa: "WAM",
+    razaoSocial: "S.P.E. Mirante Investimento Imobiliários S/A",
+    cnpj: "18.622.215/0001-00",
+    empreendimento: "Kawana Residence",
+    bloco: "02",
+    apartamento: "508",
+    andar: "",
+    cota: "O/B",
+    fracao: "1/52",
+    localizacao: "Caldas Novas/GO",
+    valorTotal: "R$ 44.824,92",
+    valorPago: "R$ 3.350,00",
+    formaPagamentoEntrada: "Sem entrada. Intermediação de R$ 3.350,00 em 7x R$ 478,57 no cartão VISA crédito. O preço da cota é 3x R$ 50,00 em boleto a partir de 15/09/2026 — as 3 já venceram, quitação não confirmada — mais 84x R$ 531,84 em boleto a partir de 10/12/2026, nenhuma vencida.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-08-24",
+    telefone: "(11) 93336-0827",
+    email: "tatigsy@hotmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Kawana Residence — Avenida Caminho do Lago, Gleba 2, Fazenda Santo Antônio, Caldas Novas/GO. Bloco 02, unidade 508, Cota O/B. 2 semanas de uso por ano. É a 16ª ficha de Kawana na base.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 24/08/2026, em Caldas Novas, e o 7º dia venceu em 31/08/2026. É distrato comum.\nVALOR PAGO = R$ 3.350,00, a intermediação inteira. São 7x R$ 478,57 no cartão VISA crédito e, pela regra do cartão, entra o valor cheio.\nATENÇÃO À JANELA DO ESTORNO. O contrato é de 24/08/2026, então o prazo de chargeback junto à bandeira, de uns 90 dias, VENCEU por volta de 22/11/2026. O que ainda está aberto é o estorno pedido pelo lojista, que costuma ir até uns 180 dias — isto é, até perto de 20/02/2027. Na prática: o pedido tem que ir para a WAM e para a adquirente como estorno do lojista, NÃO adianta ela abrir contestação no banco, que vai ser negada por prazo. Se o caso arrastar além de fevereiro, trocar a forma para Estorno PIX, como foi feito na Valquíria (ficha 479).\nCOMO SÃO 7 PARCELAS, AINDA HÁ COBRANÇAS FUTURAS NO CARTÃO. Começando em agosto ou setembro de 2026, as últimas caem por volta de fevereiro ou março de 2027. Confirmar quantas já foram lançadas na fatura: as que ainda não caíram podem ser simplesmente canceladas, em vez de estornadas, o que é mais rápido.\nOS 3 BOLETOS DE R$ 50,00 JÁ VENCERAM, quitação não confirmada: 15/09, 15/10 e 15/11 de 2026, somando R$ 150,00. Se ela tiver pago, o valor sobe para R$ 3.500,00. PERGUNTAR A ELA ou pedir o extrato de cota.\nO GROSSO DA COTA AINDA NÃO COMEÇOU: são 84 parcelas de R$ 531,84 em boleto, a primeira só em 10/12/2026. Se o cancelamento sair nas próximas semanas ela não paga nenhuma. AVISAR PARA NÃO PAGAR.\nELA NÃO CONHECEU O EMPREENDIMENTO: no quadro-resumo, a pergunta \"A parte ADQUIRENTE conheceu pessoalmente a Unidade Imobiliária e o Empreendimento?\" está marcada NÃO. Mesmo caso da Juliana (ficha 495), e o oposto do Flávio (480/481).\nOBRA LONGE: o habite-se está previsto para 31/12/2027. Ela comprou em 2026 um imóvel para o fim de 2027, e a cláusula v só dá a posse depois do habite-se e de um percentual pago. Nenhuma possibilidade de fruição até lá, o que derruba qualquer tentativa de descontar valor por período disponibilizado.\nELA É POLICIAL MILITAR, o que o card sinaliza sozinho. Vale o cuidado de sempre: abordagem formal e por escrito.\nVendedora: S.P.E. Mirante Investimento Imobiliários S/A, CNPJ 18.622.215/0001-00. Intermediadora: WAM Comercialização S.A., CNPJ 17.919.649/0001-03.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento 9JCA4GN3SG-F1MT8S7-JHMJGRQXSC375M-Z05K0), sem o relatório com data, hora e IP. A data de 24/08/2026 saiu do quadro-resumo. Como o contrato já está fora do prazo de qualquer jeito, isso aqui não muda o desfecho — diferente da Juliana (495), onde a data decide tudo.\nO nome do arquivo recebido terminava em \"-1-1\", sinal de reenvio, mas conferi: a proposta 312339 não existia na base e o CPF dela também não. Não é duplicata.\nSolteira, nascida em 10/04/1990. O contrato não traz o endereço residencial dela.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/500--contrato.pdf" }
+    ]
   }
 ];
