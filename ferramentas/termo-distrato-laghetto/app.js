@@ -345,7 +345,7 @@
             '<div class="doc-opcao" id="op_reemb"><span>( <b class="mark" id="ck_reemb">\u00a0</b> ) Reembolso</span><span>R$ <span id="val_reemb">XXXX,00</span></span></div>' +
             '<div class="doc-opcao" id="op_cheque"><span>( <b class="mark" id="ck_cheque">\u00a0</b> ) Cheque</span><span>R$ <span id="val_cheque">XXXX,00</span></span></div>' +
           '</div>' +
-          '<p class="doc-p doc-p--bold">GVP Participações e Investimentos Ltda. compromete-se ainda a efetuar ' +
+          '<p class="doc-p doc-p--bold">Laghetto Hotéis LTDA compromete-se ainda a efetuar ' +
             '<span id="pv_meio">a devolução por transferência bancária</span> no valor de R$ <span id="pv_valor">0,00</span> ' +
             '(<span id="pv_extenso">zero real</span>) referente ao sinal de proposta.</p>' +
           clausulasHTML +

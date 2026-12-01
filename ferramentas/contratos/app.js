@@ -245,7 +245,7 @@
     },
     LAGHETTO: {
       rotulo: "Laghetto", classe: "laghetto",
-      pagadora: "GVP Participações e Investimentos Ltda.",
+      pagadora: "Laghetto Hotéis LTDA",
       logo: "images/logo-laghetto.png",
       pasta: "termo-distrato-laghetto", chave: "termo-distrato-laghetto-v1",
       comprovante: "comprovante-reembolso-laghetto", whatsapp: ""
