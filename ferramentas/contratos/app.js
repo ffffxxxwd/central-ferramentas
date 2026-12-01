@@ -267,7 +267,7 @@
     ["id", "nome", "cpf", "rg", "nacionalidade", "estadoCivil", "empreendimento", "bloco",
      "apartamento", "andar", "cota", "fracao", "localizacao", "empresa", "razaoSocial", "cnpj",
      "formaPagamentoEntrada", "formaReembolso", "dataAssinatura", "telefone", "email", "endereco",
-     "pix", "clausulaExtra", "assinaturaEmpresa", "observacoes", "notaEnvio", "profissao"].forEach(function (k) {
+     "pix", "clausulaExtra", "assinaturaEmpresa", "referenciaValor", "observacoes", "notaEnvio", "profissao"].forEach(function (k) {
       o[k] = txt(c[k]);
     });
     ["valorPago", "valorTotal", "corretagem", "sinal", "valorReembolso"].forEach(function (k) { o[k] = c[k]; });
@@ -1050,7 +1050,8 @@
     ["endereco", "Endereço do cliente (rua, nº, bairro, cidade/UF, CEP)", "full"],
     ["valorReembolso", "Valor a devolver no distrato (só se for diferente do valor pago)", "full"],
     ["pix", "Chave PIX para reembolso", "full"], ["clausulaExtra", "Cláusula extra — entra no distrato logo abaixo do valor", "full"],
-    ["assinaturaEmpresa", "Assinatura da empresa no distrato — escreva a razão social de quem assina (vazio = só o cliente assina)", "full"]
+    ["assinaturaEmpresa", "Assinatura da empresa no distrato — escreva a razão social de quem assina (vazio = só o cliente assina)", "full"],
+    ["referenciaValor", "A que o valor se refere no distrato (vazio = \"referente ao sinal de proposta\")", "full"]
   ];
 
   function pegar(o, caminho) {
@@ -1428,6 +1429,7 @@
       valorReembolso: "",
       clausulaExtra: "",
       assinaturaEmpresa: "",
+      referenciaValor: "",
       parcelas: d.parcelas || [],
       observacoes: ""
     };
@@ -2163,7 +2165,7 @@
         parcelas: c.parcelas, arquivos: c.arquivos,
         formaPagamentoEntrada: c.formaPagamentoEntrada, formaReembolso: c.formaReembolso, dataAssinatura: c.dataAssinatura, telefone: c.telefone, email: c.email,
         endereco: c.endereco, profissao: c.profissao, valorReembolso: c.valorReembolso,
-        pix: c.pix, clausulaExtra: c.clausulaExtra, assinaturaEmpresa: c.assinaturaEmpresa, observacoes: c.observacoes
+        pix: c.pix, clausulaExtra: c.clausulaExtra, assinaturaEmpresa: c.assinaturaEmpresa, referenciaValor: c.referenciaValor, observacoes: c.observacoes
       };
     });
     var codigo = "window.CLIENTES = " + JSON.stringify(l, null, 2) + ";\n";
@@ -2194,7 +2196,7 @@
 '<div class="doc-opcao" id="op_reemb"><span>( <b class="mark" id="ck_reemb">X</b> ) Reembolso</span><span>R$ <span id="val_reemb">1.000,00</span></span></div>' +
 '<div class="doc-opcao" id="op_cheque"><span>( <b class="mark" id="ck_cheque">&nbsp;</b> ) Cheque</span><span>R$ <span id="val_cheque">XXXX,00</span></span></div>' +
 '</div>' +
-'<p class="doc-p doc-p--bold">' + pagadora + ' compromete-se ainda a efetuar <span id="pv_meio">a devolução por transferência bancária</span><span id="pv_rotvalor"> no valor de R$ </span><span id="pv_valor">1.000,00</span> (<span id="pv_extenso">mil reais</span>) referente ao sinal de proposta.</p>' +
+'<p class="doc-p doc-p--bold">' + pagadora + ' compromete-se ainda a efetuar <span id="pv_meio">a devolução por transferência bancária</span><span id="pv_rotvalor"> no valor de R$ </span><span id="pv_valor">1.000,00</span> (<span id="pv_extenso">mil reais</span>) <span id="pv_refvalor">referente ao sinal de proposta</span>.</p>' +
 '<p class="doc-p" id="linhaCobrancas" hidden><strong>Comprometemos também em efetuar o cancelamento de quaisquer cobranças futuras referente as parcelas firmadas em contrato.</strong></p>' +
 '<p class="doc-p">Sendo essa a expressão final de minha vontade assino o presente distrato em 02 (duas) vias de igual teor, em conjunto, e com a concordância da empresa, razão pela qual as partes conferem entre si ampla, plena e irrevogável quitação, declarando-se livres e desimpedidas de qualquer obrigação em razão do aqui acordado.</p>' +
 '<p class="doc-p" id="pv_data">__/__/____.</p>' +
@@ -2376,6 +2378,7 @@
       f_empresa: c.razaoSocial,
       f_cnpj: c.cnpj,
       f_assEmpresa: c.assinaturaEmpresa || "",
+      f_refvalor: c.referenciaValor || "",
       f_forma: forma,
       f_valor: valorStr,
       f_extenso: extenso,
@@ -2518,6 +2521,7 @@
       f_empresa: c.razaoSocial,
       f_cnpj: c.cnpj,
       f_assEmpresa: c.assinaturaEmpresa || "",
+      f_refvalor: c.referenciaValor || "",
       f_forma: forma,
       f_valor: valorStr,
       f_extenso: extenso,
@@ -2643,6 +2647,11 @@
     set("pv_data", dataBR(hojeISO()) + ".");
 
     var spanConj = box.querySelector("#pv_conjuge");
+    /* A que o valor se refere. O modelo nasceu dizendo "referente ao sinal
+       de proposta", o que é falso em toda ficha onde o cliente pagou
+       parcelas além do sinal. A ficha pode sobrescrever a frase. */
+    if (txt(f.f_refvalor)) set("pv_refvalor", txt(f.f_refvalor));
+
     /* Assinatura da empresa: só sai quando a ficha diz QUEM assina.
        Distrato é bilateral, mas o modelo nasceu só com o cliente — então
        isso entra ficha a ficha, quando pedido, e não em todo documento. */

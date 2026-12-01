@@ -335,6 +335,11 @@
       /* As cláusulas extras da ficha ficam logo abaixo do parágrafo do valor,
          dentro desta área. Como aqui ela é reescrita inteira, sem guardá-las
          antes elas sumiam do documento a cada geração. */
+      /* mesma armadilha das cláusulas: o innerHTML abaixo recria o
+         parágrafo do valor, então a frase do "referente a" precisa ser
+         guardada antes, senão volta sempre ao padrão do sinal. */
+      var refAntes = area.querySelector('[id="pv_refvalor"]');
+      refAntes = refAntes ? refAntes.textContent : "";
       var clausulasHTML = "";
       Array.prototype.forEach.call(area.querySelectorAll('[id^="pv_clausula"]'), function (el) {
         clausulasHTML += el.outerHTML;
@@ -347,10 +352,11 @@
           '</div>' +
           '<p class="doc-p doc-p--bold">Laghetto Hotéis LTDA compromete-se ainda a efetuar ' +
             '<span id="pv_meio">a devolução por transferência bancária</span> no valor de R$ <span id="pv_valor">0,00</span> ' +
-            '(<span id="pv_extenso">zero real</span>) referente ao sinal de proposta.</p>' +
+            '(<span id="pv_extenso">zero real</span>) <span id="pv_refvalor">referente ao sinal de proposta</span>.</p>' +
           clausulasHTML +
           '<p class="doc-p" id="linhaCobrancas" hidden><strong>Comprometemos também em efetuar o cancelamento de quaisquer cobranças futuras ' +
             'referente as parcelas firmadas em contrato.</strong></p>';
+      if (refAntes) { var elRef = area.querySelector('[id="pv_refvalor"]'); if (elRef) elRef.textContent = refAntes; }
       area.id = "areaReembolso";
       setTxt("pv_valor", valorStr || "0,00");
       setTxt("pv_extenso", texto($("f_extenso").value, "\u2014"));
