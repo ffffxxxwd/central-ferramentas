@@ -23820,5 +23820,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/505--contrato.pdf" }
     ]
+  },
+  {
+    id: 506,
+    nome: "Alexsandro Moreira Rodrigues",
+    cpf: "048.237.253-28",
+    rg: "2007007027069 SSP/CE",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Empresário",
+    empresa: "Laghetto",
+    razaoSocial: "Golden Laghetto Empreendimentos Imobiliários SPE Ltda",
+    cnpj: "23.585.934/0001-38",
+    empreendimento: "Golden Gramado Resort Laghetto",
+    bloco: "D",
+    apartamento: "346",
+    andar: "",
+    cota: "21",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 70.550,00",
+    valorPago: "R$ 2.000,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 12.450,00 de forma mista: 1x R$ 2.000,00 no cartão de débito + 9x R$ 607,77 e 8x R$ 622,50 em boleto (R$ 10.449,93, primeiro vencimento não informado no contrato). O preço da cota é 112x R$ 629,91 a partir de 10/01/2028, nenhuma vencida.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-07-15",
+    telefone: "(85) 99682-0566",
+    email: "alexsandro.rro@gmail.com",
+    endereco: "Avenida Brasília, 279, Centro, Eusébio/CE, CEP 61760-400",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Golden Gramado Resort Laghetto — RS-235, KM 31, local denominado Carazal, zona urbana de Gramado/RS. Contrato 22-D346/21, Bloco D, apartamento 346, Cota 21. Matrícula 32.785 e registro de incorporação R-2/32.785, Livro 2, Cartório de Registro de Imóveis da Comarca de Gramado/RS. Regime de patrimônio de afetação. Área privativa 45,7012 m², comum 53,7241 m², total 99,4253 m². Fração ideal 0,00284.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 15/07/2026, em Gramado, e o 7º dia venceu em 22/07/2026, há mais de quatro meses. É distrato comum. Vale lembrar que o preâmbulo renuncia ao arrependimento do art. 420 do Código Civil mas ressalva o art. 49 do CDC — só que o prazo do CDC também já passou.\nA CORRETAGEM AQUI É ABSURDA: R$ 12.450,00 sobre um preço de R$ 70.550,00, ou 17,6% do valor da cota. Nas outras fichas da base a intermediação fica entre R$ 1.995,00 e R$ 7.650,00, quase sempre abaixo de 10%. É o maior percentual que já vi aqui e é argumento forte de desproporção na negociação.\nVALOR PAGO = R$ 2.000,00, só a parcela do cartão de débito. A corretagem de R$ 12.450,00 é mista: 1x R$ 2.000,00 no cartão de débito mais 9x R$ 607,77 e 8x R$ 622,50 em boleto, somando R$ 10.449,93. Cartão de débito é cartão, então entra pelo valor cheio da cobrança; boleto só pelo que foi quitado.\nPEDIR O EXTRATO — OS BOLETOS DA CORRETAGEM PODEM TER SIDO PAGOS. O contrato NÃO informa a data do primeiro vencimento dos 17 boletos, mas o reajuste do contrato corre desde 15/07/2026, então é provável que já tenham começado a vencer. Se ele vinha pagando desde julho, o valor pago pode ser muito maior que R$ 2.000,00 — cada boleto é de R$ 607,77. Este é o número mais frágil da ficha.\nA JANELA DO CHARGEBACK JÁ FECHOU. O pagamento foi em 15/07/2026, então o prazo de contestação junto à bandeira, de uns 90 dias, venceu por volta de 13/10/2026. O que resta é o estorno pedido pelo lojista, que vai até uns 180 dias, isto é, até perto de 11/01/2027. Deixei a forma como Estorno Cartão porque o instrumento foi cartão, mas na prática pode ser melhor devolver por PIX, como foi decidido na Tatiane (ficha 500) — e aí o campo precisa virar Estorno PIX e a chave PIX dela ser preenchida. DECIDIR ANTES DE GERAR O DISTRATO.\nA COTA NÃO COMEÇA A SER PAGA ANTES DE 2028: são 112 parcelas mensais reajustáveis de R$ 629,91 a partir de 10/01/2028, terminando por volta de 10/03/2037. Nenhuma venceu nem vai vencer tão cedo. Ou seja, de todo o contrato de R$ 83.000,00 entre cota e corretagem, a exposição dele hoje está inteira na corretagem.\nTODA A CORRETAGEM É DEVIDA À LGM, e o contrato diz isso expressamente: \"a comissão de corretagem é devida exclusivamente a essa empresa\". Beneficiária: LGM PARTICIPAÇÕES LTDA., CNPJ 48.896.217/0004-09 — repare que é a FILIAL 0004, enquanto o contrato da Isabella (fichas 496/497) aponta a matriz, 48.896.217/0001-58. O pedido de devolução da corretagem tem que ir para a LGM, não para a vendedora.\nTERCEIRA VENDEDORA DIFERENTE NO MESMO GRUPO LAGHETTO. Aqui é GOLDEN LAGHETTO EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA, CNPJ 23.585.934/0001-38. Na ficha 323 do Romulo é a GVP Participações (17.991.041/0001-90) e nas 496/497 da Isabella é a Canela Empreendimentos (30.145.972/0001-35). As três têm sede no mesmo endereço de Goiânia, Avenida Deputado Jamel Cecílio 2690, Edifício Metropolitan — o mesmo prédio das vendedoras GAV e WAM. Conferir sempre qual entidade de fato recebeu antes de cobrar.\nÉ a 4ª ficha Laghetto da base e a 1ª do Golden Gramado — as outras três são do Golden Villagio, em Canela.\nSEM CERTIFICADO DE CONCLUSÃO NO PDF: o arquivo traz só a marca d'água do envelope DocuSign FCC315AF-B291-82E4-83E9-513DEE4B4F32, sem o relatório de assinaturas com data, hora e IP. A data de 15/07/2026 saiu do quadro-resumo. Como o contrato está fora do prazo de qualquer forma, isso não muda o desfecho.\nSolteiro, empresário, nascido em 21/07/1992. Mora em Eusébio/CE, a mais de 3.000 km de Gramado.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/506--contrato.pdf" }
+    ]
   }
 ];
