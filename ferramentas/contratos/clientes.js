@@ -23892,5 +23892,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/507--contrato.pdf" }
     ]
+  },
+  {
+    id: 508,
+    nome: "Maria Cristina Costa da Silva",
+    cpf: "304.379.462-15",
+    rg: "1752812 PC/PA",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Aposentada",
+    empresa: "GAV",
+    razaoSocial: "GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "45.298.124/0001-33",
+    empreendimento: "Areya Barra Resort",
+    bloco: "01",
+    apartamento: "455",
+    andar: "4",
+    cota: "52",
+    fracao: "1/52",
+    localizacao: "Barra de São Miguel/AL",
+    valorTotal: "R$ 29.488,00",
+    valorPago: "R$ 368,60",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 4.054,60 de forma mista: 1x R$ 368,60 no cartão MASTER de débito (POS Rede, Nº Documento 176625792, cobrado em 28/09/2026) + 10x R$ 368,60 em boleto (R$ 3.686,00, a partir de 27/10/2026 — 2 já venceram, quitação não confirmada). Sinal de negócio de R$ 1.474,40 em 4x R$ 368,60 a partir de 10/08/2027. Saldo de R$ 23.959,00 em 65x R$ 368,60 a partir de 10/12/2027.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-09-27",
+    telefone: "(91) 98044-8614",
+    email: "williams.sal@hotmail.com",
+    endereco: "Quadra 120, 520, Destacado, Salinópolis/PA, CEP 68721-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Areya Barra Resort — Avenida Moema Cavalcante Bastos, nº 23, e Rua Denison Flores Corretor, nº 53, Barra Mar, Barra de São Miguel/AL, CEP 57.180-000. Bloco 01, 4º andar, apartamento 455, Cota 52. Apartamento de 1 quarto. É a 56ª ficha de Areya Barra na base, de longe o empreendimento mais frequente.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 27/09/2026 e o 7º dia venceu em 04/10/2026, há cerca de dois meses. É distrato comum.\nVALOR PAGO = R$ 368,60, só a parcela do cartão. A corretagem de R$ 4.054,60 é mista: 1x R$ 368,60 no cartão MASTER de DÉBITO (POS Rede, Nº Documento 176625792, cobrado em 28/09/2026) mais 10x R$ 368,60 em boleto, somando R$ 3.686,00, a partir de 27/10/2026. Cartão de débito é cartão, então entra pelo valor cheio; boleto só pelo que foi quitado.\n2 BOLETOS JÁ VENCERAM, quitação não confirmada: 27/10 e 27/11 de 2026, somando R$ 737,20. Se ela tiver pago, o valor sobe para R$ 1.105,80. Restam 8 boletos, o próximo em 27/12/2026. PERGUNTAR A ELA ou pedir o extrato.\nA DEVOLUÇÃO É POR ESTORNO e a janela está aberta: a cobrança no débito foi em 28/09/2026, então o chargeback junto à bandeira, de uns 90 dias, vai até perto de 27/12/2026, e o estorno pelo lojista, de uns 180 dias, até cerca de 27/03/2027. Por ser DÉBITO, o dinheiro saiu da conta dela na hora — não é fatura a vencer, já foi.\nO GROSSO DO CONTRATO SÓ COMEÇA EM 2027: o sinal de R$ 1.474,40 são 4x R$ 368,60 a partir de 10/08/2027 e o saldo de R$ 23.959,00 são 65x R$ 368,60 a partir de 10/12/2027. Nada disso venceu. AVISAR PARA NÃO PAGAR os boletos da corretagem enquanto o cancelamento não sair — são R$ 2.948,80 ainda por vencer, oito vezes o que já saiu do bolso dela.\nELA É APOSENTADA, tem 61 anos (nascida em 16/04/1965) e é uma das 4 aposentadas da base. A corretagem de R$ 4.054,60 representa 13,7% de um contrato de R$ 29.488,00 — proporção bem acima do padrão. Vale levantar comprometimento de renda e, se for o caso, a venda a pessoa idosa: é argumento de vulnerabilidade agravada no CDC, e some com a tese da vendedora de que foi negócio entre iguais.\nO E-MAIL NÃO É DELA: consta williams.sal@hotmail.com, que não tem relação nenhuma com Maria Cristina Costa da Silva. Mesmo padrão do Flávio (fichas 480/481) e da Maria Orlandina (478). Descobrir de quem é — se a correspondência ia para terceiro, ela pode nunca ter recebido boleto nem aviso. Confirmar um e-mail com ela antes de enviar qualquer coisa; mantive o do contrato no campo só para registro.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: CAMILA DA SILVA RODRIGUES (CNPJ 47.580.754/0001-21), JOAO VICTOR DE CASTRO ACIOLY (CNPJ 28.135.042/0001-59), RENATA PIMENTA DUARTE (CNPJ 21.192.671/0001-71) e DUAS linhas preenchidas com \"Não informado\". O João Victor é o mesmo que assina como consultor no recibo do Guia do Multiproprietário. Duas linhas em branco num quadro de rateio é falha de transparência, igual ao caso da Tainara (498/499).\nVendedora: GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda.\nAssinado por ZapSign, status Assinado, 4 de 4 assinaturas, com validação facial pela plataforma Flow. Ela assinou em 27/09/2026 às 13:22:52 e confirmou o Guia do Multiproprietário às 13:23:34, IP 179.249.78.115. Código do empreendimento na proposta: 362054.\nSolteira, aposentada. Mora em Salinópolis/PA — a mais de 2.000 km de Barra de São Miguel/AL.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/508--contrato.pdf" }
+    ]
   }
 ];
