@@ -23784,5 +23784,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/504--contrato.pdf" }
     ]
+  },
+  {
+    id: 505,
+    nome: "Rodolfo Elias Carvalho Quadros Barros",
+    cpf: "016.759.245-97",
+    rg: "980532647 SSP/BA",
+    estadoCivil: "União estável",
+    profissao: "Advogado",
+    empresa: "WAM",
+    razaoSocial: "SPE Porto Seguro 02 Empreendimentos Imobiliários S.A.",
+    cnpj: "22.059.167/0001-60",
+    empreendimento: "Ondas Praia Resort",
+    bloco: "A",
+    apartamento: "A147",
+    andar: "",
+    cota: "11",
+    fracao: "1/52",
+    localizacao: "Porto Seguro/BA",
+    valorTotal: "R$ 64.863,17",
+    valorPago: "R$ 510,00",
+    formaPagamentoEntrada: "Sem entrada. Intermediação de R$ 5.100,00 de forma mista: 1x R$ 510,00 no cartão de crédito Cielo + 2x R$ 2.295,00 em boleto (R$ 4.590,00, cobrança W Palmerston, nenhum vencido). O preço da cota é 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 673,05 a partir de 20/05/2027, nenhuma vencida.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-29",
+    telefone: "(73) 99803-2702",
+    email: "rodolfobarros.adv@gmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Ondas Praia Resort — Avenida Beira Mar (BR 367), Praia do Mutá, Porto Seguro/BA. Bloco A, unidade A147, Cota 11. 2 semanas de uso por ano. Habite-se 00046/2021 a 00611/2021, a partir de 02/03/2021.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 29/11/2026, em Porto Seguro, e o 7º dia cai em 06/12/2026. É o prazo mais folgado da base agora.\nO TITULAR É ADVOGADO. Rodolfo Elias Carvalho Quadros Barros, e-mail rodolfobarros.adv@gmail.com. Tratar com rigor documental: resposta por escrito, prazo citado por cláusula, nada de promessa verbal. Ele provavelmente vai conferir cada argumento — e isso joga a favor, porque o caso é bom.\nVALOR PAGO = R$ 510,00, só a parcela do cartão. A intermediação de R$ 5.100,00 é mista: 1x R$ 510,00 no cartão de crédito Cielo mais 2x R$ 2.295,00 em boleto, cobrança da W Palmerston, somando R$ 4.590,00. Pela regra, cartão entra pelo valor cheio da cobrança e boleto só pelo que foi quitado — o contrato é de ontem, nenhum boleto venceu.\nO INSTRUMENTO PRINCIPAL É O CARTÃO, ENTÃO A DEVOLUÇÃO É POR ESTORNO. A janela está totalmente aberta: chargeback até perto de 27/02/2027 e estorno pelo lojista até por volta de 28/05/2027.\nA MAIOR ECONOMIA AQUI NÃO É O ESTORNO, SÃO OS BOLETOS. Os 2x R$ 2.295,00 da intermediação somam R$ 4.590,00 e ainda não venceram. Cancelados a tempo, ele deixa de pagar nove vezes o que já saiu do bolso. AVISAR PARA NÃO PAGAR.\nNADA DA COTA VENCE AINDA: são 5x R$ 50,00 em boleto a partir de 15/12/2026 e 96x R$ 673,05 a partir de 20/05/2027. A exposição real dele hoje é de R$ 510,00, contra um contrato de R$ 69.963,17 somando cota e intermediação.\nATENÇÃO: DECLARARAM QUE CONHECERAM O EMPREENDIMENTO. No quadro-resumo, a pergunta \"A parte ADQUIRENTE conheceu pessoalmente a Unidade Imobiliária e o Empreendimento?\" está marcada SIM. O item 6 diz que o adquirente perde o arrependimento \"se tiver conhecido o Empreendimento\", então a vendedora vai tentar usar isso. Duas respostas: o artigo 49 do CDC não condiciona o arrependimento a desconhecimento do produto, e a cláusula contratual não pode restringir direito legal do consumidor. Mesmo caso do Flávio (480/481) e da Maria das Graças (504); o oposto da Juliana (495) e da Daniele (501).\nO EMPREENDIMENTO ESTÁ PRONTO DESDE 2021, cinco anos antes da compra. Não há obra a proteger, o que esvazia a lógica do patrimônio de afetação — mesmo argumento que funcionou na ficha 467.\nA MULTA AQUI É SOBRE O PAGO, NÃO SOBRE O PREÇO: a cláusula 5 fala em 50% do montante efetivamente pago pelo preço da Cota, mais fruição de 0,5% ao mês após o habite-se. Como quase nada foi pago, a base de cálculo é mínima — mas isso só vale se o arrependimento NÃO for reconhecido. No prazo, volta tudo.\nCOMPANHEIRA NO CONTRATO: Rafaella Smith dos Santos, CPF 017.512.425-60, RG 0976748266 SSP/BA, farmacêutica, nascida em 08/02/1985, telefone (73) 98134-5122, e-mail rafaellasmith.af@gmail.com. União estável, sem regime de bens declarado. Ela consta no quadro-resumo junto com ele.\nVendedora: SPE Porto Seguro 02 Empreendimentos Imobiliários S.A., CNPJ 22.059.167/0001-60, Goiânia/GO — a mesma do Flávio (fichas 480/481). Intermediadora: WAM Comercialização S.A. Cobrança dos boletos pela W Palmerston, a mesma do Flávio, da Valquíria (479) e da Daniele (501).\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento 1PS78UIVRT-KXJ146O-YTIH1EF474LRF8-8PWO3), sem o relatório com data, hora e IP. A data de 29/11/2026 saiu do quadro-resumo. Como o prazo é o que decide tudo aqui, PEDIR O PDF ASSINADO do GSign para fixar a data com segurança — mesmo pendência da Juliana (495).\nO contrato não traz o endereço residencial deles.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/505--contrato.pdf" }
+    ]
   }
 ];
