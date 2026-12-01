@@ -23856,5 +23856,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/506--contrato.pdf" }
     ]
+  },
+  {
+    id: 507,
+    nome: "Sheila Menezes Ramos",
+    cpf: "089.435.317-96",
+    rg: "126284173 IFP/RJ",
+    estadoCivil: "Casado(a)",
+    profissao: "Professora",
+    empresa: "GAV",
+    razaoSocial: "GAV Gramado Empreendimento Imobiliário SPE Ltda",
+    cnpj: "45.042.537/0001-52",
+    empreendimento: "Gran Valley Resort",
+    bloco: "B",
+    apartamento: "B 517",
+    andar: "2",
+    cota: "06",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 81.186,93",
+    valorPago: "R$ 1.122,50",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 4.490,00 em 1x R$ 1.122,50 por PIX (Nº Documento E000000002023072718334504987, pago em 27/07/2023) + 3x R$ 1.122,50 em boleto (R$ 3.367,50, a partir de 27/08/2023, todas vencidas sem confirmação). Sinal de negócio de R$ 4.059,33 em 4x R$ 1.014,83 desde 15/11/2023, todas vencidas. Saldo de R$ 72.637,60 em 72x R$ 1.008,86 desde 15/03/2024 — 33 já venceram.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2023-07-27",
+    telefone: "(24) 99281-2578",
+    email: "sheilamellramos5@gmail.com",
+    endereco: "Rua Vito Pentagna, 51, apto 101, Benfica/Centro, Valença/RJ, CEP 27600-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Gran Valley Resort — Rua EERS, nº 33111, Carazal, Gramado/RS, CEP 95.670-000. Bloco B, 2º andar, apartamento B 517, Cota 06. Registro de incorporação R.4-38.025, Livro 2, CRI de Gramado/RS, de 24/06/2022. Apartamento de 1 quarto: área privativa 36,09 m², comum 49,33 m², total 85,42 m². Cama queen com duas camas auxiliares e sofá-cama, capacidade para 6. Fração ideal 0,0229373162361%.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO — assinado em 27/07/2023, há mais de três anos. É distrato comum, e o mais antigo que entrou recentemente na base.\nO VALOR PAGO ESTÁ GRAVEMENTE SUBESTIMADO — PEDIR O EXTRATO DE COTA, É A PRIORIDADE DESTA FICHA. Lancei apenas os R$ 1.122,50 do PIX da corretagem, única parcela cuja forma indica dinheiro que comprovadamente passou. Mas o contrato corre desde julho de 2023 e, até 01/12/2026, já venceu isto em valor nominal:\n  - corretagem: 1x R$ 1.122,50 em PIX mais 3x R$ 1.122,50 em boleto, somando os R$ 4.490,00 integrais, tudo vencido até outubro de 2023;\n  - sinal de negócio: as 4 parcelas de R$ 1.014,83, de 15/11/2023 a 15/02/2024, somando R$ 4.059,33;\n  - saldo: 33 das 72 parcelas de R$ 1.008,86, de 15/03/2024 a 15/11/2026, somando R$ 33.292,38.\nDá R$ 41.841,70 nominais já vencidos, ou 48,8% de todo o contrato de R$ 85.676,93 — e mais que isso com o reajuste, que é mensal pelo INCC até o habite-se. Se ela vinha pagando, o valor real é quase 40 vezes o que está lançado. É o mesmo problema que o extrato resolveu no Flávio (fichas 480/481) e na Valquíria (479).\nO INSTRUMENTO É PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão nenhum neste contrato: a corretagem foi 1 PIX mais 3 boletos, e cota e sinal são boleto. Não existe estorno a pedir aqui.\nNº Documento do PIX da corretagem: E000000002023072718334504987, pago em 27/07/2023, o próprio dia da assinatura.\nATENÇÃO AO PESO DAS PARCELAS: são R$ 1.008,86 por mês, por 72 meses, indo até 2030. Ela é professora e o cônjuge é bancário. Vale levantar comprometimento de renda — com três anos de pagamento e 39 parcelas ainda por vencer, o argumento de onerosidade é forte.\nASSINATURA PRESENCIAL POR D4SIGN, o que é relevante: o próprio certificado registra \"ASSINATURA PRESENCIAL\" para os dois, com geolocalização -29.380579 / -50.8721039, que fica em Gramado/RS. Ou seja, ela assinou no estande, no destino, longe de casa — mora em Valença/RJ, a mais de 1.300 km. Isso sustenta a tese de venda em estande fora da sede da incorporadora, que é a base do artigo 49 do CDC — ainda que o prazo de 7 dias já tenha passado há muito, ajuda a caracterizar venda turística por impulso.\nAssinaturas iniciadas por CONTRATO DIGITAL (contrato.digital@gavresorts.com.br) em 27/07/2023 às 15:49:44. Sheila assinou pelo CPF 089.435.317-96 e Julio Cesar pelo 081.475.867-36, ambos em 27/07/2023. O documento tem 52 páginas.\nCônjuge: JULIO CESAR ARAUJO FERREIRA, CPF 081.475.867-36, RG 108160458 IFP/RJ, bancário, nascido em 25/01/1979, telefone (24) 99223-2092. Ele assinou o contrato junto com ela, então o distrato também precisa da assinatura dele.\nVendedora: GAV Gramado Empreendimento Imobiliário SPE Ltda, CNPJ 45.042.537/0001-52, com sede no próprio empreendimento em Gramado/RS. Primeira ficha de Gran Valley Resort na base.\nCasada, professora, nascida em 29/12/1975. Mora em Valença/RJ.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/507--contrato.pdf" }
+    ]
   }
 ];
