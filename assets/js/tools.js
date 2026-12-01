@@ -54,6 +54,15 @@ window.FERRAMENTAS = [
     pronta: true
   },
   {
+    id: "comprovante-reembolso-laghetto",
+    nome: "Reembolso Laghetto",
+    descricao: "Central de Reembolsos Laghetto: emite comprovante com os dados do cliente, o valor e a forma de pagamento. Mesma estrutura das versões GAV e WAM.",
+    icone: "recibo",
+    categoria: "Laghetto",
+    url: "ferramentas/comprovante-reembolso-laghetto/index.html",
+    pronta: true
+  },
+  {
     id: "comprovante-reembolso",
     nome: "Comprovante de Reembolso",
     descricao: "Sistemas de reembolso WAM e GAV (2 modelos): emite comprovantes com dados do cliente, valor e forma de pagamento.",

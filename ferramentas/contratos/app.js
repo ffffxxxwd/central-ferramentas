@@ -248,7 +248,7 @@
       pagadora: "GVP Participações e Investimentos Ltda.",
       logo: "images/logo-laghetto.png",
       pasta: "termo-distrato-laghetto", chave: "termo-distrato-laghetto-v1",
-      comprovante: "comprovante-reembolso", whatsapp: ""
+      comprovante: "comprovante-reembolso-laghetto", whatsapp: ""
     }
   };
   // aceita a ficha inteira ou só o nome da empresa; desconhecido cai em GAV
