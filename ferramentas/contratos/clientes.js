@@ -23928,5 +23928,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/508--contrato.pdf" }
     ]
+  },
+  {
+    id: 509,
+    nome: "Jefferson Cabral de Oliveira",
+    cpf: "092.343.704-57",
+    rg: "8471143 SSP/PE",
+    estadoCivil: "Casado(a)",
+    profissao: "Empreendedor",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto 2 Empreendimento Imobiliário SPE Ltda",
+    cnpj: "39.673.888/0001-69",
+    empreendimento: "Porto 2 Life Resort",
+    bloco: "08",
+    apartamento: "0330",
+    andar: "2",
+    cota: "26",
+    fracao: "1/52",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 79.185,91",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 3.990,00 de forma mista: 1x R$ 1.000,00 em PIX (Nº Documento RESN65366700951580736AZVVE48C762F04, pago em 26/11/2026) + 4x R$ 747,50 em boleto (R$ 2.990,00, 1º em 26/12/2026, nenhum vencido). Sinal de negócio de R$ 3.959,29 em 5x R$ 791,86 a partir de 10/04/2027. Saldo de R$ 71.236,62 em 91x R$ 782,82 a partir de 10/09/2027.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-11-26",
+    telefone: "(21) 97921-1264",
+    email: "jeffmilena3105@gmail.com",
+    endereco: "Rua Aquilino Gonçalves, 190, Casa A, Centro, Lagoa Seca/PB, CEP 58117-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Porto 2 Life Resort — Rua MA 01, Lote 03, s/n, Nossa Senhora do Ó / Muro Alto, Ipojuca/PE, CEP 55.900-000. Bloco 08, 2º andar, apartamento 0330, Cota 26. É a 47ª ficha de Porto 2 Life na base.\nDENTRO DO PRAZO DE ARREPENDIMENTO, E É O MAIS APERTADO QUE TEM — assinado em 26/11/2026 às 19:28:24, o 7º dia cai em 03/12/2026. Restam dois dias. PRIORIDADE MÁXIMA.\nA CLÁUSULA I.6.1 DEVOLVE A CORRETAGEM. O contrato diz que quem exerce o arrependimento no prazo tem direito à devolução de todos os valores antecipados, \"inclusive a quantia já paga pela Corretagem, aqui prevista no item E.2)\". A I.6.2 exige carta registrada com AR e conta o prazo pela data da postagem — postar até 03/12/2026 e guardar o comprovante. Mesma estrutura do George (ficha 491), também de Porto 2 Life.\nVALOR PAGO = R$ 1.000,00, só o PIX. A corretagem de R$ 3.990,00 é mista: 1x R$ 1.000,00 em PIX, pago em 26/11/2026, o próprio dia da assinatura, mais 4x R$ 747,50 em boleto, somando R$ 2.990,00, com o primeiro em 26/12/2026. Pela regra, PIX entra pelo que passou e boleto só pelo que foi quitado — nenhum boleto venceu.\nNº Documento do PIX: RESN65366700951580736AZVVE48C762F04. Conferi contra a base: o prefixo RESN6536670095 também aparece na ficha 374 (Katia Cristina, assinada em 16/10/2026), mas lá só o prefixo foi registrado e o sufixo é outro — é o identificador do PSP, não a mesma transação. Não há rateio entre contratos aqui.\nO INSTRUMENTO PRINCIPAL É O PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO, não estorno. Não há cartão nenhum neste contrato.\nOS 4 BOLETOS NÃO VENCERAM: 4x R$ 747,50, somando R$ 2.990,00, a partir de 26/12/2026. Se o cancelamento sair nesta semana ele simplesmente não paga — são quase três vezes o que já saiu do bolso. AVISAR PARA NÃO PAGAR.\nNADA MAIS VENCE ANTES DE ABRIL DE 2027: o sinal de R$ 3.959,29 são 5x R$ 791,86 a partir de 10/04/2027 e o saldo de R$ 71.236,62 são 91x R$ 782,82 a partir de 10/09/2027. A exposição real dele hoje é de R$ 1.000,00 num contrato de R$ 83.175,91.\nOBRA MUITO ATRASADA, o mesmo argumento de todas as fichas de Porto 2 Life. O quadro-resumo traz obra iniciada em outubro de 2022 e término previsto para outubro de 2025, com 180 dias de tolerância a contar de 31/10/2025 e mais 120 dias de montagem. Somando tudo, o prazo estourou em meados de 2026. Ele comprou em novembro de 2026 uma cota de empreendimento cuja entrega já estava vencida, e isso não consta na proposta.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: JOANA DARC FERREIRA DA SILVA (CNPJ 63.067.249/0001-34), FELIPE ANTONIO JOSE MERELIS DA SILVA (CNPJ 64.575.173/0001-10), SHEIDON FRANCELE DE MELO (CNPJ 49.774.356/0001-71), REBECA CUNHA (CNPJ 38.337.590/0001-15) e uma linha com \"Não informado\". A linha em branco é falha de transparência, igual à da Tainara (498/499) e da Maria Cristina (508).\nAssinado por ZapSign, status Assinado, 5 de 5 assinaturas — uma a mais que o padrão, porque a esposa também assinou. Ele assinou em 26/11/2026 às 19:28:24, IP 177.223.18.64. Documento P2L-BL08-0330-26-JEFFERSON CABRAL DE OLIVEIRA.\nCônjuge: MILENA GRACILIANO DE FARIAS, CPF 105.308.024-73, RG 3831218 SSDS/PB, empreendedora, nascida em 31/07/1992, telefone (21) 96504-9102. Ela assinou o contrato junto, então o distrato também precisa da assinatura dela.\nO E-MAIL É COMPARTILHADO COM A ESPOSA: jeffmilena3105@gmail.com, junção dos dois nomes. Não é e-mail de terceiro, diferente dos casos do Flávio (480/481) e da Maria Cristina (508) — aqui está tudo certo.\nVendedora: GAV Muro Alto 2 Empreendimento Imobiliário SPE Ltda, CNPJ 39.673.888/0001-69. Casado, empreendedor, nascido em 22/05/1990. Mora em Lagoa Seca/PB. Código do empreendimento na proposta: 371285.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/509--contrato.pdf" }
+    ]
   }
 ];
