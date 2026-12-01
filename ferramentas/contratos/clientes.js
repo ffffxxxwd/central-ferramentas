@@ -23965,5 +23965,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/509--contrato.pdf" }
     ]
+  },
+  {
+    id: 510,
+    nome: "Mariana Dutra de Albuquerque",
+    cpf: "060.393.694-69",
+    rg: "6328631 SSP/PE",
+    estadoCivil: "Casado(a)",
+    profissao: "Fonoaudióloga",
+    empresa: "GAV",
+    razaoSocial: "GAV Maragogi Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "39.757.445/0001-56",
+    empreendimento: "Oikos Maragogi Resort",
+    bloco: "01",
+    apartamento: "UH 220",
+    andar: "2",
+    cota: "16",
+    fracao: "1/52",
+    localizacao: "Maragogi/AL",
+    valorTotal: "R$ 55.349,60",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 3.990,00 em 1x R$ 1.000,00 por PIX (Nº Documento RESN9019400093761171KDPQAK5E9EC4BDC, pago em 21/12/2024) + 4x R$ 747,50 em boleto (R$ 2.990,00, a partir de 21/01/2025, todas vencidas sem confirmação). Sinal de negócio de R$ 2.767,48 em 4x R$ 691,87 desde 15/05/2025, todas vencidas. Saldo de R$ 48.592,12 em 68x R$ 714,59 desde 15/09/2025 — 15 já venceram.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2024-12-21",
+    telefone: "(81) 98727-0640",
+    email: "maricnpq@gmail.com",
+    endereco: "Rua Nossa Senhora de Pompeia, 86, apto 801, Encruzilhada, Recife/PE, CEP 52041-160",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    observacoes: "Oikos Maragogi Resort — Rodovia AL 101 Norte, km 124, nº 600, Bairro de Camacho, Maragogi/AL, CEP 57.955-000. Bloco 01, 2º andar, UH 220, Cota 16. Apartamento de 1 quarto. É a 32ª ficha de Oikos Maragogi na base.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO — assinado em 21/12/2024, há quase dois anos. É distrato comum.\nASSINOU EM IPOJUCA/PE, MAS O RESORT É EM MARAGOGI/AL. O fechamento do contrato diz \"IPOJUCA - PE, 21 de dezembro de 2024\" — ou seja, ela assinou em Porto de Galinhas, a uns 200 km do empreendimento que estava comprando, e mora em Recife. Isso caracteriza venda em estande fora do empreendimento e fora da sede da incorporadora, que é a base do artigo 49 do CDC. O prazo de 7 dias passou há muito, mas o dado serve para mostrar venda turística por impulso, sem a adquirente ter visto o imóvel.\nO VALOR PAGO ESTÁ MUITO SUBESTIMADO — PEDIR O EXTRATO DE COTA. Lancei apenas os R$ 1.000,00 do PIX da corretagem, única parcela cuja forma indica dinheiro que comprovadamente passou. Mas o contrato corre desde dezembro de 2024 e, até 01/12/2026, já venceu isto em valor nominal:\n  - corretagem: 1x R$ 1.000,00 em PIX mais 4x R$ 747,50 em boleto, somando os R$ 3.990,00 integrais, tudo vencido até abril de 2025;\n  - sinal de negócio: as 4 parcelas de R$ 691,87, de 15/05/2025 a 15/08/2025, somando R$ 2.767,48;\n  - saldo: 15 das 68 parcelas de R$ 714,59, de 15/09/2025 a 15/11/2026, somando R$ 10.718,85.\nDá R$ 17.476,33 nominais, ou 29,5% do contrato de R$ 59.339,60 — e mais com o reajuste. Se ela vinha pagando, o valor real é umas 17 vezes o que está lançado. Mesmo caso que o extrato resolveu na Sheila (ficha 507), onde o lançado era R$ 1.122,50 e o real R$ 38.632,54.\nO INSTRUMENTO É PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão neste contrato: a corretagem foi 1 PIX mais 4 boletos, e sinal e saldo são boleto. Não existe estorno a pedir.\nNº Documento do PIX: RESN9019400093761171KDPQAK5E9EC4BDC, de 21/12/2024, o próprio dia da assinatura. Conferi contra a base: o prefixo RESN9019400093 também aparece nas fichas 230, 317 e 406, todas de Oikos Maragogi, mas lá só o prefixo foi registrado e aquelas são de 2026 — é o identificador do PSP, não a mesma transação. Não há rateio entre contratos.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: LEANDRO ALVES CAMPOS ULHOA (CNPJ 41.926.020/0001-75), MAXUEL LIMA PEREIRA (CNPJ 29.891.162/0001-49), ALLAN WENDEL REIS SIMOES EIRELI - ME (CNPJ 22.061.459/0001-38) e DUAS linhas preenchidas com \"Não informado\". Duas linhas em branco num quadro de rateio é falha de transparência, igual ao caso da Maria Cristina (ficha 508).\nAssinado por D4Sign, documento 553f11f4-e7e5-4e79-a812-f287c2d047a2. O PDF não traz o relatório de assinaturas com data, hora e IP — a data de 21/12/2024 saiu do fechamento do contrato. Como está fora do prazo de qualquer forma, isso não muda o desfecho.\nCônjuge: PAULO ROBERTO DA SILVA JUNIOR, CPF 033.692.784-30, RG 5495870 SSP/PE, comprador, nascido em 22/08/1981, telefone (81) 99272-4659. Ele consta no quadro-resumo, então o distrato precisa da assinatura dele também.\nVendedora: GAV Maragogi Empreendimento Imobiliário SPE Ltda., CNPJ 39.757.445/0001-56, com sede no próprio empreendimento.\nCasada, fonoaudióloga, nascida em 18/05/1985. Mora em Recife/PE.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/510--contrato.pdf" }
+    ]
   }
 ];
