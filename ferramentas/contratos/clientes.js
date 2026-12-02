@@ -24225,5 +24225,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/516--contrato.pdf" }
     ]
+  },
+  {
+    id: 517,
+    nome: "Israel Ferreira de Lima",
+    cpf: "532.409.794-20",
+    rg: "2801394 SSP/PE",
+    estadoCivil: "Casado(a)",
+    profissao: "Pedreiro",
+    empresa: "GAV",
+    razaoSocial: "GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "45.298.124/0001-33",
+    empreendimento: "Areya Barra Resort",
+    bloco: "01",
+    apartamento: "651",
+    andar: "6",
+    cota: "04",
+    fracao: "1/52",
+    localizacao: "Barra de São Miguel/AL",
+    valorTotal: "R$ 30.556,50",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 1.995,00 de forma mista: 1x R$ 1.000,00 em PIX (Nº Documento RESV1937540094845425RLULRQ0F3602A1A, pago em 01/12/2026) + 4x R$ 248,75 em boleto (R$ 995,00, 1º em 01/01/2027, nenhum vencido). Sinal de negócio de R$ 1.527,82 em 4x R$ 381,95 a partir de 10/05/2027. Saldo de R$ 27.033,68 em parcelas de R$ 365,32 a partir de 10/09/2027.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-12-01",
+    telefone: "(81) 99539-9197",
+    email: "ikaromelo21@gmail.com",
+    endereco: "Rua Heitor Holanda Calado, s/n, Casa, Joaquim Coquinho, Água Preta/PE, CEP 55550-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Areya Barra Resort — Avenida Moema Cavalcante Bastos, nº 23, e Rua Denison Flores Corretor, nº 53, Barra Mar, Barra de São Miguel/AL, CEP 57.180-000. Bloco 01, 6º andar, apartamento 651, Cota 04. Apartamento de 1 quarto. É a 57ª ficha de Areya Barra na base.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 01/12/2026 às 19:46:18, o 7º dia cai em 08/12/2026.\nA CLÁUSULA I.6.1 DEVOLVE A CORRETAGEM: quem exerce o arrependimento no prazo tem direito à devolução de todos os valores antecipados, inclusive a corretagem. A I.6.2 exige carta registrada com AR e conta o prazo pela data da postagem — postar até 08/12/2026 e guardar o comprovante.\nVALOR PAGO = R$ 1.000,00, só o PIX. A corretagem de R$ 1.995,00 é mista: 1x R$ 1.000,00 em PIX, pago em 01/12/2026, o próprio dia da assinatura, mais 4x R$ 248,75 em boleto, somando R$ 995,00, com o primeiro só em 01/01/2027. Pela regra, PIX entra pelo que passou e boleto só pelo que foi quitado — nenhum boleto venceu. Nº Documento do PIX: RESV1937540094845425RLULRQ0F3602A1A.\nO INSTRUMENTO PRINCIPAL É O PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão neste contrato.\nOS 4 BOLETOS NÃO VENCERAM: R$ 995,00 no total, a partir de 01/01/2027. Se o cancelamento sair nesta semana ele simplesmente não paga. AVISAR PARA NÃO PAGAR.\nNADA MAIS VENCE ANTES DE MAIO DE 2027: o sinal de R$ 1.527,82 são 4x R$ 381,95 a partir de 10/05/2027 e o saldo de R$ 27.033,68 são parcelas de R$ 365,32 a partir de 10/09/2027. A exposição real dele hoje é de R$ 1.000,00 num contrato de R$ 32.551,50.\nELE É PEDREIRO E TEM 63 ANOS (nascido em 02/01/1963). Um contrato de R$ 32.551,50 com parcelas até depois dos 70 anos. Vale levantar comprometimento de renda e, se couber, a venda a pessoa idosa — é argumento de vulnerabilidade agravada no CDC. Mesmo perfil da Maria Cristina (ficha 508), aposentada de 61 anos, também de Areya Barra.\nO E-MAIL NÃO É DELE: consta ikaromelo21@gmail.com, que não tem relação com Israel Ferreira de Lima — parece ser de um \"Ikaro Melo\". Mesmo padrão da Maria Cristina (508), do Flávio (480/481) e da Maria Orlandina (478). Se a correspondência ia para terceiro, ele pode nunca ter recebido boleto nem aviso. Confirmar um e-mail com ele antes de enviar qualquer coisa; mantive o do contrato só para registro.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: LARISSA LOREN FARIA ROCHA (CNPJ 63.853.655/0001-22), WILLIANE DE SOUSA COSTA (CNPJ 44.548.448/0001-10), RAFAEL NOGUEIRA SILVA (CNPJ 52.588.570/0001-48), CHERLY KELE PEDROZA (CNPJ 44.812.416/0001-80) e uma linha com \"Não informado\". A Williane é a mesma que assina como consultora no recibo do Guia do Multiproprietário. Linha em branco em quadro de rateio é falha de transparência, igual às fichas 498/499, 508 e 509.\nVendedora: GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda., CNPJ 45.298.124/0001-33.\nAssinado por ZapSign, status Assinado, 4 de 4 assinaturas, com validação facial pela plataforma Flow. Ele assinou em 01/12/2026 às 19:46:18 e confirmou o Guia do Multiproprietário às 19:48:00, IP 181.77.117.87. Código do empreendimento na proposta: 372896.\nCasado, mas o contrato traz o cônjuge como Não informado em todos os campos — só ele assina. Mora em Água Preta/PE, a mais de 150 km de Barra de São Miguel/AL.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/517--contrato.pdf" }
+    ]
   }
 ];
