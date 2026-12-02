@@ -24299,5 +24299,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/518--contrato.pdf" }
     ]
+  },
+  {
+    id: 519,
+    nome: "Rafael Wanderson de Aguiar Silva",
+    cpf: "035.339.343-65",
+    rg: "2006032035934 SSP/CE",
+    estadoCivil: "Casado(a)",
+    profissao: "",
+    empresa: "GAV",
+    razaoSocial: "GAV Maragogi Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "39.757.445/0001-56",
+    empreendimento: "Oikos Maragogi Resort",
+    bloco: "01",
+    apartamento: "UH 043",
+    andar: "T",
+    cota: "25",
+    fracao: "1/52",
+    localizacao: "Maragogi/AL",
+    valorTotal: "R$ 36.457,76",
+    valorPago: "R$ 3.990,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 3.990,00 em 5x R$ 798,00 no cartão MASTER de crédito parcelado (POS Rede, Nº Documento 166880086, 1ª em 02/01/2027 — ainda não cobrada). Sinal de negócio de R$ 1.822,88 em 4x R$ 455,72 a partir de 10/06/2027. Saldo de R$ 30.644,88 em parcelas de R$ 450,66 a partir de 10/10/2027.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-12-02",
+    telefone: "(88) 99747-7299",
+    email: "rafael.aguiar.im@gmail.com",
+    endereco: "Rua Barão de Aracati, 145, Torre 3, apto 1605, Meireles, Fortaleza/CE, CEP 60115-080",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Oikos Maragogi Resort — Rodovia AL 101 Norte, km 124, nº 600, Bairro de Camacho, Maragogi/AL. Bloco 01, térreo, UH 043, Cota 25. Apartamento de 1 quarto. É a 33ª ficha de Oikos Maragogi na base.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 02/12/2026 à 01:01:03, hoje de madrugada, e o 7º dia cai em 09/12/2026. É o prazo mais folgado da base agora.\nA CLÁUSULA I.6.1 DEVOLVE A CORRETAGEM: quem exerce o arrependimento no prazo tem direito à devolução de todos os valores antecipados, inclusive a corretagem. A I.6.2 exige carta registrada com AR e conta o prazo pela data da postagem — postar até 09/12/2026 e guardar o comprovante.\nVALOR PAGO = R$ 3.990,00, a corretagem inteira, em 5x R$ 798,00 no cartão MASTER de crédito parcelado (POS Rede, Nº Documento 166880086). Pela regra do cartão, entra o valor cheio. A devolução é por ESTORNO e a janela está totalmente aberta: a compra foi hoje.\nA PRIMEIRA PARCELA DO CARTÃO SÓ VENCE EM 02/01/2027. Na prática nada saiu da conta dele ainda. Se o cancelamento sair antes do fechamento da fatura, a cobrança pode nem acontecer — é bem melhor do que pedir estorno depois. Vale ele acionar o banco em paralelo à carta. Mesmo caso da Pamela (ficha 490).\nÉ TUDO CARTÃO, SEM MISTURA: não há PIX, depósito nem boleto na corretagem, então o estorno resolve 100% do valor, sem sobra para transferência. Diferente do Gilberto (512/513) e do Israel (517).\nNADA DA COTA VENCE ANTES DE JUNHO DE 2027: o sinal de R$ 1.822,88 são 4x R$ 455,72 a partir de 10/06/2027 e o saldo de R$ 30.644,88 são parcelas de R$ 450,66 a partir de 10/10/2027. A exposição real dele hoje é de R$ 3.990,00 num contrato de R$ 40.447,76.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: FELIPE DE MELLO CHAVES (CPF 761.894.220-04, pessoa física, diferente dos demais), RICARDO DE OLIVEIRA (CNPJ 57.462.805/0001-74), ADRIANO GUSTAVO (CNPJ 58.011.133/0001-43), TATHIENE LEONEL DA COSTA AMARAL (CNPJ 61.071.970/0001-72) e uma linha com \"Não informado\". O Ricardo de Oliveira é o mesmo que assina como consultor no recibo do Guia do Multiproprietário. Linha em branco no quadro de rateio é falha de transparência, igual às fichas 498/499, 508, 509, 517 e 518.\nA PROFISSÃO NÃO FOI PREENCHIDA: o quadro-resumo traz literalmente \"Outra (especifique)\", o campo-modelo sem resposta. Deixei o campo vazio na ficha em vez de inventar.\nVendedora: GAV Maragogi Empreendimento Imobiliário SPE Ltda., CNPJ 39.757.445/0001-56 — a mesma da Mariana (ficha 510), também de Oikos Maragogi.\nAssinado por ZapSign, status Assinado, 4 de 4 assinaturas, com validação facial pela plataforma Flow. Ele assinou em 02/12/2026 à 01:01:03 e confirmou o Guia do Multiproprietário à 01:12:54, IP 191.38.237.4. Código do empreendimento na proposta: 372910. Reparar na hora: contrato de multipropriedade fechado à uma da manhã.\nCasado, mas o contrato traz o cônjuge como Não informado em todos os campos — só ele assina. Nascido em 12/05/1989. Mora em Fortaleza/CE, no Meireles.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/519--contrato.pdf" }
+    ]
   }
 ];
