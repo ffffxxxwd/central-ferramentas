@@ -64,12 +64,13 @@ body {
   margin-bottom: 16px;
 }
 .bloco > h2 {
-  margin: 0 0 4px;
+  margin: 0 0 14px;
   font-size: 16px;
   font-weight: 650;
   color: var(--cor);
 }
-.bloco > h2 + .ajuda { margin: 0 0 16px; }
+/* quando vem texto de apoio logo abaixo, ele cola no titulo */
+.bloco > h2 + .ajuda { margin: -10px 0 16px; }
 .ajuda { color: var(--text-muted); font-size: 13.5px; margin: 0 0 14px; }
 
 /* ---------- Campos ---------- */

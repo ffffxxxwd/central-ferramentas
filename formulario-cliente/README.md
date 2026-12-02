@@ -1,7 +1,12 @@
 # Formulário do cliente
 
-Para o cliente que não consegue mandar o contrato. Ele preenche os dados e eles
+Para o cliente que não consegue mandar o contrato. Ele preenche o mínimo e os dados
 chegam prontos para virar ficha.
+
+São 8 campos obrigatórios: nome, CPF, WhatsApp, e-mail, empreendimento, data da
+assinatura, valor pago e forma de pagamento. A chave PIX aparece só para quem
+não pagou no cartão. Comprovantes e observações são opcionais. O resto (RG,
+endereço, estado civil, bloco, cota) a gente pega depois, no contrato.
 
 Pasta **independente**: não usa nada do resto do site e o resto do site não usa
 nada daqui. Dá para publicar sozinha.
@@ -49,6 +54,9 @@ O plano grátis dá 100 envios por mês e 10 MB de anexo por envio.
 Os três formulários são iguais de propósito — só mudam cor, nome da empresa e a
 lista de empreendimentos. Se for mudar campo, mude nos três para os envios
 continuarem comparáveis.
+
+Pense duas vezes antes de acrescentar campo: cada um a mais é mais gente
+desistindo no meio.
 
 - **Campo obrigatório:** `data-obrig` no `input`/`select`
 - **Grupo obrigatório** (caixinhas): `data-obrig-grupo="mensagem de erro"` no `.campo`
