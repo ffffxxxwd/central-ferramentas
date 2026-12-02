@@ -5,8 +5,8 @@ chegam prontos para virar ficha.
 
 São 8 campos obrigatórios: nome, CPF, WhatsApp, e-mail, empreendimento, data da
 assinatura, valor pago e forma de pagamento. A chave PIX aparece só para quem
-não pagou no cartão. Comprovantes e observações são opcionais. O resto (RG,
-endereço, estado civil, bloco, cota) a gente pega depois, no contrato.
+não pagou no cartão, e tem um campo livre de observação. O resto (RG, endereço,
+estado civil, bloco, cota, comprovantes) a gente pede depois, pelo WhatsApp.
 
 Pasta **independente**: não usa nada do resto do site e o resto do site não usa
 nada daqui. Dá para publicar sozinha.
@@ -45,9 +45,8 @@ guarda os envios sozinho.
    `gav-cancelamento`, `wam-cancelamento`, `laghetto-cancelamento`
 2. Para receber por e-mail: **Forms → Settings → Form notifications → Add
    notification → Email notification**
-3. Os comprovantes que o cliente anexar ficam como link em cada envio
 
-O plano grátis dá 100 envios por mês e 10 MB de anexo por envio.
+O plano grátis dá 100 envios por mês.
 
 ## Mexer nos campos
 
