@@ -24188,5 +24188,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/515--contrato.pdf" }
     ]
+  },
+  {
+    id: 516,
+    nome: "James Ferreira da Silva",
+    cpf: "013.688.640-07",
+    rg: "8098421434 SJS/II RS",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Empresário",
+    empresa: "Laghetto",
+    razaoSocial: "GVP Participações e Investimentos Ltda.",
+    cnpj: "17.991.041/0001-90",
+    empreendimento: "Golden Villagio Laghetto T",
+    bloco: "A",
+    apartamento: "A215",
+    andar: "",
+    cota: "26",
+    fracao: "1/52",
+    localizacao: "Canela/RS",
+    valorTotal: "R$ 47.705,00",
+    valorPago: "R$ 5.300,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 5.300,00 em 1x R$ 5.300,00 no cartão de crédito. O preço da cota é 102x R$ 467,70 a partir de 10/02/2027, nenhuma vencida.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-12-01",
+    telefone: "(51) 99551-7902",
+    email: "pulperiaburguer@gmail.com",
+    endereco: "Rua 12 de Abril, 1373, Liberol, Arroio dos Ratos/RS, CEP 96740-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Golden Villagio Laghetto T — Rua Danton Correa da Silva, Centro, zona urbana, Canela/RS. Contrato 23-A215/26, Bloco A, apartamento A215, Cota 26, pavimento Padrão. Registro de incorporação R-2-23.865.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 01/12/2026, hoje, e o 7º dia cai em 08/12/2026.\nO CONTRATO RENUNCIA AO ARREPENDIMENTO, MAS TRAZ O AVISO DO CDC. Como nos outros contratos Laghetto, o preâmbulo diz que as partes renunciam ao arrependimento do Código Civil, e em outro ponto o próprio documento informa que \"o consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura\". Ou seja, o direito está escrito no próprio instrumento.\nVALOR PAGO = R$ 5.300,00, a corretagem inteira, em 1x R$ 5.300,00 no cartão de crédito. Pela regra do cartão, entra o valor cheio. A devolução é por ESTORNO e a janela está totalmente aberta: a compra foi hoje.\nPAGAMENTO EM PARCELA ÚNICA NO CARTÃO, diferente dos outros Laghetto da base. O Alexsandro (ficha 506) pagou R$ 2.000,00 de entrada mais boletos, e a Isabella (496/497) pagou por TED. Aqui foi tudo de uma vez no crédito, então o estorno resolve 100% do valor, sem sobra para transferência.\nNADA DA COTA VENCE ANTES DE FEVEREIRO DE 2027: o preço de R$ 47.705,00 são 102 parcelas mensais reajustáveis de R$ 467,70 a partir de 10/02/2027. Nenhuma venceu. A exposição real dele hoje é de R$ 5.300,00 num contrato de R$ 53.005,00.\nO QUADRO DE BENEFICIÁRIOS DA CORRETAGEM ESTÁ EM BRANCO: o contrato tem a tabela de nome, cargo, CNPJ e valor a receber, e só os cabeçalhos aparecem. Cobra R$ 5.300,00 de corretagem sem dizer a quem é paga. Mesma falha da Valquíria (479) e da Isabella (496/497).\nOBRA LONGE: a conclusão está prevista para JULHO DE 2029, com 180 dias de tolerância. Ele comprou hoje um imóvel para dali a quase três anos, e já começaria a pagar em fevereiro de 2027.\nVENDEDORA: GVP Participações e Investimentos Ltda., CNPJ 17.991.041/0001-90, Bento Gonçalves/RS — a mesma do Romulo (ficha 323), que também é do Golden Villagio T. É a terceira vendedora diferente vista no grupo Laghetto, ao lado da Canela Empreendimentos (fichas 496/497) e da Golden Laghetto SPE (ficha 506).\nAssinado por DocuSign, envelope F38DED49-F712-845A-81EC-38DD12E4CFCB, 14 assinaturas em 35 páginas. Ele assinou em 01/12/2026 às 13:20:03. Os demais signatários são contas adm5, adm6 e adm13 do domínio laghettomultipropriedade.com.br. Central de atendimento informada no contrato: atendimento@laghettogolden.com, telefone (51) 3500-7988.\nATENÇÃO AO E-MAIL: o quadro-resumo traz pulperiaburg@gmail.com, mas o certificado do DocuSign registra pulperiaburguer@gmail.com — com \"uer\". O do certificado é o que recebeu e assinou, então é o válido. Usar esse.\nSolteiro, empresário, nascido em 01/06/1986. Mora em Arroio dos Ratos/RS.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/516--contrato.pdf" }
+    ]
   }
 ];
