@@ -379,30 +379,41 @@ body {
 .topbar-actions .ico { width: 15px; height: 15px; }
 
 /* ---------- Barra de rolagem ----------
-   O padrão do navegador é um bloco cinza largo que destoa do resto.
-   Aqui ela fica fina, arredondada, sem setas e com a trilha invisível:
-   só o polegar aparece, e escurece ao passar o mouse.
-   São dois tratamentos, porque o site tem fundo claro e a sidebar
-   escura — num polegar escuro sobre fundo escuro ninguém enxerga.
-   `scrollbar-width`/`scrollbar-color` cobrem o Firefox; o bloco
-   `::-webkit-scrollbar` cobre Chrome, Edge e Safari. */
-* { scrollbar-width: thin; scrollbar-color: #c2cadb transparent; }
+   Sempre visível e larga, de propósito. O padrão do navegador some
+   quando não se está rolando, e numa lista longa isso atrapalha: não
+   dá para ver onde você está nem agarrar a barra de primeira.
+   `overflow-y: scroll` nos contêineres reserva a trilha mesmo quando
+   não há o que rolar, então ela nunca aparece e some empurrando o
+   conteúdo de lado.
+   São dois tratamentos porque o site tem conteúdo claro e sidebar
+   escura — polegar escuro sobre fundo escuro ninguém enxerga. */
+* { scrollbar-width: auto; scrollbar-color: #8f9cb8 #dfe4ee; }
 
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb {
-  background: #c2cadb;
-  border-radius: 999px;
-  /* a borda transparente afina o polegar sem estreitar a área de clique */
-  border: 2.5px solid transparent;
-  background-clip: content-box;
+::-webkit-scrollbar { width: 16px; height: 16px; }
+::-webkit-scrollbar-track {
+  background: #dfe4ee;
+  border-left: 1px solid var(--border);
 }
-::-webkit-scrollbar-thumb:hover { background: #9aa6c0; background-clip: content-box; }
-::-webkit-scrollbar-thumb:active { background: var(--brand); background-clip: content-box; }
-::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: #8f9cb8;
+  border-radius: 8px;
+  border: 3px solid #dfe4ee;   /* respiro lateral, o polegar fica com ~10px */
+  min-height: 48px;            /* nunca vira um ponto em lista longa */
+}
+::-webkit-scrollbar-thumb:hover { background: #6f7e9e; }
+::-webkit-scrollbar-thumb:active { background: var(--brand); }
+::-webkit-scrollbar-corner { background: #dfe4ee; }
 
-/* sidebar: fundo escuro pede polegar claro */
-.sidebar, .menu { scrollbar-color: rgba(255,255,255,.22) transparent; }
-.menu::-webkit-scrollbar-thumb { background: rgba(255,255,255,.22); background-clip: content-box; }
-.menu::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,.38); background-clip: content-box; }
-.menu::-webkit-scrollbar-thumb:active { background: var(--sidebar-active); background-clip: content-box; }
+/* a barra fica reservada sempre, não aparece e some */
+.view, .menu { overflow-y: scroll; }
+
+/* sidebar escura: trilha e polegar próprios */
+.sidebar, .menu { scrollbar-color: rgba(255,255,255,.34) rgba(255,255,255,.07); }
+.menu::-webkit-scrollbar-track { background: rgba(255,255,255,.07); border-left-color: rgba(255,255,255,.10); }
+.menu::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,.34);
+  border-color: transparent;
+}
+.menu::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,.52); }
+.menu::-webkit-scrollbar-thumb:active { background: var(--sidebar-active); }
+.menu::-webkit-scrollbar-corner { background: transparent; }

@@ -840,18 +840,24 @@ textarea.codigo {
 .aviso-rapido.saindo { opacity: 0; transform: translateX(-50%) translateY(8px); }
 
 /* ---------- Barra de rolagem ----------
-   Mesma ideia do site: fina, arredondada, trilha invisível, só o
-   polegar visível. Usa as cores da paleta daqui em vez das do hub. */
-* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+   Mesma ideia do site: larga e sempre visível, com trilha marcada.
+   Numa grade de 500+ fichas a barra é a referência de onde você está. */
+* { scrollbar-width: auto; scrollbar-color: var(--border-forte) var(--surface-3); }
 
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 999px;
-  border: 2.5px solid transparent;
-  background-clip: content-box;
+::-webkit-scrollbar { width: 16px; height: 16px; }
+::-webkit-scrollbar-track {
+  background: var(--surface-3);
+  border-left: 1px solid var(--border);
 }
-::-webkit-scrollbar-thumb:hover { background: var(--border-forte); background-clip: content-box; }
-::-webkit-scrollbar-thumb:active { background: var(--brand); background-clip: content-box; }
-::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border-forte);
+  border-radius: 8px;
+  border: 3px solid var(--surface-3);
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+::-webkit-scrollbar-thumb:active { background: var(--brand); }
+::-webkit-scrollbar-corner { background: var(--surface-3); }
+
+html { overflow-y: scroll; }
+.modal__corpo { overflow-y: scroll; }
