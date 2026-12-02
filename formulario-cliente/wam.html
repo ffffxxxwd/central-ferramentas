@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>WAM — Formulário de cancelamento</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="wam">
+
+<header class="topo">
+  <div class="topo__inner">
+    <p class="topo__marca">WAM Hotéis e Resorts</p>
+    <h1>Formulário de cancelamento de contrato</h1>
+    <p>Preencha com os dados do seu contrato. Se você não tem o contrato em mãos,
+       preencha o que souber — o que não lembrar pode ficar em branco, menos os
+       campos marcados com <strong>*</strong>.</p>
+  </div>
+</header>
+
+<div class="wrap">
+<form name="wam-cancelamento" method="POST" data-netlify="true" netlify-honeypot="isca"
+      enctype="multipart/form-data" action="/obrigado.html" data-formulario novalidate>
+
+  <input type="hidden" name="form-name" value="wam-cancelamento">
+  <input type="hidden" name="empresa" value="WAM">
+  <p class="isca"><label>Não preencha: <input name="isca"></label></p>
+
+  <div class="aviso-topo" role="alert"></div>
+
+  <!-- ========== 1. Quem é você ========== -->
+  <section class="bloco">
+    <h2>1. Seus dados</h2>
+    <p class="ajuda">Os mesmos que estão no contrato.</p>
+
+    <div class="campo">
+      <label for="nome">Nome completo <span class="req">*</span></label>
+      <input type="text" id="nome" name="Nome completo" autocomplete="name" data-obrig>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="cpf">CPF <span class="req">*</span></label>
+        <input type="text" id="cpf" name="CPF" inputmode="numeric"
+               placeholder="000.000.000-00" data-mascara="cpf" data-obrig>
+      </div>
+      <div class="campo">
+        <label for="nascimento">Data de nascimento</label>
+        <input type="date" id="nascimento" name="Data de nascimento">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="rg">RG</label>
+        <input type="text" id="rg" name="RG" placeholder="0000000">
+      </div>
+      <div class="campo">
+        <label for="rgorgao">Órgão emissor / UF</label>
+        <input type="text" id="rgorgao" name="RG - orgao emissor" placeholder="SSP/GO">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="profissao">Profissão</label>
+        <input type="text" id="profissao" name="Profissao">
+      </div>
+      <div class="campo">
+        <label for="nacionalidade">Nacionalidade</label>
+        <input type="text" id="nacionalidade" name="Nacionalidade" value="Brasileiro(a)">
+      </div>
+    </div>
+
+    <div class="campo">
+      <label for="estadocivil">Estado civil <span class="req">*</span></label>
+      <select id="estadocivil" name="Estado civil" data-obrig>
+        <option value="">Selecione</option>
+            <option value="Solteiro(a)">Solteiro(a)</option>
+            <option value="Casado(a)">Casado(a)</option>
+            <option value="União estável">União estável</option>
+            <option value="Divorciado(a)">Divorciado(a)</option>
+            <option value="Separado(a)">Separado(a)</option>
+            <option value="Viúvo(a)">Viúvo(a)</option>
+      </select>
+    </div>
+
+    <div class="condicional caixa" data-mostra-se="Estado civil:Casado(a)|União estável">
+      <p class="ajuda" style="margin-top:0">Como você é casado(a) ou vive em união estável,
+         o cancelamento precisa dos dados do seu cônjuge ou companheiro(a) também.</p>
+      <div class="campo">
+        <label for="conjnome">Nome completo do cônjuge</label>
+        <input type="text" id="conjnome" name="Conjuge - nome">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="conjcpf">CPF do cônjuge</label>
+          <input type="text" id="conjcpf" name="Conjuge - CPF" inputmode="numeric"
+                 placeholder="000.000.000-00" data-mascara="cpf">
+        </div>
+        <div class="campo">
+          <label for="conjrg">RG do cônjuge</label>
+          <input type="text" id="conjrg" name="Conjuge - RG">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="conjemail">E-mail do cônjuge</label>
+        <input type="email" id="conjemail" name="Conjuge - e-mail">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2. Contato ========== -->
+  <section class="bloco">
+    <h2>2. Contato</h2>
+    <p class="ajuda">É por aqui que a gente vai te retornar.</p>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="telefone">Telefone com WhatsApp <span class="req">*</span></label>
+        <input type="tel" id="telefone" name="Telefone" inputmode="numeric"
+               placeholder="(00) 00000-0000" autocomplete="tel" data-mascara="telefone" data-obrig>
+      </div>
+      <div class="campo">
+        <label for="email">E-mail <span class="req">*</span></label>
+        <input type="email" id="email" name="E-mail" autocomplete="email"
+               placeholder="voce@email.com" data-obrig>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. Endereço ========== -->
+  <section class="bloco">
+    <h2>3. Endereço</h2>
+    <p class="ajuda">Endereço atual, para constar no documento de cancelamento.</p>
+
+    <div class="linha">
+      <div class="campo" style="flex:0 1 160px">
+        <label for="cep">CEP</label>
+        <input type="text" id="cep" name="CEP" inputmode="numeric"
+               placeholder="00000-000" autocomplete="postal-code" data-mascara="cep">
+      </div>
+      <div class="campo" style="flex:3 1 260px">
+        <label for="rua">Rua / Avenida</label>
+        <input type="text" id="rua" name="Endereco - rua" autocomplete="address-line1">
+      </div>
+      <div class="campo" style="flex:0 1 110px">
+        <label for="numero">Número</label>
+        <input type="text" id="numero" name="Endereco - numero">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="complemento">Complemento</label>
+        <input type="text" id="complemento" name="Endereco - complemento"
+               placeholder="Apto, bloco, casa">
+      </div>
+      <div class="campo">
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" name="Endereco - bairro">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo" style="flex:3 1 220px">
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" name="Endereco - cidade">
+      </div>
+      <div class="campo" style="flex:0 1 110px">
+        <label for="uf">UF</label>
+        <select id="uf" name="Endereco - UF">
+          <option value="">UF</option>
+            <option value="AC">AC</option>
+            <option value="AL">AL</option>
+            <option value="AM">AM</option>
+            <option value="AP">AP</option>
+            <option value="BA">BA</option>
+            <option value="CE">CE</option>
+            <option value="DF">DF</option>
+            <option value="ES">ES</option>
+            <option value="GO">GO</option>
+            <option value="MA">MA</option>
+            <option value="MG">MG</option>
+            <option value="MS">MS</option>
+            <option value="MT">MT</option>
+            <option value="PA">PA</option>
+            <option value="PB">PB</option>
+            <option value="PE">PE</option>
+            <option value="PI">PI</option>
+            <option value="PR">PR</option>
+            <option value="RJ">RJ</option>
+            <option value="RN">RN</option>
+            <option value="RO">RO</option>
+            <option value="RR">RR</option>
+            <option value="RS">RS</option>
+            <option value="SC">SC</option>
+            <option value="SE">SE</option>
+            <option value="SP">SP</option>
+            <option value="TO">TO</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. O contrato ========== -->
+  <section class="bloco">
+    <h2>4. O contrato</h2>
+    <p class="ajuda">Se não souber algum item, deixe em branco — a gente localiza
+       pelo seu CPF.</p>
+
+    <div class="campo">
+      <label for="empreendimento">Empreendimento <span class="req">*</span></label>
+      <select id="empreendimento" name="Empreendimento" data-obrig>
+        <option value="">Selecione</option>
+            <option value="Búzios Beach Resort — Armação dos Búzios/RJ">Búzios Beach Resort — Armação dos Búzios/RJ</option>
+            <option value="Búzios Fractional Resort — Armação dos Búzios/RJ">Búzios Fractional Resort — Armação dos Búzios/RJ</option>
+            <option value="Encontro das Águas Thermas Resort — Caldas Novas/GO">Encontro das Águas Thermas Resort — Caldas Novas/GO</option>
+            <option value="Hotel Dom Pedro Laguna — Aquiraz/CE">Hotel Dom Pedro Laguna — Aquiraz/CE</option>
+            <option value="Hotel Fazenda China Park — Domingos Martins/ES">Hotel Fazenda China Park — Domingos Martins/ES</option>
+            <option value="Ilhas do Lago Eco Resort — Caldas Novas/GO">Ilhas do Lago Eco Resort — Caldas Novas/GO</option>
+            <option value="Kawana Residence — Caldas Novas/GO">Kawana Residence — Caldas Novas/GO</option>
+            <option value="Le Charmant Maison de Luxe — Campos do Jordão/SP">Le Charmant Maison de Luxe — Campos do Jordão/SP</option>
+            <option value="Ondas Praia Resort — Porto Seguro/BA">Ondas Praia Resort — Porto Seguro/BA</option>
+            <option value="Praias do Lago Eco Resort — Caldas Novas/GO">Praias do Lago Eco Resort — Caldas Novas/GO</option>
+            <option value="Refúgio das Lontras — Barra de Santo Antônio/AL">Refúgio das Lontras — Barra de Santo Antônio/AL</option>
+            <option value="Resort do Lago — Caldas Novas/GO">Resort do Lago — Caldas Novas/GO</option>
+            <option value="Solar das Águas Park Resort — Olímpia/SP">Solar das Águas Park Resort — Olímpia/SP</option>
+            <option value="Terra Nova Ondas Resort — Porto Seguro/BA">Terra Nova Ondas Resort — Porto Seguro/BA</option>
+            <option value="Tree Bies Beach Resort — Porto Seguro/BA">Tree Bies Beach Resort — Porto Seguro/BA</option>
+            <option value="WAM Vacation Club (contrato de pontos, sem apartamento)">WAM Vacation Club (contrato de pontos, sem apartamento)</option>
+        <option value="Não sei / não está na lista">Não sei / não está na lista</option>
+      </select>
+    </div>
+
+    <div class="condicional" data-mostra-se="Empreendimento:Não sei / não está na lista">
+      <div class="campo">
+        <label for="empoutro">Qual é o empreendimento?</label>
+        <input type="text" id="empoutro" name="Empreendimento - qual"
+               placeholder="Escreva o nome do hotel ou resort">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="numcontrato">Número do contrato</label>
+        <input type="text" id="numcontrato" name="Numero do contrato" inputmode="numeric">
+      </div>
+      <div class="campo">
+        <label for="assinatura">Data em que assinou <span class="req">*</span></label>
+        <input type="date" id="assinatura" name="Data da assinatura" data-obrig>
+        <p class="dica">Não lembra o dia certo? Coloque a data mais próxima que lembrar.</p>
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="bloco">Bloco / Torre</label>
+        <input type="text" id="bloco" name="Bloco">
+      </div>
+      <div class="campo">
+        <label for="apartamento">Apartamento / Unidade</label>
+        <input type="text" id="apartamento" name="Apartamento">
+      </div>
+      <div class="campo">
+        <label for="cota">Cota</label>
+        <input type="text" id="cota" name="Cota">
+      </div>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="qtdcotas">Quantas cotas você comprou?</label>
+        <select id="qtdcotas" name="Quantidade de cotas">
+          <option value="">Selecione</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6 ou mais">6 ou mais</option>
+        </select>
+        <p class="dica">Se for mais de uma, descreva as outras no campo de observações
+           lá no final.</p>
+      </div>
+      <div class="campo">
+        <label for="ondeassinou">Onde você assinou?</label>
+        <select id="ondeassinou" name="Onde assinou">
+          <option value="">Selecione</option>
+          <option value="No próprio hotel ou resort">No próprio hotel ou resort</option>
+          <option value="Em estande, shopping ou evento">Em estande, shopping ou evento</option>
+          <option value="Pela internet (link ou e-mail)">Pela internet (link ou e-mail)</option>
+          <option value="Não lembro">Não lembro</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="campo">
+      <label for="valortotal">Valor total do contrato</label>
+      <input type="text" id="valortotal" name="Valor total do contrato" inputmode="numeric"
+             placeholder="R$ 0,00" data-mascara="dinheiro">
+    </div>
+  </section>
+
+  <!-- ========== 5. Pagamento ========== -->
+  <section class="bloco">
+    <h2>5. O que você já pagou</h2>
+    <p class="ajuda">Esta é a parte mais importante. Confira com calma, porque é
+       daqui que sai o valor da devolução.</p>
+
+    <div class="campo">
+      <label for="valorpago">Quanto você já pagou no total, somando tudo? <span class="req">*</span></label>
+      <input type="text" id="valorpago" name="Valor ja pago" inputmode="numeric"
+             placeholder="R$ 0,00" data-mascara="dinheiro" data-obrig>
+      <p class="dica">Some entrada, parcelas, taxa de corretagem e tudo o mais que
+         já saiu da sua conta.</p>
+    </div>
+
+    <div class="campo" data-obrig-grupo="Marque como você pagou.">
+      <label>Como você pagou? <span class="req">*</span> <span class="op">(pode marcar mais de um)</span></label>
+      <div class="opcoes">
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="Cartão de crédito"><span>Cartão de crédito</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="Cartão de débito"><span>Cartão de débito</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="PIX"><span>PIX</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="Boleto"><span>Boleto</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="TED ou transferência"><span>TED ou transferência</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="Depósito"><span>Depósito</span></label>
+        <label class="opcao"><input type="checkbox" name="Formas de pagamento" value="Dinheiro"><span>Dinheiro</span></label>
+      </div>
+    </div>
+
+    <div class="condicional caixa" data-mostra-se="Formas de pagamento:Cartão de crédito|Cartão de débito">
+      <p class="ajuda" style="margin-top:0">Sobre o cartão:</p>
+      <div class="linha">
+        <div class="campo">
+          <label for="bandeira">Bandeira</label>
+          <select id="bandeira" name="Cartao - bandeira">
+            <option value="">Selecione</option>
+            <option value="Visa">Visa</option>
+            <option value="Mastercard">Mastercard</option>
+            <option value="Elo">Elo</option>
+            <option value="American Express">American Express</option>
+            <option value="Hipercard">Hipercard</option>
+            <option value="Outra">Outra</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="final">4 últimos números do cartão</label>
+          <input type="text" id="final" name="Cartao - 4 ultimos numeros" inputmode="numeric"
+                 maxlength="4" placeholder="0000">
+          <p class="dica">Só os quatro últimos. Nunca mande o número inteiro.</p>
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="parcelas">Em quantas vezes?</label>
+          <input type="text" id="parcelas" name="Cartao - parcelas" inputmode="numeric"
+                 placeholder="Ex.: 12">
+        </div>
+        <div class="campo">
+          <label for="titularcartao">O cartão está no seu nome?</label>
+          <select id="titularcartao" name="Cartao - titular">
+            <option value="">Selecione</option>
+            <option value="Sim, está no meu nome">Sim, está no meu nome</option>
+            <option value="Não, é de outra pessoa">Não, é de outra pessoa</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="campo" data-obrig-grupo="Responda se a cobrança continua.">
+      <label>A cobrança ainda está acontecendo? <span class="req">*</span></label>
+      <div class="opcoes">
+        <label class="opcao"><input type="radio" name="Cobranca continua" value="Sim, ainda estou sendo cobrado"><span>Sim, ainda estou sendo cobrado</span></label>
+        <label class="opcao"><input type="radio" name="Cobranca continua" value="Não, parou"><span>Não, parou</span></label>
+        <label class="opcao"><input type="radio" name="Cobranca continua" value="Não sei"><span>Não sei</span></label>
+      </div>
+    </div>
+
+    <div class="condicional caixa" data-mostra-se="Cobranca continua:Sim, ainda estou sendo cobrado">
+      <div class="linha">
+        <div class="campo">
+          <label for="valorparcela">Valor de cada parcela</label>
+          <input type="text" id="valorparcela" name="Parcela - valor" inputmode="numeric"
+                 placeholder="R$ 0,00" data-mascara="dinheiro">
+        </div>
+        <div class="campo">
+          <label for="restantes">Quantas parcelas ainda faltam?</label>
+          <input type="text" id="restantes" name="Parcela - quantas faltam" inputmode="numeric">
+        </div>
+      </div>
+    </div>
+
+    <div class="campo">
+      <label for="comprovantes">Comprovantes de pagamento</label>
+      <input type="file" id="comprovantes" name="Comprovantes" multiple
+             accept="image/*,.pdf">
+      <p class="dica">Print do PIX, fatura do cartão, boleto pago, extrato. Pode
+         mandar vários de uma vez.</p>
+    </div>
+  </section>
+
+  <!-- ========== 6. Devolução ========== -->
+  <section class="bloco">
+    <h2>6. Como receber a devolução</h2>
+    <p class="ajuda">Se você pagou no cartão, a devolução costuma voltar como
+       estorno na própria fatura. Nos outros casos, vai por PIX.</p>
+
+    <div class="linha">
+      <div class="campo" style="flex:0 1 190px">
+        <label for="tipopix">Tipo da chave PIX</label>
+        <select id="tipopix" name="PIX - tipo da chave">
+          <option value="">Selecione</option>
+          <option value="CPF">CPF</option>
+          <option value="Telefone">Telefone</option>
+          <option value="E-mail">E-mail</option>
+          <option value="Chave aleatória">Chave aleatória</option>
+        </select>
+      </div>
+      <div class="campo" style="flex:3 1 260px">
+        <label for="chavepix">Chave PIX</label>
+        <input type="text" id="chavepix" name="PIX - chave">
+      </div>
+    </div>
+
+    <div class="campo">
+      <label for="titularpix">Nome do titular da chave <span class="op">(se não for você)</span></label>
+      <input type="text" id="titularpix" name="PIX - titular">
+    </div>
+  </section>
+
+  <!-- ========== 7. Final ========== -->
+  <section class="bloco">
+    <h2>7. Mais alguma coisa?</h2>
+
+    <div class="campo">
+      <label for="obs">Observações</label>
+      <textarea id="obs" name="Observacoes"
+        placeholder="Conte o que achar importante: outras cotas que comprou, o que te prometeram na venda, contato que já teve com a empresa, prazos que te deram."></textarea>
+    </div>
+
+    <div class="campo" data-obrig-grupo="É preciso autorizar para enviar.">
+      <label class="consentimento">
+        <input type="checkbox" name="Autorizacao" value="Autorizou o uso dos dados">
+        <span>Confirmo que as informações acima são verdadeiras e autorizo o uso
+              delas para tratar o cancelamento do meu contrato com a Wam Hoteis e Resorts S/A.
+              <span class="req">*</span></span>
+      </label>
+    </div>
+
+    <button type="submit" class="enviar">Enviar formulário</button>
+    <p class="rodape">Seus dados vão só para a equipe responsável pelo seu
+       cancelamento.</p>
+  </section>
+
+</form>
+</div>
+
+<script src="js/form.js"></script>
+</body>
+</html>
