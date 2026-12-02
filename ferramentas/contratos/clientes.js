@@ -24262,5 +24262,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/517--contrato.pdf" }
     ]
+  },
+  {
+    id: 518,
+    nome: "Juarez Jacob Muller",
+    cpf: "920.902.739-68",
+    rg: "3310233 SESP/PR",
+    estadoCivil: "Casado(a)",
+    profissao: "Empresário",
+    empresa: "GAV",
+    razaoSocial: "GAV Gramado Três Empreendimento Imobiliário SPE Ltda",
+    cnpj: "50.094.155/0001-02",
+    empreendimento: "Gran Garden Resort",
+    bloco: "C3",
+    apartamento: "105A",
+    andar: "1",
+    cota: "09",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 51.759,59",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 4.490,00 de forma mista: 1x R$ 1.000,00 em PIX (Nº Documento RESV2590250093814895EUTXEMOM2656CD6, pago em 28/11/2026) + 4x R$ 872,50 em boleto (R$ 3.490,00, 1º em 28/12/2026, nenhum vencido). Sinal de negócio de R$ 2.587,99 em 4x R$ 647,00 a partir de 10/04/2027. Saldo de R$ 44.681,60 em parcelas de R$ 558,52 a partir de 10/08/2027.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-11-28",
+    telefone: "(42) 98815-4142",
+    email: "juarezjacobmuller1974@gmail.com",
+    endereco: "Rua Presidente Castelo Branco, 239, apto 239, Centro, General Carneiro/PR, CEP 84660-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Gran Garden Resort — Estrada da Olaria, Mato Queimado, Gramado/RS, CEP 95.670-000. Bloco C3, 1º andar, apartamento 105A, Cota 09. Apartamento de 1 quarto. É a 66ª ficha de Gran Garden na base.\nDENTRO DO PRAZO DE ARREPENDIMENTO — assinado em 28/11/2026 às 17:46:55, o 7º dia cai em 05/12/2026. Restam poucos dias.\nA CLÁUSULA I.6.1 DEVOLVE A CORRETAGEM: quem exerce o arrependimento no prazo tem direito à devolução de todos os valores antecipados, inclusive a corretagem. A I.6.2 exige carta registrada com AR e conta o prazo pela data da postagem — postar até 05/12/2026 e guardar o comprovante.\nVALOR PAGO = R$ 1.000,00, só o PIX. A corretagem de R$ 4.490,00 é mista: 1x R$ 1.000,00 em PIX, pago em 28/11/2026, o próprio dia da assinatura, mais 4x R$ 872,50 em boleto, somando R$ 3.490,00, com o primeiro em 28/12/2026. Pela regra, PIX entra pelo que passou e boleto só pelo que foi quitado — nenhum boleto venceu. Nº Documento do PIX: RESV2590250093814895EUTXEMOM2656CD6.\nO INSTRUMENTO PRINCIPAL É O PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão neste contrato.\nOS 4 BOLETOS NÃO VENCERAM: R$ 3.490,00 no total, a partir de 28/12/2026. É três vezes e meia o que já saiu do bolso dele. AVISAR PARA NÃO PAGAR.\nNADA MAIS VENCE ANTES DE ABRIL DE 2027: o sinal de R$ 2.587,99 são 4x R$ 647,00 a partir de 10/04/2027 e o saldo de R$ 44.681,60 são parcelas de R$ 558,52 a partir de 10/08/2027. A exposição real dele hoje é de R$ 1.000,00 num contrato de R$ 56.249,59.\nA CORRETAGEM FOI RATEADA ENTRE CINCO BENEFICIÁRIOS, nenhum deles a vendedora: BIANKA KAROLINNY BATISTA GOMES (CNPJ 58.719.391/0001-89), LR CONSULTORIA LTDA (CNPJ 66.917.138/0001-68), CRISTIANO JARDIM DE ALMEIDA (CNPJ 61.668.812/0001-02), MAIARA GALONI DOS SANTOS (CNPJ 53.437.956/0001-11) e uma linha com \"Não informado\". REPARAR QUE O \"CONSULTOR\" É UMA EMPRESA: o recibo do Guia do Multiproprietário é assinado por LR CONSULTORIA LTDA, não por uma pessoa — diferente de todas as outras fichas, onde o consultor é nomeado. E a mesma LR Consultoria aparece como beneficiária da corretagem. Linha em branco no quadro de rateio é falha de transparência, igual às fichas 498/499, 508, 509 e 517.\nVendedora: GAV Gramado Três Empreendimento Imobiliário SPE Ltda, CNPJ 50.094.155/0001-02 — a mesma da Gislaine (fichas 492/493), também de Gran Garden.\nAssinado por ZapSign, status Assinado, 4 de 4 assinaturas, com validação facial pela plataforma Flow. Ele assinou em 28/11/2026 às 17:46:55 e confirmou o Guia do Multiproprietário às 17:48:51, IP 179.68.4.104. Código do empreendimento na proposta: 372408.\nCasado, empresário, nascido em 04/06/1974, mas o contrato traz o cônjuge como Não informado em todos os campos — só ele assina. Mora em General Carneiro/PR.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/518--contrato.pdf" }
+    ]
   }
 ];
