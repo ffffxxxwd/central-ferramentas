@@ -24520,5 +24520,42 @@ window.CLIENTES = [
     observacoes: "FICHA MONTADA SEM O CONTRATO, a partir de mensagem encaminhada em 02/12/2026. O que veio foi: nome, CPF, empreendimento Praias do Lago, \"valor pago em torno de 8 mil\", data 12/04/2026 e 1 cota. Mesmo caminho da Amanda Balasz, que também entrou sem contrato.\nVALOR PAGO CONFIRMADO: R$ 7.343,55, informado pelo escritório em 02/12/2026. A mensagem original dizia \"em torno de 8 mil\" e a ficha chegou a trazer R$ 8.000,00 redondos; agora está o número fechado, com centavos, que é o que o distrato exige — o documento afirma o valor por extenso.\nFALTA QUASE TUDO DO IMÓVEL E DA PESSOA: bloco, unidade, cota, valor total do contrato, forma de pagamento, RG, estado civil, profissão, telefone, e-mail e endereço. Sem o bloco, a unidade e a cota o distrato não identifica o que está sendo distratado — é o dado mais urgente depois do valor. PEDIR O CONTRATO.\nFORA DO PRAZO DE ARREPENDIMENTO — a data informada é 12/04/2026, então o 7º dia venceu em 19/04/2026, há quase oito meses. É distrato comum. Confirmar a data no contrato: veio solta na mensagem, sem dizer se é a data da assinatura ou do pagamento.\nA FORMA DE DEVOLUÇÃO ESTÁ COMO REEMBOLSO POR FALTA DE INFORMAÇÃO, não por apuração. A mensagem não diz como ele pagou. Se tiver sido cartão, muda para Estorno Cartão — e aí a janela importa, porque um pagamento de abril de 2026 já passou do prazo de chargeback e provavelmente também do estorno pelo lojista, o que levaria a Estorno PIX, como foi decidido na Tatiane (500) e na Maria das Graças (504).\nO QUE EU PREENCHI SEM A MENSAGEM DIZER: empresa WAM, vendedora NG20 Empreendimentos Imobiliários S/A (CNPJ 19.829.219/0001-26), localização Caldas Novas/GO e fração 1/52. Isso saiu das outras 32 fichas de Praias do Lago da base, que são unânimes nesses pontos. Se o contrato mostrar outra vendedora, corrigir.\nCPF CONFERIDO: 051.559.171-82 tem dígitos verificadores válidos.\nPRÓXIMO PASSO: pedir o contrato. O valor já está fechado, então o que falta é identificar o imóvel — bloco, unidade e cota — sem o que o distrato não diz o que está sendo distratado. O extrato de cota continua valendo a pena para confirmar os R$ 7.343,55 e mostrar quantas parcelas seguem em aberto.",
     parcelas: [],
     arquivos: []
+  },
+  {
+    id: 525,
+    nome: "Leticia Batista Cardoso Machado",
+    cpf: "017.872.240-58",
+    rg: "3103704551 SJS II/RS",
+    estadoCivil: "Casado(a)",
+    profissao: "Bancária",
+    empresa: "GAV",
+    razaoSocial: "GAV Gramado Três Empreendimento Imobiliário SPE Ltda",
+    cnpj: "50.094.155/0001-02",
+    empreendimento: "Gran Garden Resort",
+    bloco: "B3",
+    apartamento: "105",
+    andar: "1",
+    cota: "20",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 75.034,54",
+    valorPago: "R$ 4.490,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 4.490,00 paga integralmente em 1x por PIX (Nº Documento RESV0820700093814895TAJKU82BE822D1F, 17/02/2026). Sinal de negócio de R$ 3.751,74 em 5x R$ 750,35 desde 05/03/2026, todas vencidas sem confirmação. Saldo de R$ 66.792,80 em 91x R$ 733,99 desde 05/08/2026 — 4 já venceram.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-02-17",
+    telefone: "(51) 98030-5666",
+    email: "leticiacardoso@bol.com.br",
+    endereco: "Rua do Tubarão, 1056, Casa, Bella Torres, Passo de Torres/SC, CEP 88980-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Gran Garden Resort — Estrada da Olaria, Mato Queimado, Gramado/RS, CEP 95.670-000. Bloco B3, 1º andar, apartamento 105, Cota 20. Apartamento de 2 quartos. É a 67ª ficha de Gran Garden na base.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 17/02/2026, há mais de nove meses, e o 7º dia venceu em 24/02/2026. É distrato comum.\nA CORRETAGEM FOI PAGA INTEGRALMENTE NUM PIX SÓ: R$ 4.490,00 de uma vez, em 17/02/2026, o próprio dia da assinatura. Nº Documento RESV0820700093814895TAJKU82BE822D1F, que não aparece em nenhuma outra ficha da base. Isso é diferente de quase todas as outras fichas, onde a corretagem é parcelada entre PIX e boletos — aqui ela saiu da conta dela inteira, à vista.\nO VALOR PAGO ESTÁ SUBESTIMADO — PEDIR O EXTRATO DE COTA. Lancei os R$ 4.490,00 da corretagem, que é o único valor comprovadamente pago. Mas o contrato corre desde fevereiro de 2026 e, até 02/12/2026, já venceu mais:\n  - sinal de negócio: as 5 parcelas de R$ 750,35, de 05/03/2026 a 05/07/2026, somando R$ 3.751,75;\n  - saldo: 4 das 91 parcelas de R$ 733,99, de 05/08/2026 a 05/11/2026, somando R$ 2.935,96.\nSomando com a corretagem dá R$ 11.177,71 nominais, ou 14,1% do contrato de R$ 79.524,54. Se ela vinha pagando, o valor real é quase dois e meio vezes o que está lançado. Mesmo caso da Sheila (507), da Mariana (510) e da Thamires (523), onde o extrato multiplicou o lançado.\nO INSTRUMENTO É PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão neste contrato: a corretagem foi PIX e o resto é boleto. Não existe estorno a pedir aqui.\nA PRÓXIMA PARCELA VENCE EM 05/12/2026, daqui a três dias. AVISAR PARA NÃO PAGAR enquanto o cancelamento não sair — são R$ 733,99 por mês, com 87 parcelas ainda por vencer.\nELA É BANCÁRIA, o que importa na abordagem: entende de fatura, estorno e prazo bancário, e vai cobrar precisão. Resposta por escrito e valores conferidos.\nA CORRETAGEM FOI RATEADA ENTRE TRÊS BENEFICIÁRIOS E DUAS LINHAS EM BRANCO: ANA PAULA SAFRA FRANCHINI (CPF 335.998.088-30 e CNPJ 39.268.996/0001-56, os dois no mesmo campo), REUTHER LINCOLN NOGUEIRA (CNPJ 53.874.915/0001-92), LELE EMPREENDIMENTOS IMOBILIARIOS E TURISTICOS LTDA (CNPJ 06.007.004/0001-88) e duas linhas com \"Não informado\". Duas linhas em branco num quadro de rateio é falha de transparência, igual às fichas 498/499, 508, 509, 517, 518, 519 e 522.\nVendedora: GAV Gramado Três Empreendimento Imobiliário SPE Ltda, CNPJ 50.094.155/0001-02 — a mesma da Gislaine (492/493) e do Juarez (518), também de Gran Garden.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo não traz o relatório com data, hora e IP. A data de 17/02/2026 saiu do fechamento do contrato e bate com a data do PIX. Como está fora do prazo de qualquer forma, isso não muda o desfecho.\nCônjuge: CLEITON DA ROCHA MACHADO, CPF 017.769.660-58, RG 3098825825 SJS II/RS, empresário, nascido em 14/09/1988, telefone (51) 99935-9573. Ele consta no quadro-resumo, então o distrato precisa da assinatura dele também.\nCasada, bancária, nascida em 24/06/1989. Mora em Passo de Torres/SC.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/525--contrato.pdf" }
+    ]
   }
 ];
