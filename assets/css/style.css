@@ -377,3 +377,32 @@ body {
 .state-emoji .ico    { width: 48px; height: 48px; color: var(--text-muted); stroke-width: 1.4; }
 .topbar-actions .btn { display: inline-flex; align-items: center; gap: 6px; }
 .topbar-actions .ico { width: 15px; height: 15px; }
+
+/* ---------- Barra de rolagem ----------
+   O padrão do navegador é um bloco cinza largo que destoa do resto.
+   Aqui ela fica fina, arredondada, sem setas e com a trilha invisível:
+   só o polegar aparece, e escurece ao passar o mouse.
+   São dois tratamentos, porque o site tem fundo claro e a sidebar
+   escura — num polegar escuro sobre fundo escuro ninguém enxerga.
+   `scrollbar-width`/`scrollbar-color` cobrem o Firefox; o bloco
+   `::-webkit-scrollbar` cobre Chrome, Edge e Safari. */
+* { scrollbar-width: thin; scrollbar-color: #c2cadb transparent; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: #c2cadb;
+  border-radius: 999px;
+  /* a borda transparente afina o polegar sem estreitar a área de clique */
+  border: 2.5px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background: #9aa6c0; background-clip: content-box; }
+::-webkit-scrollbar-thumb:active { background: var(--brand); background-clip: content-box; }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* sidebar: fundo escuro pede polegar claro */
+.sidebar, .menu { scrollbar-color: rgba(255,255,255,.22) transparent; }
+.menu::-webkit-scrollbar-thumb { background: rgba(255,255,255,.22); background-clip: content-box; }
+.menu::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,.38); background-clip: content-box; }
+.menu::-webkit-scrollbar-thumb:active { background: var(--sidebar-active); background-clip: content-box; }

@@ -838,3 +838,20 @@ textarea.codigo {
   transition: opacity .4s ease, transform .4s ease;
 }
 .aviso-rapido.saindo { opacity: 0; transform: translateX(-50%) translateY(8px); }
+
+/* ---------- Barra de rolagem ----------
+   Mesma ideia do site: fina, arredondada, trilha invisível, só o
+   polegar visível. Usa as cores da paleta daqui em vez das do hub. */
+* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+  border: 2.5px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--border-forte); background-clip: content-box; }
+::-webkit-scrollbar-thumb:active { background: var(--brand); background-clip: content-box; }
+::-webkit-scrollbar-corner { background: transparent; }
