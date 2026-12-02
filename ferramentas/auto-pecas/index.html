@@ -70,6 +70,27 @@ tr:last-child td{border-bottom:none}
 /* Separador de dia */
 .dia-header td{background:#f5f7fc;font-weight:700;font-size:.8rem;color:#3160f5;padding:8px 14px;border-bottom:1px solid #e3e8f2}
 .dia-subtotal td{background:#fafbfe;font-size:.8rem;color:#6b7690;padding:6px 14px;border-bottom:2px solid #e3e8f2;font-weight:600}
+
+/* ---------- Barra de rolagem ----------
+   Larga e sempre visível, de propósito. Cada ferramenta roda num
+   iframe próprio e o CSS do site não entra aqui, então a regra
+   precisa existir em cada uma — senão volta a barra padrão do
+   navegador, que no Linux só aparece quando o mouse passa por cima. */
+* { scrollbar-width: auto; scrollbar-color: #8f9cb8 #dfe4ee; }
+
+::-webkit-scrollbar { width: 26px; height: 26px; }
+::-webkit-scrollbar-track { background: #dfe4ee; }
+::-webkit-scrollbar-thumb {
+  background: #8f9cb8;
+  border-radius: 13px;
+  border: 5px solid #dfe4ee;   /* respiro: o polegar fica com ~16px */
+  min-height: 56px;
+}
+::-webkit-scrollbar-thumb:hover { background: #6f7e9e; }
+::-webkit-scrollbar-thumb:active { background: #3160f5; }
+::-webkit-scrollbar-corner { background: #dfe4ee; }
+
+html { overflow-y: scroll; }
 </style>
 </head>
 <body>
