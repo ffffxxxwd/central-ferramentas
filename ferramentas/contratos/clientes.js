@@ -25083,5 +25083,43 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/539--contrato.pdf" }
     ]
+  },
+  {
+    id: 540,
+    nome: "Jailma Gomes da Cruz",
+    cpf: "065.571.445-61",
+    rg: "2103767160 SSP/BA",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Psicóloga",
+    empresa: "WAM",
+    razaoSocial: "W50 Empreendimentos Imobiliários Ltda.",
+    cnpj: "33.770.634/0001-82",
+    empreendimento: "Búzios Fractional Resort",
+    bloco: "03",
+    apartamento: "3202",
+    andar: "",
+    cota: "18",
+    fracao: "1/52",
+    localizacao: "Armação dos Búzios/RJ",
+    valorTotal: "R$ 36.533,79",
+    valorPago: "R$ 2.800,00",
+    formaPagamentoEntrada: "Sem entrada. Serviços de Intermediação de R$ 2.800,00 à parte, devidos à WAM Comercialização S.A. (CNPJ 17.919.649/0001-03), pagos em 12x R$ 233,33 no cartão de crédito pela Cielo. O preço da cota, R$ 36.533,79, é pago em 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 377,96 em boleto a partir de 10/05/2027 — nenhum boleto venceu ainda.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-28",
+    telefone: "(87) 99642-1636",
+    email: "jailmax020@gmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente aos Serviços de Intermediação",
+    observacoes: "Búzios Fractional Resort — Avenida Tucuns, 0, Hotel Residência, São José, Lote 01, Armação dos Búzios/RJ. Bloco 03, unidade 3202, Cota 18. Matrícula 5.721, Ofício Único de Registro de Imóveis da Comarca de Armação de Búzios/RJ.\nContrato nº 320292.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 05/12/2026 — assinado em 28/11/2026 e hoje é 03/12/2026. Restam dois dias.\nA CARTA DE ARREPENDIMENTO ESTÁ COM A COTA ERRADA. A carta assinada, datada de Maceió/AL em 03/12/2026, pede o distrato da \"cota n° 27\". O contrato é da COTA 18, bloco 03, unidade 3202. O número 27 não aparece em lugar nenhum do contrato. CORRIGIR A CARTA PARA COTA 18 E REASSINAR ANTES DE POSTAR, senão a WAM tem como alegar que a notificação não corresponde ao contrato e derrubar a tempestividade. A carta está anexada nesta ficha como está.\nPOSTAR COM AR ATÉ 05/12/2026. A cláusula 6 exige \"carta registrada enviada à VENDEDORA, com aviso de recebimento\" para demonstrar o exercício tempestivo. Postar hoje ou amanhã e guardar o comprovante — o prazo conta pela postagem.\nA CLÁUSULA 6 TEM DUAS ARMADILHAS. Primeira: restringe o arrependimento aos contratos \"firmados em estandes de vendas e fora da sede do incorporador\". Segunda: diz que a adquirente não terá o direito \"se tiver conhecido o Empreendimento\". Ela assinou em Armação dos Búzios, onde fica o resort, então a WAM vai tentar os dois argumentos. CONTRA-ARGUMENTO FORTE: a sede da vendedora W50 é em GOIÂNIA/GO (Avenida Deputado Jamel Cecílio, 2690, Jardim Goiás), conforme o próprio quadro-resumo — assinar em Búzios foi justamente FORA da sede do incorporador, que é o que a cláusula exige. Além disso o artigo 49 do CDC não admite essa restrição contratual.\nVALOR PAGO = R$ 2.800,00, os Serviços de Intermediação, devidos à WAM COMERCIALIZAÇÃO S.A. (CNPJ 17.919.649/0001-03). Pela regra, cartão entra pelo valor cheio: 12x R$ 233,33 no cartão de crédito pela Cielo.\nNENHUM BOLETO VENCEU: o preço da cota são 5x R$ 50,00 a partir de 15/12/2026 e 96x R$ 377,96 a partir de 10/05/2027. A primeira cobrança de boleto cai em 15/12/2026, daqui a doze dias. AVISAR PARA NÃO PAGAR.\nA DEVOLUÇÃO É POR ESTORNO NO CARTÃO e a passada tem cinco dias — está folgada dentro do prazo de chargeback, muito diferente das fichas 538 e 539. Por ser parcelado em 12x, o estorno precisa derrubar as doze parcelas, não só a primeira.\nA CLÁUSULA 4 DIZ QUE A INTERMEDIAÇÃO FICA RETIDA em caso de distrato, \"salvo na hipótese de comprovado exercício do Direito de Arrependimento\". Aqui ela ESTÁ no prazo, então a exceção funciona a favor dela: exercido o arrependimento, os R$ 2.800,00 voltam.\nA FRAÇÃO AQUI É 1/52 DE VERDADE: o contrato diz \"Semanas de uso: 1 semana(s) por ano\". Diferente dos contratos de Kawana e Porto 2 Life, que dizem 2 semanas. Confere com as outras 9 fichas de Búzios Fractional da base.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento 8LUDOQIBXP-82FFKSS-S3G6IICYWE7G57-Q6JVV), sem relatório com data, hora e IP. A data de 28/11/2026 saiu do quadro-resumo.\nO CONTRATO NÃO TRAZ O ENDEREÇO RESIDENCIAL DELA — o formulário de Búzios não tem esse campo, diferente do de Kawana. A carta foi assinada em Maceió/AL. PEDIR O ENDEREÇO, que o distrato precisa dele.\nVieram duas cópias do mesmo contrato no zip, com texto idêntico e binários diferentes. Guardei uma.\nTestemunha: Jean Philippe Leon Koch, CPF não informado, listado duas vezes como \"primeira testemunha\" — o contrato não tem segunda testemunha preenchida.\nVendedora: W50 Empreendimentos Imobiliários Ltda., CNPJ 33.770.634/0001-82, sede em Goiânia/GO.\nPsicóloga, solteira, nascida em 17/11/2000 — tinha 26 anos na assinatura. Mesma profissão da Mariana da ficha 539.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/540--contrato.pdf" },
+      { titulo: "Carta de arrependimento (03/12/2026)", arquivo: "contratos-pdf/540--carta-arrependimento.pdf" }
+    ]
   }
 ];
