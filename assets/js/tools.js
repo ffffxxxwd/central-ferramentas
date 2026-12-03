@@ -45,6 +45,15 @@ window.FERRAMENTAS = [
     pronta: true
   },
   {
+    id: "termo-distrato-laghetto-golden",
+    nome: "Distrato Laghetto Golden",
+    descricao: "Termo de distrato no formato de quadro-geral que a Laghetto Golden assina: seções A a D, deduções e dados bancários. Duas folhas.",
+    icone: "documento",
+    categoria: "Laghetto",
+    url: "ferramentas/termo-distrato-laghetto-golden/index.html",
+    pronta: true
+  },
+  {
     id: "termo-distrato-laghetto",
     nome: "Termo de Distrato Laghetto",
     descricao: "Termo de distrato de compra de unidade imobiliária — modelo Laghetto (GVP Participações). Mesma estrutura dos modelos GAV e WAM.",

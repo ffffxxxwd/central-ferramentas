@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termo de Distrato | Laghetto Golden</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="toolbar no-print">
+  <div class="toolbar__title">
+    <div>
+      <strong>Termo de Distrato — Laghetto Golden</strong>
+      <small>Modelo em quadro-geral, igual ao que a Laghetto assina</small>
+    </div>
+  </div>
+  <div class="toolbar__actions">
+    <button type="button" class="btn" id="btnEdit" aria-pressed="false">Editar documento</button>
+    <button type="button" class="btn" id="btnBase" title="Desfaz as edições de texto e volta o documento ao modelo">Documento base</button>
+    <button type="button" class="btn" id="btnCaber" aria-pressed="false" title="Encolhe a folha pra caber na tela. Não muda o PDF.">Caber na tela</button>
+    <button type="button" class="btn" id="btnLimpar">Limpar</button>
+    <button type="button" class="btn btn-primary" id="btnPdf">Gerar PDF</button>
+  </div>
+</header>
+
+<p class="edit-aviso">Modo edição ligado: clique em qualquer texto do documento para alterar. As mudanças ficam salvas até você usar "Documento base".</p>
+
+<div class="wrap">
+
+  <!-- ====================== FORMULÁRIO ====================== -->
+  <form class="painel no-print" id="form" autocomplete="off">
+
+    <section class="bloco">
+      <h2>A — Distratante comprador</h2>
+      <div class="campo">
+        <label for="f_nome">Nome</label>
+        <input type="text" id="f_nome" data-doc="d_nome">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_nasc">Data de nascimento</label>
+          <input type="text" id="f_nasc" data-doc="d_nasc" placeholder="00/00/0000">
+        </div>
+        <div class="campo">
+          <label for="f_nac">Nacionalidade</label>
+          <input type="text" id="f_nac" data-doc="d_nac" value="BRASILEIRO (A)">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_ec">Estado civil</label>
+          <input type="text" id="f_ec" data-doc="d_ec" placeholder="UNIÃO ESTÁVEL">
+        </div>
+        <div class="campo">
+          <label for="f_prof">Profissão</label>
+          <input type="text" id="f_prof" data-doc="d_prof">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_rg">CI/RG — Órgão Exp.</label>
+          <input type="text" id="f_rg" data-doc="d_rg">
+        </div>
+        <div class="campo">
+          <label for="f_cpf">CPF</label>
+          <input type="text" id="f_cpf" data-doc="d_cpf" data-mascara="cpf" inputmode="numeric" placeholder="000.000.000-00">
+        </div>
+      </div>
+
+      <div class="campo">
+        <label class="marcar"><input type="checkbox" id="f_temConj"> Tem cônjuge no termo</label>
+      </div>
+      <div id="boxConj" hidden>
+        <div class="campo">
+          <label for="f_conj">Cônjuge</label>
+          <input type="text" id="f_conj" data-doc="d_conj">
+        </div>
+        <div class="linha">
+          <div class="campo">
+            <label for="f_conj_prof">Profissão</label>
+            <input type="text" id="f_conj_prof" data-doc="d_conj_prof">
+          </div>
+          <div class="campo">
+            <label for="f_conj_cpf">CPF</label>
+            <input type="text" id="f_conj_cpf" data-doc="d_conj_cpf" data-mascara="cpf" inputmode="numeric">
+          </div>
+        </div>
+        <div class="linha">
+          <div class="campo">
+            <label for="f_conj_nasc">Data nascimento</label>
+            <input type="text" id="f_conj_nasc" data-doc="d_conj_nasc" placeholder="00/00/0000">
+          </div>
+          <div class="campo">
+            <label for="f_conj_rg">CI/RG — Órgão Exp.</label>
+            <input type="text" id="f_conj_rg" data-doc="d_conj_rg">
+          </div>
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="f_end">Endereço</label>
+        <input type="text" id="f_end" data-doc="d_end">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_bairro">Bairro</label>
+          <input type="text" id="f_bairro" data-doc="d_bairro">
+        </div>
+        <div class="campo">
+          <label for="f_cep">CEP</label>
+          <input type="text" id="f_cep" data-doc="d_cep" data-mascara="cep" inputmode="numeric">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_cidade">Cidade</label>
+          <input type="text" id="f_cidade" data-doc="d_cidade">
+        </div>
+        <div class="campo">
+          <label for="f_uf">UF</label>
+          <input type="text" id="f_uf" data-doc="d_uf">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_tel">Celular</label>
+          <input type="text" id="f_tel" data-doc="d_tel">
+        </div>
+        <div class="campo">
+          <label for="f_email">Email</label>
+          <input type="text" id="f_email" data-doc="d_email">
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>B — Distratante vendedora</h2>
+      <div class="campo">
+        <label for="f_razao">Razão Social</label>
+        <input type="text" id="f_razao" data-doc="d_razao">
+      </div>
+      <div class="campo">
+        <label for="f_cnpj">CNPJ</label>
+        <input type="text" id="f_cnpj" data-doc="d_cnpj" data-mascara="cnpj" inputmode="numeric">
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>C — Objeto, valor pago e deduções</h2>
+      <div class="campo">
+        <label for="f_unidade">Unidade</label>
+        <input type="text" id="f_unidade" data-doc="d_unidade" placeholder="B214/08-CP">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_emp">Empreendimento</label>
+          <input type="text" id="f_emp" data-doc="d_emp">
+        </div>
+        <div class="campo">
+          <label for="f_ncontrato">Nº do contrato</label>
+          <input type="text" id="f_ncontrato" data-doc="d_ncontrato">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_dcontrato">Data do contrato</label>
+          <input type="text" id="f_dcontrato" data-doc="d_dcontrato" placeholder="00/00/0000">
+        </div>
+        <div class="campo">
+          <label for="f_qtdpagas">Parcelas pagas</label>
+          <input type="text" id="f_qtdpagas" data-doc="d_qtdpagas" inputmode="numeric">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_pago">Valor pago no contrato</label>
+        <input type="text" id="f_pago" data-mascara="dinheiro" inputmode="numeric" placeholder="0,00">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_taxa">50% taxa adm.</label>
+          <input type="text" id="f_taxa" data-mascara="dinheiro" inputmode="numeric" value="0,00">
+        </div>
+        <div class="campo">
+          <label for="f_fruicao">Fruição</label>
+          <input type="text" id="f_fruicao" data-mascara="dinheiro" inputmode="numeric" value="0,00">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_iptu">IPTU</label>
+          <input type="text" id="f_iptu" data-mascara="dinheiro" inputmode="numeric" value="0,00">
+        </div>
+        <div class="campo">
+          <label for="f_cond">Condomínio</label>
+          <input type="text" id="f_cond" data-mascara="dinheiro" inputmode="numeric" value="0,00">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_restituido">Valor já restituído em termo anterior</label>
+        <input type="text" id="f_restituido" data-mascara="dinheiro" inputmode="numeric" placeholder="0,00">
+        <p class="dica">Só preencha num segundo distrato, quando parte do saldo já voltou. Some aqui o que a vendedora já pagou — não é dedução, é abatimento.</p>
+      </div>
+      <p class="dica" id="dicaSaldo">Saldo a receber: calculado automaticamente.</p>
+    </section>
+
+    <section class="bloco">
+      <h2>D — Forma de recebimento</h2>
+      <div class="campo">
+        <label for="f_forma">Forma</label>
+        <select id="f_forma">
+          <option value="restituicao">Restituição / reembolso</option>
+          <option value="confissao">Confissão de dívida</option>
+          <option value="sem">Sem saldo a receber</option>
+        </select>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_qtdreceber">Parcelas a receber</label>
+          <input type="text" id="f_qtdreceber" data-doc="d_qtdreceber" inputmode="numeric" value="1">
+          <p class="dica">1 = pagamento à vista.</p>
+        </div>
+        <div class="campo">
+          <label for="f_vparcela">Valor da parcela</label>
+          <input type="text" id="f_vparcela" data-mascara="dinheiro" inputmode="numeric" placeholder="0,00">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_tipoconta">Tipo de conta</label>
+          <select id="f_tipoconta">
+            <option value="">—</option>
+            <option value="corrente">Corrente</option>
+            <option value="poupanca">Poupança</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f_pessoa">Pessoa</label>
+          <select id="f_pessoa">
+            <option value="fisica">Física</option>
+            <option value="juridica">Jurídica</option>
+          </select>
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_banco">Banco</label>
+          <input type="text" id="f_banco" data-doc="d_banco">
+        </div>
+        <div class="campo">
+          <label for="f_ag">Agência</label>
+          <input type="text" id="f_ag" data-doc="d_ag">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_conta">Conta nº</label>
+          <input type="text" id="f_conta" data-doc="d_conta">
+        </div>
+        <div class="campo">
+          <label for="f_dig">Díg.</label>
+          <input type="text" id="f_dig" data-doc="d_dig">
+        </div>
+      </div>
+      <div class="campo">
+        <label class="marcar"><input type="checkbox" id="f_terceiro"> Titularidade de terceiro</label>
+      </div>
+      <div class="campo">
+        <label for="f_titular">Titularidade</label>
+        <input type="text" id="f_titular" data-doc="d_titular">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_titcpf">CPF/CNPJ</label>
+          <input type="text" id="f_titcpf" data-doc="d_titcpf">
+        </div>
+        <div class="campo">
+          <label for="f_pix">Chave Pix</label>
+          <input type="text" id="f_pix" data-doc="d_pix">
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Fecho e assinaturas</h2>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_cidadeass">Cidade da assinatura</label>
+          <input type="text" id="f_cidadeass" value="Gramado - RS">
+        </div>
+        <div class="campo">
+          <label for="f_data">Data</label>
+          <input type="date" id="f_data">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_foro">Foro</label>
+        <input type="text" id="f_foro" data-doc="d_foro" value="Porto Alegre – RS">
+      </div>
+      <div class="campo">
+        <label for="f_repvend">Representante da vendedora</label>
+        <input type="text" id="f_repvend" data-doc="d_repvend">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_t1">1ª testemunha</label>
+          <input type="text" id="f_t1" data-doc="d_t1" value="Ayslan Nunes de Araujo">
+        </div>
+        <div class="campo">
+          <label for="f_t1cpf">CPF</label>
+          <input type="text" id="f_t1cpf" data-doc="d_t1cpf" value="401.634.798-01">
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_t2">2ª testemunha</label>
+          <input type="text" id="f_t2" data-doc="d_t2" value="Adriele Goncalves Tozzi">
+        </div>
+        <div class="campo">
+          <label for="f_t2cpf">CPF</label>
+          <input type="text" id="f_t2cpf" data-doc="d_t2cpf" value="038.320.530-18">
+        </div>
+      </div>
+    </section>
+  </form>
+
+  <!-- ====================== DOCUMENTO ====================== -->
+  <div class="palco" id="palco">
+
+    <!-- ---------- Folha 1 ---------- -->
+    <div class="folha" id="folha1">
+      <div class="folha__corpo">
+        <div class="doc-logo"><img src="images/logo-laghetto.png" alt="Laghetto Golden"></div>
+        <hr class="doc-rule">
+
+        <p class="doc-titulo" id="d_titulo">TERMO DE DISTRATO AO CONTRATO PARTICULAR DE PROMESSA DE COMPRA E VENDA</p>
+
+        <table class="quadro">
+          <colgroup><col style="width:19px"><col style="width:20%"><col style="width:20%"><col style="width:20%"><col><col></colgroup>
+          <tr><th class="quadro__topo" colspan="6">QUADRO GERAL</th></tr>
+
+          <tr>
+            <td class="faixa" rowspan="10"><span>A – DISTRATANTE COMPRADOR</span></td>
+            <td colspan="3"><span class="rot">Nome: </span><span class="val" id="d_nome"></span></td>
+            <td colspan="2"><span class="rot">Data de nascimento: </span><span class="val" id="d_nasc"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="2"><span class="rot">Nacionalidade: </span><span class="val" id="d_nac"></span></td>
+            <td colspan="2"><span class="rot">Estado civil: </span><span class="val" id="d_ec"></span></td>
+            <td><span class="rot">Profissão: </span><span class="val" id="d_prof"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">CPF: </span><span class="val" id="d_cpf"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">CI/RG – Órgão Exp.: </span><span class="val" id="d_rg"></span></td>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Cônjuge: </span><span class="val" id="d_conj"></span></td>
+            <td><span class="rot">Profissão: </span><span class="val" id="d_conj_prof"></span></td>
+            <td><span class="rot">CPF: </span><span class="val" id="d_conj_cpf"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Data nascimento: </span><span class="val" id="d_conj_nasc"></span></td>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">CI/RG – Órgão Exp.: </span><span class="val" id="d_conj_rg"></span></td>
+            <td colspan="2"></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Endereço: </span><span class="val" id="d_end"></span></td>
+            <td><span class="rot">Bairro: </span><span class="val" id="d_bairro"></span></td>
+            <td><span class="rot">CEP: </span><span class="val" id="d_cep"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Cidade: </span><span class="val" id="d_cidade"></span></td>
+            <td colspan="2"><span class="rot">UF: </span><span class="val" id="d_uf"></span></td>
+          </tr>
+          <tr>
+            <td colspan="5">
+              <div><span class="rot">Telefones: Celular - </span><span class="val" id="d_tel"></span></div>
+              <div><span class="rot">Email: </span><span class="val" id="d_email"></span></div>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="faixa" rowspan="2"><span>B – DIST. VEND.</span></td>
+            <td colspan="5"><span class="rot">Razão Social: </span><span class="val" id="d_razao"></span></td>
+          </tr>
+          <tr><td colspan="5"><span class="rot">CNPJ: </span><span class="val" id="d_cnpj"></span></td></tr>
+
+          <tr>
+            <td class="faixa" rowspan="10"><span>C – OBJETO, VALOR PAGO E DEDUÇÕES</span></td>
+            <td colspan="5"><span class="rot">Unidade: </span><span class="val" id="d_unidade"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Empreendimento: </span><span class="val" id="d_emp"></span></td>
+            <td colspan="2"><span class="rot">Nº do contrato: </span><span class="val" id="d_ncontrato"></span></td>
+          </tr>
+          <tr><td colspan="5"><span class="rot">Data do contrato: </span><span class="val" id="d_dcontrato"></span></td></tr>
+          <tr><td colspan="5"><span class="rot">Valor pago no contrato: </span><span class="val" id="d_pago"></span></td></tr>
+          <tr><td colspan="5"><span class="rot">Quantidade de parcelas pagas: </span><span class="val" id="d_qtdpagas"></span></td></tr>
+          <tr><td colspan="5"><span class="rot">Deduções:</span></td></tr>
+          <tr><td colspan="5"><span class="rot">50% de taxa administrativa no contrato: </span><span class="val" id="d_taxa"></span></td></tr>
+          <tr>
+            <td colspan="5">
+              <div><span class="rot">Fruição: </span><span class="val" id="d_fruicao"></span></div>
+              <div><span class="rot">IPTU: </span><span class="val" id="d_iptu"></span></div>
+              <div><span class="rot">Condomínio: </span><span class="val" id="d_cond"></span></div>
+            </td>
+          </tr>
+          <tr id="linhaRestituido"><td colspan="5"><span class="rot">Valor já restituído em termo anterior: </span><span class="val" id="d_restituido"></span></td></tr>
+          <tr><td colspan="5"><span class="forte sublinha">Saldo a receber no contrato: <span id="d_saldo"></span></span></td></tr>
+        </table>
+
+        <table class="bloco-d">
+          <colgroup><col style="width:13%"><col style="width:20%"><col style="width:15%"><col style="width:20%"><col style="width:17%"><col></colgroup>
+          <tr><td colspan="6" class="forte">D - Forma de recebimento do saldo a receber:</td></tr>
+          <tr>
+            <td colspan="3"><span class="cx" id="ck_rest"> </span> Restituição/reembolso</td>
+            <td colspan="3"><span class="cx" id="ck_conf"> </span> Confissão de dívida</td>
+          </tr>
+          <tr>
+            <td colspan="6"><span class="cx" id="ck_sem"> </span> Sem saldo a receber</td>
+          </tr>
+          <tr><td colspan="6" class="forte">Restituição/reembolso:</td></tr>
+          <tr>
+            <td colspan="3"><span class="rot">Saldo a receber no contrato: </span><span class="val" id="d_saldo2"></span></td>
+            <td colspan="3"><span class="rot">Quantidade de parcelas a receber: </span><span class="forte" id="d_qtdreceber"></span></td>
+          </tr>
+          <tr>
+            <td colspan="3"><span class="rot">Valor da parcela a receber: </span><span class="val" id="d_vparcela"></span></td>
+            <td colspan="2">(<span class="cx" id="ck_pf"> </span>) pessoa física</td>
+            <td>(<span class="cx" id="ck_pj"> </span>) pessoa jurídica</td>
+          </tr>
+          <tr>
+            <td colspan="2"><span class="rot">Tipo de conta: </span>(<span class="cx" id="ck_cc"> </span>) corrente</td>
+            <td>(<span class="cx" id="ck_poup"> </span>) poupança</td>
+            <td colspan="2"><span class="rot">Conta nº: </span><span class="val" id="d_conta"></span></td>
+            <td><span class="rot">Díg: </span><span class="val" id="d_dig"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2"><span class="rot">Banco: </span><span class="val" id="d_banco"></span></td>
+            <td><span class="rot">Agência: </span><span class="val" id="d_ag"></span></td>
+            <td colspan="3">(<span class="cx" id="ck_terc"> </span>) Titularidade de terceiro</td>
+          </tr>
+          <tr><td colspan="6"><span class="rot">Titularidade: </span><span class="val" id="d_titular"></span></td></tr>
+          <tr><td colspan="6"><span class="rot">CPF/CNPJ: </span><span class="val" id="d_titcpf"></span></td></tr>
+          <tr><td colspan="6"><span class="rot">Chave Pix: </span><span class="val" id="d_pix"></span></td></tr>
+          <tr><td colspan="6" class="nota-inc" id="d_nota">Parcelas a receber corrigidas mensalmente pelo INCC, com o primeiro vencimento em até <b>90 dias</b> posterior à data de recebimento deste instrumento devidamente assinado e com firma reconhecida.</td></tr>
+        </table>
+
+        <div class="rubricas">
+          <div class="rubrica"><span class="rubrica__cap">Rubrica</span><div class="rubrica__linha"></div></div>
+          <div class="rubrica"><span class="rubrica__cap">Rubrica</span><div class="rubrica__linha"></div></div>
+          <div class="rubrica"><span class="rubrica__cap">Rubrica</span><div class="rubrica__linha"></div></div>
+        </div>
+      </div>
+      <p class="doc-rodape">LAGHETTOGOLDEN.COM.BR</p>
+    </div>
+
+    <!-- ---------- Folha 2 ---------- -->
+    <div class="folha" id="folha2">
+      <div class="folha__corpo">
+        <div class="doc-logo"><img src="images/logo-laghetto.png" alt="Laghetto Golden"></div>
+        <hr class="doc-rule">
+
+        <p class="doc-p" id="d_intro">Por este instrumento particular, e na melhor forma de direito, as partes qualificadas no QUADRO GERAL acima, de comum acordo, ACORDAM E DECLARAM para todos os efeitos legais, em caráter irrevogável e irretratável.</p>
+
+        <p class="doc-p" id="d_cl1"><b>CLÁUSULA PRIMEIRA</b> - O presente Termo de Distrato tem como objeto o Contrato Particular de Compra e Venda a unidade devidamente identificada no QUADRO GERAL, <b>Letra C - Objeto</b>, e cancelado na data deste instrumento.</p>
+
+        <p class="doc-p" id="d_cl2"><b>CLÁUSULA SEGUNDA</b> - Na vigência do Contrato Particular de Compra e Venda, o DISTRATANTE COMPRADOR efetuou o pagamento conforme descrito no QUADRO GERAL, <b>Letra C – Valor pago</b>, fazendo jus ao recebimento do saldo, após as devidas deduções previstas contratualmente e devidamente neste instrumento especificadas.</p>
+
+        <p class="doc-p" id="d_p1"><b>Parágrafo Primeiro</b> – O DISTRATANTE COMPRADOR, após as devidas deduções, terá um saldo a receber que será restituído conforme a descrição no QUADRO GERAL, <b>Letra D - Forma de recebimento do saldo a receber</b>.</p>
+
+        <p class="doc-p" id="d_p2"><b>Parágrafo Segundo</b> – Por esta e na melhor forma de direito, a unidade imobiliária, anteriormente compromissada, volta à plena posse e propriedade da DISTRATANTE VENDEDORA, livre e desembaraçada de quaisquer ônus, que da mesma poderá dispor como melhor lhe convier.</p>
+
+        <p class="doc-p" id="d_p3"><b>Parágrafo Terceiro</b> - Neste ato as partes, reciprocamente, dão-se por plenas, gerais e irrevogavelmente quitadas, para nada mais repetirem ou exigirem a que título for, uma da outra, em decorrência do Contrato de Compra e Venda firmado e neste ato rescindido, atingindo o aqui acordado os herdeiros e sucessores.</p>
+
+        <p class="doc-p" id="d_cl3"><b>CLÁUSULA TERCEIRA</b> – As partes elegem do Foro da Comarca de <span id="d_foro"></span> para dirimir eventuais dúvidas e controvérsias oriundas do presente instrumento.</p>
+
+        <p class="doc-p" id="d_fecho" style="margin-top:12px">Assim, justas e de comum acordo, assinam o presente instrumento em 02 (duas) vias de igual teor e forma, se assinado manualmente, ou em arquivo PDF de versão única, se assinado eletronicamente, ambos para um só efeito, na presença de duas testemunhas, que também o assinam.</p>
+
+        <p class="doc-p" id="d_local" style="margin-top:14px"></p>
+
+        <div class="assinaturas">
+          <div class="ass-linha">
+            <div class="ass" style="flex:0 0 32%"></div>
+            <div class="ass">
+              <span class="ass__cap">Assinado por:</span>
+              <div class="ass__risco"></div>
+              <div class="ass__nome" id="d_repvend"></div>
+              <div class="ass__sub" id="d_razao2"></div>
+              <div class="ass__sub">Distratante vendedora</div>
+            </div>
+          </div>
+
+          <div class="ass-linha">
+            <div class="ass">
+              <span class="ass__cap">Assinado por:</span>
+              <div class="ass__risco"></div>
+              <div class="ass__nome" id="d_nome2"></div>
+              <div class="ass__sub">Distratante comprador</div>
+            </div>
+            <div class="ass" id="assConj">
+              <span class="ass__cap">Assinado por:</span>
+              <div class="ass__risco"></div>
+              <div class="ass__nome" id="d_conj2"></div>
+              <div class="ass__sub">Cônjuge</div>
+            </div>
+          </div>
+
+          <div class="ass-linha">
+            <div class="ass">
+              <span class="ass__cap">Assinado por:</span>
+              <div class="ass__risco"></div>
+              <div class="ass__nome" id="d_t1"></div>
+              <div class="ass__sub">CPF: <span id="d_t1cpf"></span></div>
+            </div>
+            <div class="ass">
+              <span class="ass__cap">Assinado por:</span>
+              <div class="ass__risco"></div>
+              <div class="ass__nome" id="d_t2"></div>
+              <div class="ass__sub">CPF: <span id="d_t2cpf"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="doc-rodape">LAGHETTOGOLDEN.COM.BR</p>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
