@@ -25009,5 +25009,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/537--contrato.pdf" }
     ]
+  },
+  {
+    id: 538,
+    nome: "Herman Pinheiro de Oliveira Carvalho",
+    cpf: "065.979.856-56",
+    rg: "MG13116847 PC/MG",
+    estadoCivil: "Casado(a)",
+    profissao: "Farmacêutico",
+    empresa: "WAM",
+    razaoSocial: "S.P.E. Mirante Investimento Imobiliários S/A",
+    cnpj: "18.622.215/0001-00",
+    empreendimento: "Kawana Residence",
+    bloco: "03",
+    apartamento: "506",
+    andar: "",
+    cota: "O/B",
+    fracao: "1/26",
+    localizacao: "Caldas Novas/GO",
+    valorTotal: "R$ 55.190,00",
+    valorPago: "R$ 6.100,00",
+    formaPagamentoEntrada: "Sem entrada. Serviços de Intermediação de R$ 6.100,00 à parte, devidos à WAM Comercialização S.A. (CNPJ 17.919.649/0001-03), pagos em 6x R$ 1.016,66 no cartão Mastercard crédito. O preço da cota, R$ 55.190,00, é pago em 3x R$ 50,00 em boleto a partir de 15/09/2026 — as 3 já venceram, quitação não confirmada — mais 84x R$ 655,24 em boleto a partir de 15/12/2026.",
+    formaReembolso: "Estorno PIX",
+    dataAssinatura: "2026-08-07",
+    telefone: "(34) 98837-3192",
+    email: "hermanpinheiro@yahoo.com.br",
+    endereco: "Rua Mateus, 294, Maravilha, Uberlândia/MG, CEP 38401-458",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente aos Serviços de Intermediação",
+    observacoes: "Kawana Residence — Avenida Caminho do Lago, \"Gleba 2\", Fazenda Santo Antônio das Lages, Caldas Novas/GO, CEP 75.690-000. Bloco 03, unidade 506, Cota O/B. Matrícula 77.345 e memorial R5-77.345, Cartório de Registro de Imóveis Leandro Félix, Comarca de Caldas Novas/GO. Patrimônio de afetação.\nFORA DO PRAZO DE ARREPENDIMENTO — assinado em 07/08/2026, em Caldas Novas, e o 7º dia venceu em 14/08/2026. Hoje é 03/12/2026, quase quatro meses depois. É distrato comum.\nVALOR PAGO = R$ 6.100,00, os Serviços de Intermediação. Pela regra, cartão entra pelo valor cheio: 6x R$ 1.016,66 no Mastercard crédito. A intermediação é devida à WAM COMERCIALIZAÇÃO S.A., CNPJ 17.919.649/0001-03 — a matriz, não a filial 0005-37 que apareceu no caso do Robson.\nAS 3 PARCELAS DE R$ 50,00 JÁ VENCERAM MAS A QUITAÇÃO NÃO ESTÁ CONFIRMADA: o preço da cota começa com 3x R$ 50,00 em boleto a partir de 15/09/2026, ou seja 15/09, 15/10 e 15/11 já passaram. São R$ 150,00 que podem elevar o valor pago para R$ 6.250,00. PEDIR O EXTRATO DA COTA para confirmar. Mesma situação da ficha 500.\nA PRIMEIRA PARCELA GRANDE VENCE EM 15/12/2026, daqui a doze dias: são 84x R$ 655,24, somando R$ 55.040,16, indo até 2033. AVISAR PARA NÃO PAGAR.\nFORMA DE DEVOLUÇÃO: ESTORNO PIX. O pagamento foi no cartão, mas o contrato é de 07/08/2026 e o prazo de chargeback junto à bandeira, de uns 90 dias, venceu por volta de 05/11/2026 — são 118 dias. Mesmo critério das fichas 500 e 478. PRECISA DA CHAVE PIX DELE, o campo está vazio e o distrato com Estorno PIX pede a chave.\nA CLÁUSULA 4 TENTA BLINDAR A INTERMEDIAÇÃO: diz que os R$ 6.100,00 ficam retidos pela intermediadora mesmo em caso de distrato, \"salvo na hipótese de comprovado exercício do Direito de Arrependimento\". Como ele está fora do prazo, a WAM vai usar isso. Contra-argumento: o artigo 67-A, I, da Lei 4.591/1964 permite a retenção da comissão, mas a cláusula 6 do mesmo quadro-resumo restringe o arrependimento a quem comprou em estande, e ele comprou em Caldas Novas, na própria sede — vale confirmar ONDE a venda foi fechada, porque isso muda o enquadramento.\nA FRAÇÃO AQUI É 1/26, NÃO 1/52: o contrato diz \"Semanas de uso: 2 semana(s) por ano\". ATENÇÃO: as outras 16 fichas de Kawana da base estão com 1/52, e dos contratos guardados 8 dizem 2 semanas (1/26) e 3 dizem 4 semanas (1/13) — nenhum diz 1 semana. PENDENTE DE AUDITORIA, não mexi nas outras.\nCÔNJUGE ANUENTE NO CONTRATO: Érika Aparecida Santos Carvalho Pinheiro, CPF 082.207.336-67, RG 08220733667 PCMG, farmacêutica, nascida em 19/05/1987, e-mail erikakarvalho@yahoo.com.br, telefone (34) 99202-1905. Casados em comunhão parcial. Ela assinou como anuente, mas pelo padrão da base a ficha fica só com o titular.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento SAIQJLOQCK-7CUULVK-75D4XAOM6XXC5L-OOAJ6), sem relatório com data, hora e IP. A data de 07/08/2026 saiu do quadro-resumo. Mesma limitação das fichas 476 e 500.\nVEM COM UM SEGUNDO CONTRATO EMBUTIDO: cessão de direitos de uso do Kawana Park por 3 anos, cedente TALLIN SPE LTDA (CNPJ 54.272.360/0001-71, Alameda Rio Negro 503, Alphaville, Barueri/SP). É o parque aquático, separado da cota. Checar se tem cobrança própria.\nTestemunhas: Wanderson Santos da Silveira (CPF não informado) e Yasmin Lorrane Silva Gomes (CPF 058.624.011-05).\nVendedora: S.P.E. Mirante Investimento Imobiliários S/A, CNPJ 18.622.215/0001-00 — a mesma de quase todas as fichas de Kawana. A ficha 248 está com TALLIN SPE LTDA como razão social, o que parece erro: a Tallin é a do parque, não a vendedora da cota.\nFarmacêutico, nascido em 28/04/1985, mora em Uberlândia/MG — a mais de 400 km de Caldas Novas.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/538--contrato.pdf" }
+    ]
   }
 ];
