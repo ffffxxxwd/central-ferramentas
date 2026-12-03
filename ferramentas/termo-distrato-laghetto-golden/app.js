@@ -260,8 +260,41 @@
     location.reload();
   });
 
+  /* O nome sugerido no "Salvar como PDF" sai do título da página: troca
+     antes de imprimir e devolve depois. Mesmo esquema dos outros termos. */
+  function nomeDoArquivo() {
+    var nome = $("f_nome").value.trim().replace(/\s+/g, " ");
+    // caixa de título: NOME DO CLIENTE -> Nome do Cliente
+    nome = nome.toLowerCase().replace(/(^|[\s'-])([a-zà-ÿ])/g, function (_, antes, letra) {
+      return antes + letra.toUpperCase();
+    });
+    // de/da/do/dos/das/e ficam minúsculos, menos no começo
+    nome = nome.replace(/\s(De|Da|Do|Dos|Das|E)\b/g, function (m) { return m.toLowerCase(); });
+    nome = nome.replace(/[\\/:*?"<>|]/g, "");   // o sistema de arquivos não aceita
+
+    var d = $("f_data").value;                 // aaaa-mm-dd
+    var dataBR = "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) {
+      var p = d.split("-");
+      dataBR = p[2] + "-" + p[1] + "-" + p[0];
+    }
+    var partes = ["Distrato"];
+    if (nome) partes.push(nome);
+    if (dataBR) partes.push(dataBR);
+    return partes.join(" - ");
+  }
+
   $("btnPdf").addEventListener("click", function () {
     if (document.body.classList.contains("editando")) $("btnEdit").click();
+
+    var tituloAntigo = document.title;
+    document.title = nomeDoArquivo();
+    var restaurar = function () {
+      document.title = tituloAntigo;
+      window.removeEventListener("afterprint", restaurar);
+    };
+    window.addEventListener("afterprint", restaurar);
+    setTimeout(restaurar, 60000);   // rede de segurança, se o afterprint não disparar
     window.print();
   });
 
