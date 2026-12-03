@@ -207,17 +207,36 @@ body.editando .edit-aviso { display: block; }
 /* ---------- Impressão ---------- */
 @media print {
   @page { size: A4; margin: 0; }
-  body { background: #fff; }
+  html, body { background: #fff; margin: 0; padding: 0; }
   .no-print, .toolbar, .painel, .edit-aviso { display: none !important; }
-  .wrap { display: block; padding: 0; }
-  .palco { display: block; }
+  .wrap { display: block; padding: 0; margin: 0; gap: 0; }
+  .palco { display: block; gap: 0; }
   .palco.caber .folha { transform: none; }
+
+  /* A folha impressa tem de ser IGUAL à da tela. Antes aqui havia
+     width:auto e min-height:auto: sem altura fixa o "margin-top:auto"
+     do rodapé não tinha espaço pra empurrar, o rodapé subia e a folha 2
+     vazava pro fim da primeira página. */
   .folha {
-    width: auto; min-height: auto; box-shadow: none;
-    padding: 12mm 14mm;
+    width: 210mm;
+    height: 297mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 10mm 13mm 8mm;
+    box-shadow: none;
+    overflow: hidden;
     page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
   }
-  .folha:last-child { page-break-after: auto; }
+  .folha:last-child { page-break-after: auto; break-after: auto; }
+
+  /* navegador tende a descartar borda e fundo na impressão */
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .quadro th, .quadro td, .bloco-d td { border: 1px solid #000 !important; }
+  .ass__risco, .rubrica__linha { border-top: 1px solid #000 !important; }
+  .ass__firma, .rubrica__firma, .doc-logo img { display: block !important; }
 }
 
 /* ---------- Barra de rolagem ---------- */
