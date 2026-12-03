@@ -140,11 +140,30 @@
   /* ---------- Gerar PDF com TEXTO DE VERDADE (dá pra copiar/pesquisar) ----------
      Usa o "Salvar como PDF" do próprio navegador (renderiza o texto real, não uma
      foto). O nome do arquivo já vai sugerido pelo título da página. */
+  /* O navegador tira o nome do "Salvar como PDF" do título da página do
+     TOPO. Como a ferramenta roda dentro de um iframe no hub, trocar só o
+     título daqui não adianta: o arquivo saía "Central de Ferramentas.pdf".
+     Troca nos dois e devolve depois. */
+  function trocarTitulo(novo) {
+    var guardados = [[document, document.title]];
+    document.title = novo;
+    try {
+      if (window.top !== window.self && window.top.document) {
+        guardados.push([window.top.document, window.top.document.title]);
+        window.top.document.title = novo;
+      }
+    } catch (e) { /* outra origem: sem acesso, segue só com o de dentro */ }
+    return function () {
+      guardados.forEach(function (par) {
+        try { par[0].title = par[1]; } catch (e) {}
+      });
+    };
+  }
+
   function gerarPDF(arquivo) {
-    var tituloAntigo = document.title;
-    document.title = arquivo;                 // vira o nome sugerido no "Salvar como PDF"
+    var devolver = trocarTitulo(arquivo);     // vira o nome sugerido no "Salvar como PDF"
     var restaurar = function () {
-      document.title = tituloAntigo;
+      devolver();
       window.removeEventListener("afterprint", restaurar);
     };
     window.addEventListener("afterprint", restaurar);
