@@ -287,6 +287,13 @@
     img.setAttribute("src", base + "?t=" + (window.__t || ""));
   });
 
+  // Assinatura que ainda nao existe no disco some em vez de virar icone
+  // quebrado: basta soltar o PNG na pasta images que ela aparece sozinha.
+  Array.prototype.forEach.call(document.querySelectorAll(".ass__firma, .rubrica__firma"), function (img) {
+    img.addEventListener("error", function () { img.style.display = "none"; });
+    if (img.complete && !img.naturalWidth) img.style.display = "none";
+  });
+
 
   if (!recuperar()) {
     var hoje = new Date();
