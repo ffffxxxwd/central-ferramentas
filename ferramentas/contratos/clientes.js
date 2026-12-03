@@ -24972,5 +24972,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/536--contrato.pdf" }
     ]
+  },
+  {
+    id: 537,
+    nome: "Jameson da Rocha Moreira",
+    cpf: "343.358.032-49",
+    rg: "12530 PM/AM",
+    estadoCivil: "Casado(a)",
+    profissao: "Aposentado",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto 2 Empreendimento Imobiliário SPE Ltda",
+    cnpj: "39.673.888/0001-69",
+    empreendimento: "Porto 2 Life Resort",
+    bloco: "07",
+    apartamento: "0208",
+    andar: "1",
+    cota: "12",
+    fracao: "1/26",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 79.186,09",
+    valorPago: "R$ 3.990,00",
+    formaPagamentoEntrada: "Sem entrada. Corretagem de R$ 3.990,00 paga integralmente no cartão Mastercard crédito parcelado em 6x R$ 665,00 (POS Rede, Nº Documento 24281396, primeira parcela vencendo em 27/12/2026 — nenhuma caiu ainda). Sinal de Negócio de R$ 3.959,29 em 4x R$ 989,82 a partir de 10/06/2027. Saldo de R$ 71.236,80 em 80x R$ 890,46 a partir de 10/10/2027.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-27",
+    telefone: "(92) 99456-4129",
+    email: "jamesondarochamoreira@gmail.com",
+    endereco: "Avenida Torquato Tapajós, 6740, Cond. River Park, Torre 15, Apto 012, Colônia Terra Nova, Manaus/AM, CEP 69093-415",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "Porto 2 Life Resort — Rua MA 01, Lote 03, s/n, Nossa Senhora do Ó – Muro Alto, Ipojuca/PE, CEP 55.900-000. Bloco 07, 1º andar, apartamento 0208, Cota 12. Apartamento de 1 quarto, área privativa 32,54 m², comum 37,35 m², total 69,89 m². Matrícula R.9-2.929, Livro 02-E, Registro Geral de Imóveis de Ipojuca/PE.\nContrato nº 372178.\nDENTRO DO PRAZO DE ARREPENDIMENTO, MAS VENCE AMANHÃ — assinado em 27/11/2026 às 13:40:57, o 7º dia cai em 04/12/2026 e hoje é 03/12/2026. É O CASO MAIS URGENTE DA BASE AGORA. Protocolar hoje. Se a exigência for carta registrada com AR, o prazo conta pela data da postagem — postar hoje e guardar o comprovante.\nNENHUMA COBRANÇA CAIU AINDA: a corretagem foi parcelada em 6x no cartão e a primeira parcela só vence em 27/12/2026. O sinal começa em 10/06/2027 e o saldo em 10/10/2027. Ou seja, dá para cancelar dentro do prazo e antes de sair um centavo da fatura — a melhor situação possível.\nVALOR PAGO = R$ 3.990,00, a corretagem inteira. Pela regra, cartão entra pelo valor cheio mesmo parcelado: são 6x R$ 665,00 no Mastercard crédito parcelado, POS Rede, Nº Documento 24281396. ATENÇÃO NO ESTORNO: por ser parcelado, o estorno precisa cancelar as 6 parcelas, não só a primeira. Conferir na fatura se a operadora baixou tudo.\nO INSTRUMENTO É CARTÃO DE CRÉDITO, ENTÃO A DEVOLUÇÃO É POR ESTORNO. Não há PIX, boleto nem depósito neste contrato — a corretagem foi toda no cartão, em parcela única de operação.\nCOMPROU EM GRAMADO UM IMÓVEL EM PERNAMBUCO E MORA EM MANAUS: a assinatura saiu em Gramado/RS (localização -29,3806 / -50,8727, que é Gramado), o resort fica em Ipojuca/PE e o endereço residencial é em Manaus/AM. Venda de balcão em viagem, a três mil quilômetros de casa e do empreendimento. Soma-se a isso ser aposentado, nascido em 10/04/1970, com parcelas do saldo indo até 2034 — vale levantar comprometimento de renda.\nA FRAÇÃO AQUI É 1/26, NÃO 1/52: o contrato diz \"PERÍODO DE UTILIZAÇÃO 2 semanas por Ano-Calendário\" e \"Fração/Cota em %: 0,0384615384615%\", que é exatamente 1/26. ATENÇÃO: as outras 49 fichas de Porto 2 Life da base estão com 1/52, mas os contratos guardados das fichas 494, 509, 522 e 526 também dizem 2 semanas — ou seja, o 1/52 delas provavelmente está errado. PENDENTE DE AUDITORIA, não mexi nas outras.\nAssinado por ZapSign, documento nº b572f8e6-8507-4111-8bee-01c36be6df5e, pelo celular Android dele em 27/11/2026 às 13:40:57. O lado da GAV (Jeferson A Ferreira e Krislany Silva como testemunhas) assinou às 13:37:39, três minutos antes, por integração automática.\nCasado, mas o contrato traz o cônjuge como \"Não informado\" em todos os campos — só ele assina.\nA CORRETAGEM FOI RATEADA ENTRE QUATRO BENEFICIÁRIOS, nenhum deles a vendedora: ANA PAULA SAFRA FRANCHINI (CNPJ 39.268.996/0001-56), OLAVIR RODRIGO FRANCHINI (48.657.384/0001-46), MISSIANE CARNEIRO LEITE (49.145.524/0001-60) e NATALIA GONCALVES DA SILVA COL (63.791.977/0001-94).\nVendedora: GAV Muro Alto 2 Empreendimento Imobiliário SPE Ltda, CNPJ 39.673.888/0001-69 — a mesma das outras 49 fichas de Porto 2 Life da base.\nHomônimo na base que NÃO é ele: ficha 355, Jameson Franca da Silva Santos, outro CPF, Areya Barra. Não é duplicata.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/537--contrato.pdf" }
+    ]
   }
 ];
