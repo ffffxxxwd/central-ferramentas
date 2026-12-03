@@ -260,6 +260,13 @@
 
   /* ---------- início ---------- */
 
+  // carimba as imagens pra nao pegar versao velha do cache
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-carimbo]"), function (img) {
+    var base = img.getAttribute("src").split("?")[0];
+    img.setAttribute("src", base + "?t=" + (window.__t || ""));
+  });
+
+
   if (!recuperar()) {
     var hoje = new Date();
     $("f_data").value = hoje.getFullYear() + "-" +
