@@ -129,6 +129,9 @@
     }
     texto("d_conj2", temConj ? $("f_conj").value.trim() : "");
 
+    // assinaturas já aplicadas do lado do escritório
+    document.body.classList.toggle("sem-firmas", !$("f_firmas").checked);
+
     // repetições entre as duas folhas
     texto("d_nome2", $("f_nome").value.trim());
     // a assinatura da empresa manda; vazia, repete a razão social do quadro B

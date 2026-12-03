@@ -168,7 +168,12 @@ input:focus, select:focus, textarea:focus {
 .ass-linha { display: flex; justify-content: space-between; gap: 26px; margin-bottom: 26px; }
 .ass { flex: 1 1 0; text-align: center; }
 .ass__cap { font-size: 6.5pt; color: #444; text-align: left; border: 1px solid #bbb; border-bottom: 0; padding: 0 4px; display: inline-block; }
-.ass__risco { border-top: 1px solid #000; margin-top: 18px; }
+/* a área da firma reserva sempre a mesma altura, com ou sem imagem,
+   pra que as linhas de assinatura fiquem alinhadas entre si */
+.ass__area { height: 26px; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.ass__firma { max-height: 26px; max-width: 96%; width: auto; display: block; margin-bottom: -2px; }
+body.sem-firmas .ass__firma { visibility: hidden; }
+.ass__risco { border-top: 1px solid #000; margin-top: 0; }
 .ass__nome { font-size: 8.6pt; font-weight: 700; margin-top: 2px; }
 .ass__sub { font-size: 8.6pt; }
 

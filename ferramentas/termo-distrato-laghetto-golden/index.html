@@ -298,6 +298,10 @@
         <input type="text" id="f_foro" data-doc="d_foro" value="Porto Alegre – RS">
       </div>
       <div class="campo">
+        <label class="marcar"><input type="checkbox" id="f_firmas" checked> Sair com as assinaturas do escritório</label>
+        <p class="dica">Aplica as assinaturas da vendedora e das duas testemunhas. O cliente e o cônjuge assinam à mão.</p>
+      </div>
+      <div class="campo">
         <label for="f_repvend">Representante da vendedora</label>
         <input type="text" id="f_repvend" data-doc="d_repvend">
         <p class="dica">Nome da pessoa que assina pela empresa.</p>
@@ -496,6 +500,7 @@
             <div class="ass" style="flex:0 0 32%"></div>
             <div class="ass">
               <span class="ass__cap">Assinado por:</span>
+              <div class="ass__area"><img class="ass__firma" src="images/assinatura-vendedora.png" alt=""></div>
               <div class="ass__risco"></div>
               <div class="ass__nome" id="d_repvend"></div>
               <div class="ass__sub" id="d_razao2"></div>
@@ -506,12 +511,14 @@
           <div class="ass-linha">
             <div class="ass">
               <span class="ass__cap">Assinado por:</span>
+              <div class="ass__area"></div>
               <div class="ass__risco"></div>
               <div class="ass__nome" id="d_nome2"></div>
               <div class="ass__sub">Distratante comprador</div>
             </div>
             <div class="ass" id="assConj">
               <span class="ass__cap">Assinado por:</span>
+              <div class="ass__area"></div>
               <div class="ass__risco"></div>
               <div class="ass__nome" id="d_conj2"></div>
               <div class="ass__sub">Cônjuge</div>
@@ -521,12 +528,14 @@
           <div class="ass-linha">
             <div class="ass">
               <span class="ass__cap">Assinado por:</span>
+              <div class="ass__area"><img class="ass__firma" src="images/assinatura-testemunha1.png" alt=""></div>
               <div class="ass__risco"></div>
               <div class="ass__nome" id="d_t1"></div>
               <div class="ass__sub">CPF: <span id="d_t1cpf"></span></div>
             </div>
             <div class="ass">
               <span class="ass__cap">Assinado por:</span>
+              <div class="ass__area"><img class="ass__firma" src="images/assinatura-testemunha2.png" alt=""></div>
               <div class="ass__risco"></div>
               <div class="ass__nome" id="d_t2"></div>
               <div class="ass__sub">CPF: <span id="d_t2cpf"></span></div>
