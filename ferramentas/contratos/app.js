@@ -267,10 +267,13 @@
     ["id", "nome", "cpf", "rg", "nacionalidade", "estadoCivil", "empreendimento", "bloco",
      "apartamento", "andar", "cota", "fracao", "localizacao", "empresa", "razaoSocial", "cnpj",
      "formaPagamentoEntrada", "formaReembolso", "dataAssinatura", "telefone", "email", "endereco",
-     "pix", "clausulaExtra", "assinaturaEmpresa", "referenciaValor", "observacoes", "notaEnvio", "profissao"].forEach(function (k) {
+     "pix", "clausulaExtra", "assinaturaEmpresa", "referenciaValor", "observacoes", "notaEnvio", "profissao",
+     "modeloDistrato"].forEach(function (k) {
       o[k] = txt(c[k]);
     });
     ["valorPago", "valorTotal", "corretagem", "sinal", "valorReembolso"].forEach(function (k) { o[k] = c[k]; });
+    // dados extras do modelo Laghetto Golden: passam inteiros, sem normalizar campo a campo
+    if (c.golden) o.golden = Object.assign({}, c.golden);
     var cj = c.conjuge || {};
     o.conjuge = { nome: txt(cj.nome), cpf: txt(cj.cpf), rg: txt(cj.rg), email: txt(cj.email) };
     o.arquivos = (c.arquivos || []).map(function (a) {
@@ -2342,9 +2345,127 @@
     document.body.removeChild(a);
   }
 
+  // ---------------------------------------------------------------
+  // Modelo Laghetto Golden: o termo em quadro-geral que a Laghetto
+  // assina de verdade, com seções A a D, deduções e dados bancários.
+  // A ficha entra nesse caminho quando traz modeloDistrato "golden".
+  // ---------------------------------------------------------------
+  var GOLDEN_PASTA = "termo-distrato-laghetto-golden";
+  var GOLDEN_CHAVE = "termo-distrato-laghetto-golden-v1";
+
+  function usaGolden(c) {
+    return String(c && c.modeloDistrato || "").toLowerCase() === "golden";
+  }
+
+  function soNumero(v) { return String(v == null ? "" : v).replace(/\D/g, ""); }
+
+  // "R$ 1.234,56" -> "1.234,56"; vazio continua vazio
+  function valorSimples(v) {
+    var n = num(v);
+    return n === null ? "" : moeda(n);
+  }
+
+  function gerarDistratoGolden(c, novaGuia) {
+    var g = c.golden || {};
+
+    // o cônjuge entra aqui mesmo com a regra geral de deixar fora das fichas:
+    // no modelo Golden ele é anuente e o quadro-geral tem lugar pra ele.
+    var temConj = !!(g.conjugeNome || (c.conjuge && c.conjuge.nome));
+
+    var campos = {
+      f_nome: (c.nome || "").toUpperCase(),
+      f_nasc: g.nascimento || "",
+      f_nac: "BRASILEIRO (A)",
+      f_ec: (c.estadoCivil || "").toUpperCase(),
+      f_prof: (c.profissao || "").toUpperCase(),
+      f_rg: c.rg || "",
+      f_cpf: c.cpf || "",
+
+      f_temConj: temConj,
+      f_conj: (g.conjugeNome || (c.conjuge && c.conjuge.nome) || "").toUpperCase(),
+      f_conj_prof: (g.conjugeProfissao || "").toUpperCase(),
+      f_conj_cpf: g.conjugeCpf || (c.conjuge && c.conjuge.cpf) || "",
+      f_conj_nasc: g.conjugeNascimento || "",
+      f_conj_rg: g.conjugeRg || (c.conjuge && c.conjuge.rg) || "",
+
+      f_end: g.endereco || c.endereco || "",
+      f_bairro: g.bairro || "",
+      f_cep: g.cep || "",
+      f_cidade: g.cidade || "",
+      f_uf: g.uf || "",
+      f_tel: c.telefone || "",
+      f_email: c.email || "",
+
+      f_razao: (c.razaoSocial || "").toUpperCase(),
+      f_cnpj: c.cnpj || "",
+
+      f_unidade: g.unidade || [c.bloco, c.apartamento, c.cota].filter(Boolean).join("/"),
+      f_emp: c.empreendimento || "",
+      f_ncontrato: g.numeroContrato || "",
+      f_dcontrato: g.dataContrato || dataBR(c.dataAssinatura) || "",
+
+      f_pago: valorSimples(c.valorPago),
+      f_qtdpagas: g.parcelasPagas == null ? "" : String(g.parcelasPagas),
+      f_taxa: valorSimples(g.taxaAdm) || "0,00",
+      f_fruicao: valorSimples(g.fruicao) || "0,00",
+      f_iptu: valorSimples(g.iptu) || "0,00",
+      f_cond: valorSimples(g.condominio) || "0,00",
+      f_restituido: valorSimples(g.jaRestituido),
+
+      f_forma: g.formaD || "restituicao",
+      f_qtdreceber: g.parcelasAReceber == null ? "1" : String(g.parcelasAReceber),
+      f_vparcela: valorSimples(c.valorReembolso) || valorSimples(c.valorPago),
+      f_tipoconta: g.tipoConta || "",
+      f_pessoa: g.pessoa || "fisica",
+      f_banco: g.banco || "",
+      f_ag: g.agencia || "",
+      f_conta: g.conta || "",
+      f_dig: g.digito || "",
+      f_terceiro: !!g.titularTerceiro,
+      f_titular: g.titular || c.nome || "",
+      f_titcpf: g.titularCpf || soNumero(c.cpf),
+      f_pix: c.pix || "",
+
+      f_cidadeass: g.cidadeAssinatura || "Gramado - RS",
+      f_data: g.dataAssinaturaTermo || hojeISO(),
+      f_foro: g.foro || "Porto Alegre – RS",
+      f_repvend: g.representante || "",
+      f_t1: g.testemunha1 || "Ayslan Nunes de Araujo",
+      f_t1cpf: g.testemunha1Cpf || "401.634.798-01",
+      f_t2: g.testemunha2 || "Adriele Goncalves Tozzi",
+      f_t2cpf: g.testemunha2Cpf || "038.320.530-18"
+    };
+
+    try {
+      // sem "edicoes": o documento sai do modelo limpo, sem sobra de outro cliente
+      localStorage.setItem(GOLDEN_CHAVE, JSON.stringify({ campos: campos }));
+    } catch (e) {
+      alert("Não consegui gravar os dados no navegador. Abra o distrato e preencha à mão.");
+      return;
+    }
+
+    if (novaGuia) { abrirEmSegundoPlano("../" + GOLDEN_PASTA + "/index.html"); return; }
+    try {
+      if (window.top !== window.self) {
+        window.top.location.href = "../../index.html#tool/" + GOLDEN_PASTA;
+        return;
+      }
+    } catch (e) { /* sem acesso ao topo */ }
+    location.href = "../" + GOLDEN_PASTA + "/index.html";
+  }
+
+  function hojeISO() {
+    var d = new Date();
+    return d.getFullYear() + "-" +
+      String(d.getMonth() + 1).padStart(2, "0") + "-" +
+      String(d.getDate()).padStart(2, "0");
+  }
+
   function gerarDistrato(id, novaGuia) {
     var c = acharCliente(id);
     if (!c) return;
+
+    if (usaGolden(c)) { gerarDistratoGolden(c, novaGuia); return; }
 
     var chave = empresaDe(c).chave;
     var pasta = empresaDe(c).pasta;
