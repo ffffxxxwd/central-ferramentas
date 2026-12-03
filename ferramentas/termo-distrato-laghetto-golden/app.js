@@ -54,6 +54,11 @@
 
   /* ---------- pintar o documento ---------- */
 
+  function escapar(s) {
+    return String(s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
   function texto(id, v) {
     var el = $(id);
     if (el) el.textContent = v == null ? "" : String(v);
@@ -137,6 +142,22 @@
     // a assinatura da empresa manda; vazia, repete a razão social do quadro B
     var assEmp = $("f_assEmpresa").value.trim();
     texto("d_razao2", assEmp || $("f_razao").value.trim());
+
+    // cláusula adicional: cada linha vira um parágrafo, a primeira numerada
+    var cl = $("f_clausula").value.trim();
+    var caixa = $("d_clausula");
+    if (caixa) {
+      if (!cl) {
+        caixa.innerHTML = "";
+      } else {
+        caixa.innerHTML = cl.split(/\n+/).map(function (linha, i) {
+          var texto = linha.trim();
+          if (!texto) return "";
+          var rotulo = i === 0 ? "<b>CLÁUSULA QUARTA</b> – " : "";
+          return '<p class="doc-p">' + rotulo + escapar(texto) + "</p>";
+        }).join("");
+      }
+    }
 
     // cidade e data do fecho
     var d = $("f_data").value;

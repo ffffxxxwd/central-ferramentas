@@ -300,6 +300,11 @@
         </div>
       </div>
       <div class="campo">
+        <label for="f_clausula">Cláusula adicional</label>
+        <textarea id="f_clausula" rows="5" placeholder="Entra como CLÁUSULA QUARTA, antes do fecho. Uma linha por parágrafo."></textarea>
+        <p class="dica">Use pra explicar o que foge do modelo — por exemplo, que o saldo deixa de ser parcelado e passa a ser pago à vista.</p>
+      </div>
+      <div class="campo">
         <label for="f_foro">Foro</label>
         <input type="text" id="f_foro" data-doc="d_foro" value="Porto Alegre – RS">
       </div>
@@ -498,6 +503,10 @@
         <p class="doc-p" id="d_p3"><b>Parágrafo Terceiro</b> - Neste ato as partes, reciprocamente, dão-se por plenas, gerais e irrevogavelmente quitadas, para nada mais repetirem ou exigirem a que título for, uma da outra, em decorrência do Contrato de Compra e Venda firmado e neste ato rescindido, atingindo o aqui acordado os herdeiros e sucessores.</p>
 
         <p class="doc-p" id="d_cl3"><b>CLÁUSULA TERCEIRA</b> – As partes elegem do Foro da Comarca de <span id="d_foro"></span> para dirimir eventuais dúvidas e controvérsias oriundas do presente instrumento.</p>
+
+        <!-- Cláusula quarta: entra só quando há algo a dizer além do modelo,
+             como a troca de um parcelamento anterior por pagamento à vista. -->
+        <div id="d_clausula"></div>
 
         <p class="doc-p" id="d_fecho" style="margin-top:12px">Assim, justas e de comum acordo, assinam o presente instrumento em 02 (duas) vias de igual teor e forma, se assinado manualmente, ou em arquivo PDF de versão única, se assinado eletronicamente, ambos para um só efeito, na presença de duas testemunhas, que também o assinam.</p>
 
