@@ -158,7 +158,13 @@ input:focus, select:focus, textarea:focus {
 .rubricas { display: flex; justify-content: flex-end; gap: 26px; margin-top: 10px; }
 .rubrica { text-align: center; min-width: 70px; }
 .rubrica__cap { font-size: 6.5pt; border: 1px solid #999; border-bottom: 0; padding: 0 5px; display: inline-block; }
-.rubrica__linha { border-top: 1px solid #999; height: 20px; }
+.rubrica__linha {
+  border-top: 1px solid #999; height: 20px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.rubrica__firma { max-height: 19px; max-width: 90%; width: auto; display: block; }
+body.sem-firmas .rubrica__firma { visibility: hidden; }
 
 /* ---------- Página 2 ---------- */
 .doc-p { margin: 0 0 7px; text-align: justify; }
