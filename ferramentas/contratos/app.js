@@ -268,7 +268,7 @@
      "apartamento", "andar", "cota", "fracao", "localizacao", "empresa", "razaoSocial", "cnpj",
      "formaPagamentoEntrada", "formaReembolso", "dataAssinatura", "telefone", "email", "endereco",
      "pix", "clausulaExtra", "assinaturaEmpresa", "referenciaValor", "observacoes", "notaEnvio", "profissao",
-     "modeloDistrato"].forEach(function (k) {
+     "modeloDistrato", "emailAbertura", "emailAssunto"].forEach(function (k) {
       o[k] = txt(c[k]);
     });
     ["valorPago", "valorTotal", "corretagem", "sinal", "valorReembolso"].forEach(function (k) { o[k] = c[k]; });
@@ -1054,7 +1054,9 @@
     ["valorReembolso", "Valor a devolver no distrato (só se for diferente do valor pago)", "full"],
     ["pix", "Chave PIX para reembolso", "full"], ["clausulaExtra", "Cláusula extra — entra no distrato logo abaixo do valor", "full"],
     ["assinaturaEmpresa", "Assinatura da empresa no distrato — escreva a razão social de quem assina (vazio = só o cliente assina)", "full"],
-    ["referenciaValor", "A que o valor se refere no distrato (vazio = \"referente ao sinal de proposta\")", "full"]
+    ["referenciaValor", "A que o valor se refere no distrato (vazio = \"referente ao sinal de proposta\")", "full"],
+    ["emailAssunto", "Assunto do e-mail (vazio = assunto padrão)", "full"],
+    ["emailAbertura", "Abertura do e-mail — a frase depois do \"Prezado(a)\" (vazio = texto padrão de distrato para assinatura)", "full"]
   ];
 
   function pegar(o, caminho) {
@@ -1669,9 +1671,19 @@
         " — " + (TEXTO_FORMA[formaReembolso(c)] || TEXTO_FORMA["Reembolso"]));
     }).join("\n");
 
+    // Quando a ficha traz uma abertura própria, o e-mail não é o de sempre:
+    // serve pra caso como um segundo termo, em que o cancelamento já foi feito.
+    var abertura = cs[0].emailAbertura || "";
+
+    // Se o modelo já imprime a chave PIX no documento, não faz sentido pedir
+    // pro cliente preencher — só o modelo Golden faz isso hoje.
+    var pixJaNoDoc = cs.every(function (c) {
+      return String(c.modeloDistrato || "").toLowerCase() === "golden" && txt(c.pix);
+    });
+
     // Agora sempre é 1 Termo consolidado, mesmo com N contratos.
     var passos = ["1. Confira os dados do termo;"];
-    if (precisaPix) {
+    if (precisaPix && !pixJaNoDoc) {
       passos.push((passos.length + 1) + ". Preencha a chave PIX para o reembolso no campo indicado no documento;");
     }
     passos.push((passos.length + 1) + ". Assine o termo e devolva respondendo a este e-mail.");
@@ -1680,12 +1692,13 @@
 
     var corpo =
       saudacao + "\n\n" +
-      "Segue em anexo " + termoTexto(1, true) +
-      (um ? " referente ao contrato" : " referente aos contratos") + " de multipropriedade abaixo, para assinatura:" +
+      (abertura || ("Segue em anexo " + termoTexto(1, true) +
+        (um ? " referente ao contrato" : " referente aos contratos") + " de multipropriedade abaixo, para assinatura:")) +
       "\n\n" + itens + "\n\n" +
       (um && !ovrEmail ? "" : "Total a devolver: " + rs(total) + porExtensoDe(total) +
         (ovrEmail ? " — " + (TEXTO_FORMA[formaReembolso(cs[0])] || TEXTO_FORMA["Reembolso"]) : "") + "\n\n") +
-      "Para darmos andamento ao cancelamento e à devolução dos valores, pedimos que:\n\n" +
+      (abertura ? "Para seguirmos com o pagamento, pedimos que:\n\n"
+                : "Para darmos andamento ao cancelamento e à devolução dos valores, pedimos que:\n\n") +
       passos.join("\n") + "\n\n" +
       notasEnvio(cs) +
       "Assim que recebermos o termo assinado, seguimos com o processo.\n\n" +
@@ -1696,8 +1709,8 @@
       ? nomeProprio(cs[0].nome)
       : cs.map(function (c) { return nomeProprio(c.nome); }).join(" e ");
 
-    var assunto = termoTexto(1) + " para assinatura — " + quem +
-      (um ? " — " + (cs[0].empreendimento || "") : "");
+    var assunto = cs[0].emailAssunto || (termoTexto(1) + " para assinatura — " + quem +
+      (um ? " — " + (cs[0].empreendimento || "") : ""));
 
     return { assunto: assunto, corpo: corpo, destinos: destinos };
   }
