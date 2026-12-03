@@ -131,7 +131,9 @@
 
     // repetições entre as duas folhas
     texto("d_nome2", $("f_nome").value.trim());
-    texto("d_razao2", $("f_razao").value.trim());
+    // a assinatura da empresa manda; vazia, repete a razão social do quadro B
+    var assEmp = $("f_assEmpresa").value.trim();
+    texto("d_razao2", assEmp || $("f_razao").value.trim());
 
     // cidade e data do fecho
     var d = $("f_data").value;

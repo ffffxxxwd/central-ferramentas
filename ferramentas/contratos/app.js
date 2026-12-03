@@ -2430,6 +2430,7 @@
       f_data: g.dataAssinaturaTermo || hojeISO(),
       f_foro: g.foro || "Porto Alegre – RS",
       f_repvend: g.representante || "",
+      f_assEmpresa: c.assinaturaEmpresa || "",
       f_t1: g.testemunha1 || "Ayslan Nunes de Araujo",
       f_t1cpf: g.testemunha1Cpf || "401.634.798-01",
       f_t2: g.testemunha2 || "Adriele Goncalves Tozzi",
