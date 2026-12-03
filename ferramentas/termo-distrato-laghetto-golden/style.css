@@ -121,9 +121,24 @@ input:focus, select:focus, textarea:focus {
 }
 
 /* ---------- Quadro geral ---------- */
-.quadro { width: 100%; border-collapse: collapse; table-layout: fixed; }
+/* Borda em cada célula pelo lado direito e de baixo, e a tabela fecha
+   em cima e à esquerda. Dá o mesmo traço único do border-collapse, mas
+   sem passar pelo algoritmo de colapso — que o Chrome descarta ao
+   imprimir quando a tabela está dentro de um flex com overflow hidden.
+   Era por isso que o PDF saía sem linhas. Espessura em pt pra não
+   arredondar pra zero se a impressora reduzir a escala. */
+.quadro {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  border-top: 0.75pt solid #000;
+  border-left: 0.75pt solid #000;
+}
 .quadro th, .quadro td {
-  border: 1px solid #000;
+  border: 0;
+  border-right: 0.75pt solid #000;
+  border-bottom: 0.75pt solid #000;
   padding: 1.3px 4px;
   vertical-align: middle;
   font-size: 8.9pt;
@@ -148,8 +163,20 @@ input:focus, select:focus, textarea:focus {
 .quadro .sublinha { text-decoration: underline; }
 
 /* ---------- Bloco D ---------- */
-.bloco-d { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: -1px; }
-.bloco-d td { border: 1px solid #000; padding: 1.3px 4px; font-size: 8.9pt; }
+.bloco-d {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  border-left: 0.75pt solid #000;
+}
+.bloco-d td {
+  border: 0;
+  border-right: 0.75pt solid #000;
+  border-bottom: 0.75pt solid #000;
+  padding: 1.3px 4px;
+  font-size: 8.9pt;
+}
 .cx { font-family: "Courier New", monospace; font-weight: 700; }
 
 .nota-inc { font-size: 8.6pt; }
@@ -234,8 +261,12 @@ body.editando .edit-aviso { display: block; }
 
   /* navegador tende a descartar borda e fundo na impressão */
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .quadro th, .quadro td, .bloco-d td { border: 1px solid #000 !important; }
-  .ass__risco, .rubrica__linha { border-top: 1px solid #000 !important; }
+  .quadro, .bloco-d { border-color: #000 !important; }
+  .quadro th, .quadro td, .bloco-d td {
+    border-right: 0.75pt solid #000 !important;
+    border-bottom: 0.75pt solid #000 !important;
+  }
+  .ass__risco, .rubrica__linha { border-top: 0.75pt solid #000 !important; }
   .ass__firma, .rubrica__firma, .doc-logo img { display: block !important; }
 }
 
