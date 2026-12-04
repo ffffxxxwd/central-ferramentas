@@ -25269,5 +25269,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/543--contrato.pdf" }
     ]
+  },
+  {
+    id: 544,
+    nome: "Rafael Gomes Lima de Carvalho",
+    cpf: "089.788.656-90",
+    rg: "MG15755900 PC/MG",
+    estadoCivil: "Solteiro(a)",
+    profissao: "",
+    empresa: "WAM",
+    razaoSocial: "W50 Empreendimentos Imobiliários Ltda.",
+    cnpj: "33.770.634/0001-82",
+    empreendimento: "Búzios Fractional Resort",
+    bloco: "09",
+    apartamento: "9202",
+    andar: "",
+    cota: "21",
+    fracao: "1/26",
+    localizacao: "Armação dos Búzios/RJ",
+    valorTotal: "R$ 53.827,58",
+    valorPago: "R$ 4.100,00",
+    formaPagamentoEntrada: "Sem entrada. Serviços de Intermediação de R$ 4.100,00 à parte, devidos à WAM Comercialização S.A., pagos em 10x R$ 410,00 no cartão de crédito pela Cielo. O preço da cota, R$ 53.827,58, é pago em 5x R$ 50,00 em boleto a partir de 15/12/2026 mais 96x R$ 558,10 em boleto a partir de 10/05/2027 — nenhum boleto venceu ainda.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-28",
+    telefone: "(31) 98200-4209",
+    email: "rafaglc.2020@gmail.com",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente aos Serviços de Intermediação",
+    observacoes: "Búzios Fractional Resort — Avenida Tucuns, 0, Hotel Residência, São José, Lote 01, Armação dos Búzios/RJ. Bloco 09, unidade 9202, Cota 21. Matrícula 5.721, Ofício Único de Registro de Imóveis da Comarca de Armação de Búzios/RJ.\nContrato nº 320296.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 05/12/2026 — assinado em 28/11/2026 e hoje é 03/12/2026. Restam dois dias. A cláusula 6 exige carta registrada com AR e o prazo conta pela data da postagem: POSTAR HOJE OU AMANHÃ e guardar o comprovante.\nVALOR PAGO = R$ 4.100,00, os Serviços de Intermediação, devidos à WAM COMERCIALIZAÇÃO S.A. Pela regra, cartão entra pelo valor cheio: 10x R$ 410,00 no cartão de crédito pela Cielo.\nA DEVOLUÇÃO É POR ESTORNO NO CARTÃO e a passada tem cinco dias — está folgada dentro do prazo de chargeback. Por ser parcelado em 10x, o estorno precisa derrubar as dez parcelas, não só as que já caíram.\nNENHUM BOLETO VENCEU: o preço da cota são 5x R$ 50,00 a partir de 15/12/2026 e 96x R$ 558,10 a partir de 10/05/2027. A primeira cobrança de boleto cai em 15/12/2026, daqui a doze dias. AVISAR PARA NÃO PAGAR.\nA CLÁUSULA 4 DIZ QUE A INTERMEDIAÇÃO FICA RETIDA em caso de distrato, \"salvo na hipótese de comprovado exercício do Direito de Arrependimento\". Ele ESTÁ no prazo, então a exceção funciona a favor dele: exercido o arrependimento, os R$ 4.100,00 voltam.\nA CLÁUSULA 6 TEM DUAS ARMADILHAS, as mesmas das fichas 540 e 541. Primeira: restringe o arrependimento aos contratos \"firmados em estandes de vendas e fora da sede do incorporador\". Segunda: tira o direito de quem \"tiver conhecido o Empreendimento\". Ele assinou em Armação dos Búzios, onde fica o resort. CONTRA-ARGUMENTO: a sede da vendedora W50 é em GOIÂNIA/GO, conforme o próprio quadro-resumo — assinar em Búzios foi justamente FORA da sede do incorporador. E o artigo 49 do CDC não admite essa restrição contratual.\nA FRAÇÃO AQUI É 1/26 E ISSO É NOVIDADE EM BÚZIOS: o contrato diz \"Semanas de uso: 2 semana(s) por ano\". As outras 11 fichas de Búzios Fractional da base são todas 1/52, e os contratos da Jailma (fichas 540 e 541), assinados NO MESMO DIA neste mesmo resort, dizem 1 semana. Ou seja, o Búzios vende os dois produtos — não é erro de cadastro, é cota de duas semanas mesmo. Isso reforça que a fração precisa sair do contrato e não de um padrão fixo.\nTRÊS CONTRATOS DO MESMO RESORT NO MESMO DIA: 320292 e 320301 são da Jailma Gomes da Cruz (fichas 540 e 541, bloco 03, 1 semana cada) e este 320296 é dele (bloco 09, 2 semanas). Numeração próxima e mesma data sugerem a mesma rodada de vendas, mas são clientes diferentes e sem ligação aparente.\nSEM CERTIFICADO DE ASSINATURA NO PDF: o arquivo traz só a marca d'água do GSign (documento EAW49WJB92-GCTWBSP-YV8XW0Q2P3H8CP-GK52J), sem relatório com data, hora e IP. A data de 28/11/2026 saiu do quadro-resumo.\nO CONTRATO NÃO TRAZ O ENDEREÇO RESIDENCIAL DELE — o formulário de Búzios não tem esse campo, igual às fichas 540 e 541. PEDIR O ENDEREÇO, que o distrato precisa dele.\nA PROFISSÃO VEIO COMO \"OUTRA\" no contrato, sem especificar. Pedir se for necessário no documento.\nTestemunha: Nelson Augusto da Costa, CPF não informado, listado duas vezes como \"primeira testemunha\" — o contrato não tem segunda testemunha preenchida. Mesmo defeito de formulário das fichas 540 e 541, mas lá a testemunha era outra (Jean Philippe Leon Koch).\nVendedora: W50 Empreendimentos Imobiliários Ltda., CNPJ 33.770.634/0001-82, sede em Goiânia/GO.\nSolteiro, nascido em 24/05/1990. Telefone de Minas Gerais e RG da PC/MG — mora em MG, a mais de mil quilômetros de Búzios.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/544--contrato.pdf" }
+    ]
   }
 ];
