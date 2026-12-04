@@ -341,6 +341,12 @@ const FIXOS = [
   { id: 173, desc: 'Custo octogésima entrada', valor: 460, tipo: 'gasto', cat: 'Trabalho', data: '2026-12-01' },
   { id: 174, desc: 'Octogésima primeira entrada (bruto)', valor: 5600, tipo: 'receita', cat: 'Trabalho', data: '2026-12-03' },
   { id: 175, desc: 'Custo octogésima primeira entrada', valor: 600, tipo: 'gasto', cat: 'Trabalho', data: '2026-12-03' },
+  // Gastos de anúncio dos últimos 60 dias (04/10 a 03/12/2026), que não vinham
+  // sendo anotados. Lançados juntos em 03/12. Os dois primeiros vêm arredondados
+  // do painel ("R$ 2,18 mil" e "R$ 12,3 mil"), então podem variar alguns reais.
+  { id: 176, desc: 'Campanha 60 dias — painel R$ 2,18 mil', valor: 2180, tipo: 'gasto', cat: 'Campanha', data: '2026-12-03' },
+  { id: 177, desc: 'Campanha 60 dias — painel R$ 12,3 mil (CPC R$ 7,06)', valor: 12300, tipo: 'gasto', cat: 'Campanha', data: '2026-12-03' },
+  { id: 178, desc: 'Campanha 60 dias — campanha nova', valor: 153.99, tipo: 'gasto', cat: 'Campanha', data: '2026-12-03' },
 ];
 
 let periodoAtual = 'tudo';
