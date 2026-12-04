@@ -25306,5 +25306,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/544--contrato.pdf" }
     ]
+  },
+  {
+    id: 545,
+    nome: "Fernando Cesar da Silva Fernandes Filho",
+    cpf: "349.050.338-45",
+    rg: "40242657 SSP/SP",
+    estadoCivil: "União estável",
+    profissao: "Tatuador",
+    empresa: "LAGHETTO",
+    razaoSocial: "Golden Laghetto Empreendimentos Imobiliários SPE Ltda",
+    cnpj: "23.585.934/0001-38",
+    empreendimento: "Golden Gramado Resort Laghetto",
+    bloco: "B",
+    apartamento: "120",
+    andar: "",
+    cota: "02",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 68.000,00",
+    valorPago: "R$ 900,00",
+    formaPagamentoEntrada: "Sem entrada. Parcela de intermediação de R$ 12.000,00 à parte, devida à LGM Participações Ltda (CNPJ 48.896.217/0004-09): 1x R$ 900,00 no cartão de crédito + 7x R$ 900,00 em boleto + 7x R$ 685,71 em boleto, sem datas de vencimento no quadro-resumo. Só o cartão está confirmado. O preço do imóvel, R$ 68.000,00, são 95 parcelas de R$ 715,79 a partir de 10/04/2027 — nenhuma venceu.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-01-05",
+    telefone: "(13) 98152-0661",
+    email: "fernandotattoopg@gmail.com",
+    endereco: "Rua Fumio Miyazi, 1209, apt 23, Guilhermina, Praia Grande/SP, CEP 11701-715",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à parcela de intermediação",
+    observacoes: "Golden Gramado Resort Laghetto — RS-235, KM 31, local \"Carazal\", zona urbana de Gramado/RS. Bloco B, unidade 120, Cota 02. Apartamento tipo 3, 1 quarto simples com cama extra: área privativa 45,7012 m², comum 53,7241 m², total 99,4253 m². Fração ideal no terreno 0,00284. Matrícula 32.785, Livro 02, e incorporação R-2/32.785, Cartório de Registro de Imóveis de Gramado/RS.\nContrato nº 22-B120/02.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO — assinado em 05/01/2026 e hoje é 03/12/2026, onze meses depois. É distrato comum.\nPRECISA DO EXTRATO DA COTA, É O ITEM MAIS IMPORTANTE DESTA FICHA. Confirmado por documento só o cartão: R$ 900,00. Mas a corretagem de R$ 12.000,00 tem mais 14 boletos — 7x R$ 900,00 e 7x R$ 685,71, somando R$ 11.100,00 — e o quadro-resumo NÃO traz as datas de vencimento deles. Com onze meses de contrato, é provável que a maior parte já tenha sido paga. Se tiver sido tudo, o valor pago vai de R$ 900,00 para R$ 12.000,00. PEDIR O EXTRATO antes de fechar qualquer valor.\nVALOR PAGO REGISTRADO = R$ 900,00, só a parcela do cartão de crédito. Pela regra, cartão entra pelo valor cheio, e aqui o cartão é uma parcela só. Boleto entra apenas pelo que foi quitado, e nenhuma quitação está confirmada.\nNADA DO PREÇO DO IMÓVEL VENCEU AINDA: são 95 parcelas de R$ 715,79 a partir de 10/04/2027, somando R$ 68.000,00. A primeira cai daqui a mais de um ano. Tudo o que saiu do bolso dele até agora é corretagem.\nA INTERMEDIAÇÃO NÃO É DA VENDEDORA: os R$ 12.000,00 são devidos à LGM PARTICIPAÇÕES LTDA, CNPJ 48.896.217/0004-09, e o próprio contrato registra que a comissão é \"devida exclusivamente a essa empresa\". A vendedora é a Golden Laghetto SPE. São duas empresas diferentes para cobrar — conferir de qual delas sai a devolução de cada parte.\nA CLÁUSULA DE RESCISÃO É ABUSIVA E VALE ATACAR. O contrato diz que, rescindido por culpa do comprador, as importâncias pagas serão devolvidas \"em até 30 dias após a data de concessão do Habite-se\", com dedução de 50% a título de perdas e danos, mais o princípio de pagamento, mais 0,5% ao mês sobre o valor atualizado do imóvel a título de fruição. Três pontos contra: a Súmula 543 do STJ manda devolver de imediato e em parcela única, não após o habite-se; a retenção de 50% é muito acima do que o STJ admite, que gira entre 10% e 25%; e cobrar fruição de imóvel que sequer foi entregue não se sustenta.\nO CONTRATO RENUNCIA AO ARREPENDIMENTO DO ART. 420 DO CÓDIGO CIVIL logo na abertura, mas ressalva expressamente o artigo 49 do CDC. Ou seja, o direito de arrependimento do consumidor continua — só que o prazo dele já passou há muito.\nTODO MUNDO ASSINOU DO MESMO IP, 187.103.224.227: Thais Gonçalves, que representa a vendedora, Fernando e Poliana. Os três pelo celular, entre 17:02 e 17:19 de 05/01/2026. Mesma rede, mesmo lugar, no mesmo intervalo de dezessete minutos — assinatura de balcão, no estande. Isso ajuda a sustentar que a contratação foi fora do estabelecimento do incorporador, cuja sede fica em GOIÂNIA/GO.\nCÔNJUGE ASSINOU: Poliana Guimarães da Silva, CPF 345.799.938-45, RG 320300973 SSP/SP, servidora pública, nascida em 30/06/1986, e-mail poliguimaraes@outlook.com. Assinou às 17:12:38, antes dele. Vivem em união estável e o campo \"Regime de Casamento\" ficou em branco. Pelo padrão da base a ficha fica só com o titular, mas COMO ELA ASSINOU O CONTRATO, provavelmente precisa assinar o distrato também.\nA FRAÇÃO É 1/52: o contrato não diz o número de semanas no quadro-resumo, mas o termo de ciência da RCI fala em \"minha semana de utilização\", no singular, e em hospedagem de 1 semana. Confere com a ficha 506, a outra de Golden Gramado.\nAssinado por DocuSign, envelope 4DC7466A-E3F8-4E5A-A4D9-DE8FF4A1FFC8, concluído em 05/01/2026 às 17:29:38. Ele assinou às 17:19:29, desenhando a assinatura no celular. Remetente do envelope: Thainara Sampaio Faria, da LGM Participações, de Três Coroas/RS.\nO contrato vem com termo de adesão à RCI de três anos, com certificado de boas-vindas de 1 semana cobrado à parte: R$ 2.401,00 nacional ou R$ 2.882,00 internacional. CHECAR se isso foi cobrado dele além da corretagem.\nVendedora: Golden Laghetto Empreendimentos Imobiliários SPE Ltda, CNPJ 23.585.934/0001-38, sede em Goiânia/GO — a mesma da ficha 506.\nTatuador, nascido em 13/06/1986, mora em Praia Grande/SP, a mais de mil quilômetros de Gramado.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/545--contrato.pdf" }
+    ]
   }
 ];
