@@ -25343,5 +25343,41 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/545--contrato.pdf" }
     ]
+  },
+  {
+    id: 546,
+    nome: "Fabiano Tanaka",
+    cpf: "282.965.118-94",
+    rg: "",
+    estadoCivil: "",
+    profissao: "",
+    empresa: "WAM",
+    razaoSocial: "",
+    cnpj: "",
+    empreendimento: "",
+    bloco: "",
+    apartamento: "",
+    andar: "",
+    cota: "",
+    fracao: "",
+    localizacao: "",
+    valorTotal: "",
+    valorPago: "R$ 1.560,00",
+    formaPagamentoEntrada: "Cartão de crédito, lançado na fatura como WAM BRASIL NEGOCIOS: R$ 1.560,00 em 01/07/2026, mais parcelas mensais de agosto a dezembro de 2026 cujo valor o cliente não informou. Se as seis forem iguais, o total é R$ 9.360,00. Informado por WhatsApp em 03/12/2026, sem comprovante.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-06-15",
+    telefone: "",
+    email: "",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    notaEnvio: "Ficha incompleta: falta o contrato. Conferir os dados antes de enviar qualquer documento.",
+    observacoes: "FICHA MONTADA SÓ COM O QUE O CLIENTE MANDOU POR WHATSAPP EM 03/12/2026, sem contrato. Falta quase tudo: empreendimento, bloco, unidade, cota, fração, valor total, vendedora e CNPJ, RG, estado civil, telefone, e-mail e endereço. PEDIR O CONTRATO.\nO QUE ELE INFORMOU, NA ÍNTEGRA: \"Fabiano Tanaka. CPF: 282.965.118-94. Valor pago: 01/07: WAM BRASIL NEGOCIOS IN 1.560,00 + parcelas mensais de Agosto a Dezembro. Data da compra: Junho. Motivo do cancelamento: O pedido se deve à impossibilidade de contato com a empresa/agência, apesar das tentativas realizadas. Ressalto que continuo efetuando pagamentos mensais, sem conseguir atendimento ou suporte adequado.\"\nVALOR PAGO REGISTRADO = R$ 1.560,00, que é o único número confirmado. Ele diz que além dessa cobrança de 01/07 houve parcelas mensais de agosto a dezembro, mas NÃO INFORMOU O VALOR DELAS. São cinco meses em aberto na conta. Duas leituras possíveis: ou as parcelas são do mesmo valor, e aí o total vira R$ 9.360,00 em seis vezes de R$ 1.560,00, ou os R$ 1.560,00 foram uma entrada e as mensais têm outro valor. PEDIR O PRINT DA FATURA — sem isso não dá para fechar número nenhum.\nELE CONTINUA SENDO COBRADO ATÉ HOJE. A parcela de dezembro é a mais recente e ainda está dentro do prazo de chargeback; a de julho, não. Então parte pode voltar por estorno no cartão e parte provavelmente terá de voltar por transferência. PARAR A COBRANÇA É A PRIMEIRA COISA A FAZER.\nO MOTIVO DECLARADO É FORTE: ele alega que não consegue contato com a empresa nem com a agência, apesar das tentativas, e mesmo assim segue pagando. Cobrança continuada sem prestação de serviço e sem canal de atendimento é um argumento melhor do que arrependimento — e aqui o arrependimento já não serve, porque a compra foi em junho.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO: compra em junho de 2026, hoje é 03/12/2026. É distrato comum.\n\"WAM BRASIL NEGOCIOS\" É O NOME QUE APARECE NA FATURA DO CARTÃO. Já apareceu como beneficiária da corretagem nas fichas 263 (Clenilde Ernesto) e 477 (Paula Steffany) — vale olhar essas duas para ver qual empreendimento e qual razão social costumam vir junto.\nO ANO DA COMPRA FOI DEDUZIDO, não informado: ele disse só \"Junho\", mas as cobranças vão de julho a dezembro e a mensagem é de 03/12/2026, então é junho de 2026. Registrei 15/06/2026 como data aproximada — CORRIGIR quando o contrato chegar.\nA FORMA DE DEVOLUÇÃO ESTÁ COMO ESTORNO CARTÃO por ser o único instrumento conhecido, mas pode virar Reembolso ou misto depois do print da fatura.\nO QUE PEDIR A ELE: o contrato, o print da fatura mostrando as seis cobranças, o telefone e o e-mail, o RG, o estado civil e o endereço completo.",
+    parcelas: [],
+    arquivos: []
   }
 ];
