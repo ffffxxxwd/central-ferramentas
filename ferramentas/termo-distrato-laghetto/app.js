@@ -359,6 +359,11 @@
          guardada antes, senão volta sempre ao padrão do sinal. */
       var refAntes = area.querySelector('[id="pv_refvalor"]');
       refAntes = refAntes ? refAntes.textContent : "";
+      // Guarda o meio de devolução que veio da ficha. Sem isso o texto abaixo
+      // volta pro padrão "cartão de crédito" e um pagamento no débito sai
+      // descrito errado no documento.
+      var meioAntes = area.querySelector('[id="pv_meio"]');
+      meioAntes = meioAntes ? meioAntes.textContent.trim() : "";
       var clausulasHTML = "";
       Array.prototype.forEach.call(area.querySelectorAll('[id^="pv_clausula"]'), function (el) {
         clausulasHTML += el.outerHTML;
@@ -376,6 +381,7 @@
           '<p class="doc-p" id="linhaCobrancas" hidden><strong>Comprometemos também em efetuar o cancelamento de quaisquer cobranças futuras ' +
             'referente as parcelas firmadas em contrato.</strong></p>';
       if (refAntes) { var elRef = area.querySelector('[id="pv_refvalor"]'); if (elRef) elRef.textContent = refAntes; }
+      if (meioAntes) { var elMeio = area.querySelector('[id="pv_meio"]'); if (elMeio) elMeio.textContent = meioAntes; }
       area.id = "areaReembolso";
       setTxt("pv_valor", valorStr || "0,00");
       setTxt("pv_extenso", texto($("f_extenso").value, "\u2014"));
@@ -385,7 +391,11 @@
         "Estorno Cartão": "o estorno no cartão de crédito",
         "Cheque": "a devolução por cheque"
       };
-      setTxt("pv_meio", MEIOS[forma] || MEIOS["Reembolso"]);
+      // Só sobrescreve quando o meio é o padrão daquela forma: um texto
+      // próprio vindo da ficha (p.ex. "cartão de débito") tem de sobreviver.
+      var meioAtual = ($("pv_meio") ? $("pv_meio").textContent : "").trim();
+      var ehPadrao = !meioAtual || Object.keys(MEIOS).some(function (k) { return MEIOS[k] === meioAtual; });
+      if (ehPadrao) setTxt("pv_meio", MEIOS[forma] || MEIOS["Reembolso"]);
       setTxt("ck_estorno", "\u00a0"); setTxt("val_estorno", "XXXX,00");
       setTxt("ck_reemb", "\u00a0");   setTxt("val_reemb", "XXXX,00");
       setTxt("ck_cheque", "\u00a0");  setTxt("val_cheque", "XXXX,00");
