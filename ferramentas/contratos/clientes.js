@@ -25417,5 +25417,43 @@ window.CLIENTES = [
       { titulo: "Contrato", arquivo: "contratos-pdf/547--contrato.pdf" },
       { titulo: "Carta de arrependimento", arquivo: "contratos-pdf/547--carta-arrependimento.pdf" }
     ]
+  },
+  {
+    id: 548,
+    nome: "Celia Maria de Sousa Silva",
+    cpf: "037.848.173-86",
+    rg: "2852020 SSP/PI",
+    estadoCivil: "Casado(a)",
+    profissao: "Empresária",
+    empresa: "GAV",
+    razaoSocial: "Jeri 1 Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "33.578.977/0001-40",
+    empreendimento: "Jeriquiá Lagoa Resort",
+    bloco: "Bangalô 01",
+    apartamento: "002",
+    andar: "0",
+    cota: "13",
+    fracao: "1/52",
+    localizacao: "Cruz/CE",
+    valorTotal: "R$ 77.368,01",
+    valorPago: "R$ 3.990,00",
+    formaPagamentoEntrada: "Sem entrada. Comissão de corretagem de R$ 3.990,00 paga integralmente em 1x no cartão VISA débito (POS Rede, Nº Documento 47720052, liquidação em 07/12/2026). Sinal de Negócio de R$ 3.868,41 em 4x R$ 967,10 a partir de 10/01/2027. Saldo de R$ 69.509,60 em 80x R$ 868,87 a partir de 10/05/2027 — nada disso venceu.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-12-04",
+    telefone: "(86) 98105-3965",
+    email: "celiamss30@gmail.com",
+    endereco: "Rua Fenelon Silva, SN, Lourival Parente, Teresina/PI, CEP 64023-290",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "Jeriquiá Lagoa Resort — Rodovia CE 182, s/n, Zona Urbana, Distrito de Caiçara, Cruz/CE, CEP 62.597-000. Bangalô 01, térreo, apartamento 002, Cota 13. Apartamento de 2 quartos. Registro R. 06/855, Livro 2-C, Ofício de Notas e Registros Públicos da Comarca de Cruz/CE, de 08/12/2022.\nContrato nº 373307.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 11/12/2026 — assinado em 04/12/2026 às 20:53:56 e hoje é 05/12/2026. Restam seis dias. É o caso mais tempestivo da base inteira.\nA NOTIFICAÇÃO JÁ ESTÁ ASSINADA E É DO DIA SEGUINTE. Ela assinou o contrato às 20:53 de 04/12 e assinou a notificação de arrependimento às 07:59:50 de 05/12 — onze horas depois, na manhã seguinte. CONFERI A ASSINATURA: o PDF traz assinatura digital gov.br em nome de CELIA MARIA DE SOUSA SILVA, pela cadeia do ITI (repo.iti.br), carimbada em 05/12/2026 07:59:50 -03. É válida, só não tem carimbo visível na página. O documento está anexado nesta ficha.\nSÓ FALTA PROTOCOLAR. A notificação está pronta, assinada e dentro do prazo — o que falta é enviar e guardar o comprovante. Mandar por e-mail à vendedora E por carta registrada com AR, porque o prazo conta pela data do envio.\nA NOTIFICAÇÃO É BEM FUNDAMENTADA: invoca o art. 67-A, §§ 10 e 11, da Lei 4.591/1964 (redação da Lei 13.786/2018), que é a regra específica de multipropriedade, e subsidiariamente o art. 49 do CDC. Pede cancelamento sem multa ou retenção, restituição integral inclusive da corretagem e do sinal, cancelamento de todas as cobranças futuras e confirmação por escrito com prazo e forma de pagamento.\nELA REGISTRA QUE COMPROU FORA DA SEDE: a notificação diz que a contratação ocorreu \"em estrutura de vendas localizada na região de Jericoacoara/CE, fora da sede da empresa\". A sede da Jeri 1 fica no Distrito de Caiçara, em Cruz/CE — município diferente de Jijoca de Jericoacoara. O argumento se sustenta.\nVALOR PAGO = R$ 3.990,00, a comissão de corretagem inteira, numa única passada no CARTÃO VISA DÉBITO pelo POS Rede, Nº Documento 47720052. Débito é cartão, então a devolução é por estorno no cartão.\nA PASSADA FOI ONTEM E A LIQUIDAÇÃO É 07/12/2026 — ou seja, o dinheiro ainda nem caiu para a vendedora. É a melhor janela possível para o estorno: se o pedido chegar antes, pode haver cancelamento da transação em vez de chargeback. AGIR HOJE.\nNADA MAIS FOI PAGO E NADA MAIS VENCEU: o sinal de R$ 3.868,41 são 4x R$ 967,10 a partir de 10/01/2027 e o saldo de R$ 69.509,60 são 80x R$ 868,87 a partir de 10/05/2027. Os R$ 3.990,00 da corretagem são tudo o que saiu do bolso dela.\nA FRAÇÃO É 1/52: o contrato diz \"PERÍODO DE UTILIZAÇÃO 1 semana(s) por Ano-Calendário\". Confere com as outras 28 fichas de Jeriquiá Lagoa da base.\nAssinado por ZapSign em 04/12/2026. O lado da GAV assinou às 20:51 e ela às 20:53:56.\nCasada, mas o contrato traz o cônjuge como Não informado em todos os campos — só ela assina.\nVendedora: Jeri 1 Empreendimento Imobiliário SPE Ltda., CNPJ 33.578.977/0001-40 — a mesma das outras 28 fichas de Jeriquiá Lagoa.\nEmpresária, nascida em 30/05/1989, mora em Teresina/PI — a cerca de 600 km de Cruz/CE.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/548--contrato.pdf" },
+      { titulo: "Notificação de arrependimento (assinada gov.br)", arquivo: "contratos-pdf/548--notificacao-arrependimento.pdf" }
+    ]
   }
 ];
