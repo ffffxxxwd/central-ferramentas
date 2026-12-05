@@ -25455,5 +25455,42 @@ window.CLIENTES = [
       { titulo: "Contrato", arquivo: "contratos-pdf/548--contrato.pdf" },
       { titulo: "Notificação de arrependimento (assinada gov.br)", arquivo: "contratos-pdf/548--notificacao-arrependimento.pdf" }
     ]
+  },
+  {
+    id: 549,
+    nome: "Lucas Gabriel dos Santos Gularte",
+    cpf: "054.646.461-08",
+    rg: "1994211 SEJUSP/MS",
+    estadoCivil: "Casado(a)",
+    profissao: "Empresário",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "34.832.326/0001-05",
+    empreendimento: "Porto Alto Resort",
+    bloco: "03",
+    apartamento: "0105",
+    andar: "1",
+    cota: "04",
+    fracao: "1/26",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 67.647,13",
+    valorPago: "R$ 1.330,00",
+    formaPagamentoEntrada: "Sem entrada. Comissão de corretagem de R$ 3.990,00 em 3x R$ 1.330,00: a 1ª no cartão VISA crédito à vista (POS Rede, Nº Documento 177510458, fatura vencendo em 29/12/2026) e as outras 2 em boleto, também vencendo a partir de 29/12/2026 — nenhum boleto foi pago. Sinal de Negócio de R$ 3.382,37 em 5x R$ 676,47 a partir de 10/02/2027. Saldo de R$ 60.274,76 em 91x R$ 662,36 a partir de 10/07/2027.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-29",
+    telefone: "(67) 99131-5234",
+    email: "lucas8802011@gmail.com",
+    endereco: "Rua 27 de Julho, 1376, Casa, Centro, Anastácio/MS, CEP 79210-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à primeira parcela da comissão de corretagem",
+    observacoes: "Porto Alto Resort — Rua das Piscinas Naturais, s/n, Quadra A, Lote 08-A, Nossa Senhora do Ó, Vila do Porto, Ipojuca/PE, CEP 55.900-000. Bloco 03, 1º andar, apartamento 0105, Cota 04. Apartamento de 1 quarto. Registro R-9, matrícula 9.500, Ficha 01, Livro 02, CRI de Ipojuca/PE.\nContrato nº 372507.\nDENTRO DO PRAZO DE ARREPENDIMENTO, MAS VENCE AMANHÃ — assinado em 29/11/2026 às 12:47:54 e hoje é 05/12/2026. O 7º dia é 06/12/2026. PROTOCOLAR HOJE. Se for por carta registrada com AR, o prazo conta pela data da postagem, então postar hoje e guardar o comprovante.\nVALOR PAGO = R$ 1.330,00, a primeira das três parcelas da corretagem, paga no cartão VISA crédito à vista (POS Rede, Nº Documento 177510458). As outras duas, de R$ 1.330,00 cada, são boleto e só vencem em 29/12/2026 — não foram pagas.\nNADA MAIS VENCEU: o sinal de R$ 3.382,37 são 5x R$ 676,47 a partir de 10/02/2027 e o saldo de R$ 60.274,76 são 91x R$ 662,36 a partir de 10/07/2027. A primeira cobrança de boleto é 29/12/2026, daqui a vinte e quatro dias. AVISAR PARA NÃO PAGAR.\nA DEVOLUÇÃO É POR ESTORNO NO CARTÃO e a passada tem seis dias — bem no começo do prazo de chargeback. A fatura do cartão só vence em 29/12/2026, então o estorno pode alcançar a cobrança antes mesmo de ela ser paga.\nEXERCENDO O ARREPENDIMENTO NO PRAZO, A CORRETAGEM VOLTA INTEIRA e os dois boletos de 29/12 simplesmente não precisam ser pagos — o prejuízo dele fica em zero. Por isso a pressa de hoje vale muito.\nA FRAÇÃO AQUI É 1/26, NÃO 1/52: o contrato diz \"PERÍODO DE UTILIZAÇÃO 2 por Ano-Calendário\", ou seja duas semanas. ATENÇÃO: as outras 21 fichas de Porto Alto da base estão todas com 1/52. Mais um empreendimento na fila da auditoria de fração, junto com Kawana, Porto 2 Life e Búzios. Não mexi nas outras.\nAssinado por ZapSign em 29/11/2026 às 12:47:54, com VALIDAÇÃO FACIAL, IP 45.162.225.234. Token único 43AFMX1ZWX5104FBB72B, documento 7cf15063-ecc3-4f9f-99ea-37ad2905693a. No mesmo minuto ele aceitou a Ficha de Negociação, o Termo de Ciência e o Guia do Multiproprietário — tudo entre 12:47:54 e 12:48:38, quarenta e quatro segundos para três documentos.\nCÔNJUGE QUALIFICADA NO CONTRATO: Queren Sousa de Barros, CPF 050.172.711-63, RG 1950291 SEJUSP/MS, servidora pública, nascida em 03/04/1994, telefone (67) 99192-6378. Diferente da maioria das fichas, aqui o cônjuge está totalmente preenchido. Pelo padrão da base a ficha fica só com o titular, mas CONFERIR se ela também precisa assinar o distrato.\nA CORRETAGEM FOI RATEADA ENTRE QUATRO BENEFICIÁRIOS, nenhum deles a vendedora: JONAS LOPES MACENA (CNPJ 51.192.628/0001-77), GABRIEL AUGUSTO ALVES VIANA (56.199.624/0001-34), CESAR OLIVEIRA DA S (64.971.714/0001-20) e PATRICIA CARDOSO DE ARAUJO (20.363.146/0001-09).\nVendedora: GAV Muro Alto Empreendimento Imobiliário SPE Ltda., CNPJ 34.832.326/0001-05 — a mesma das outras 21 fichas de Porto Alto.\nHomônimo na base que NÃO é ele: ficha 461, Lucas Gabriel Oliveira Neves, outro CPF. Não é duplicata.\nEmpresário, nascido em 23/05/1994, mora em Anastácio/MS — a mais de três mil quilômetros de Ipojuca.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/549--contrato.pdf" }
+    ]
   }
 ];
