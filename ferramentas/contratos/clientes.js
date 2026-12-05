@@ -25492,5 +25492,43 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/549--contrato.pdf" }
     ]
+  },
+  {
+    id: 550,
+    nome: "Dayane Rosa Carvalho",
+    cpf: "152.899.707-70",
+    rg: "281443218 DETRAN/RJ",
+    estadoCivil: "Casado(a)",
+    profissao: "Técnica em segurança do trabalho",
+    empresa: "GAV",
+    razaoSocial: "GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "45.298.124/0001-33",
+    empreendimento: "Areya Barra Resort",
+    bloco: "01",
+    apartamento: "555",
+    andar: "5",
+    cota: "02",
+    fracao: "1/52",
+    localizacao: "Barra de São Miguel/AL",
+    valorTotal: "R$ 30.169,34",
+    valorPago: "R$ 2.000,00",
+    formaPagamentoEntrada: "Sem entrada além da corretagem. Comissão de corretagem de R$ 3.990,00 de forma mista: 1x R$ 2.000,00 em PIX (Nº Documento RESV1126440094845425OEE8DC4R53E7E9B, pago em 30/11/2026) + 2x R$ 663,33 em boleto a partir de 30/12/2026 + 1x R$ 663,34 em boleto em 28/02/2027 — nenhum boleto venceu. Sinal de Negócio de R$ 1.508,48 em 4x R$ 377,12 a partir de 05/03/2027. Saldo de R$ 24.670,86 em 74x R$ 333,39 a partir de 05/07/2027.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-11-30",
+    telefone: "(24) 98136-2323",
+    email: "dayanerocarvalho@gmail.com",
+    endereco: "Rua Jacarandá, 144, São Roque, Paraty/RJ, CEP 23970-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à primeira parcela da comissão de corretagem",
+    observacoes: "Areya Barra Resort — Rua Eurides Cesar de Araújo, 24, Centro, Barra de São Miguel/AL, CEP 57.180-000. Bloco 01, 5º andar, apartamento 555, Cota 02. Apartamento de 1 quarto. Registros R-14-25.065 e R-10-25.085, Livro 2, ficha 01, Primeiro Serviço Notarial e Registral de São Miguel dos Campos/AL, ambos de 21/12/2023.\nContrato nº 372805.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 07/12/2026 — assinado em 30/11/2026 às 23:31:36 e hoje é 05/12/2026. Restam dois dias. PROTOCOLAR HOJE OU AMANHÃ.\nA CLÁUSULA I.6.1 DEVOLVE A CORRETAGEM: quem exerce o arrependimento no prazo tem direito à devolução de todos os valores antecipados, \"inclusive a quantia já paga pela Corretagem\". A I.6.2 exige carta registrada com aviso de recebimento e manda contar o prazo pela DATA DA POSTAGEM — postar até 07/12/2026 e guardar o comprovante. Mesma redação das fichas 517 e 543, do Israel.\nVENDIDA DE MADRUGADA, EM OUTRO ESTADO: a Ficha de Negociação registra \"Sala: PORTO DE GALINHAS - NOITE\". Porto de Galinhas fica em Ipojuca/PE, e o resort que ela comprou fica em Barra de São Miguel/AL — cerca de 300 km e um estado de distância. Ela validou o rosto às 23:19:11 e assinou o contrato às 23:31:36, quase meia-noite. Venda noturna, em sala de vendas de outro estado, longe do imóvel: é a hipótese clássica do artigo 49 do CDC e reforça o pedido de arrependimento.\nVALOR PAGO = R$ 2.000,00, a entrada em PIX (Nº Documento RESV1126440094845425OEE8DC4R53E7E9B, pago em 30/11/2026). CONFERI: o id completo não aparece em nenhuma outra ficha, então este PIX é exclusivo deste contrato, não foi rateado. O prefixo RESV1126440094 aparece em outras cinco fichas da base, mas é só o identificador do PSP.\nNENHUM BOLETO VENCEU: o restante da entrada são 2x R$ 663,33 a partir de 30/12/2026 e mais 1x R$ 663,34 em 28/02/2027. O sinal de R$ 1.508,48 são 4x R$ 377,12 a partir de 05/03/2027 e o saldo de R$ 24.670,86 são 74x R$ 333,39 a partir de 05/07/2027. A primeira cobrança cai em 30/12/2026, daqui a vinte e cinco dias. AVISAR PARA NÃO PAGAR.\nSAINDO O CANCELAMENTO NESTA SEMANA, O PREJUÍZO DELA FICA EM ZERO: volta o PIX de R$ 2.000,00 pela cláusula I.6.1 e os boletos simplesmente não são pagos.\nO INSTRUMENTO É O PIX, ENTÃO A DEVOLUÇÃO É POR REEMBOLSO. Não há cartão neste contrato. PRECISA DA CHAVE PIX DELA, o campo está vazio.\nA FRAÇÃO É 1/52: o contrato diz \"PERÍODO DE UTILIZAÇÃO 1 semana(s) por Ano-Calendário\". Confere com as demais fichas de Areya Barra.\nO CONSULTOR QUE VENDEU TAMBÉM É BENEFICIÁRIO DA CORRETAGEM: Silvio Eduardo Zago assina como consultor na Ficha de Negociação e aparece DUAS VEZES na lista de beneficiários, com o mesmo CNPJ 46.843.810/0001-00. Os outros são Deneson Amaro da Silva (40.769.447/0001-44) e Rodrigo Vieira do Prado Oliveira (38.236.459/0001-61). Nenhum deles é a vendedora.\nAssinado por ZapSign em 30/11/2026, com validação facial, IP 177.173.224.106. Ela aceitou a Ficha de Negociação às 23:19:11 e assinou o contrato às 23:31:36 — doze minutos entre uma coisa e outra.\nCÔNJUGE QUALIFICADO NO CONTRATO: Jefferson Barboza de Carvalho, CPF 124.106.667-10, RG 214166744 DETRAN/RJ, enfermeiro, nascido em 28/11/1988, telefone (21) 97415-9160. Está totalmente preenchido, diferente da maioria das fichas. CONFERIR se ele também precisa assinar o distrato.\nA FICHA DE NEGOCIAÇÃO E O TERMO DE CIÊNCIA estão anexados nesta ficha, no mesmo PDF. O termo traz o checklist do multiproprietário com todas as caixas marcadas.\nVendedora: GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda., CNPJ 45.298.124/0001-33 — a mesma das fichas 517 e 543.\nTécnica em segurança do trabalho, nascida em 21/01/1994, mora em Paraty/RJ — a mais de dois mil quilômetros de Barra de São Miguel.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/550--contrato.pdf" },
+      { titulo: "Ficha de negociação e termo de ciência", arquivo: "contratos-pdf/550--ficha-negociacao-termo-ciencia.pdf" }
+    ]
   }
 ];
