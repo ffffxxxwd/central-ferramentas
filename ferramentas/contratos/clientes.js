@@ -25379,5 +25379,43 @@ window.CLIENTES = [
     observacoes: "ELE NÃO TEM O CONTRATO — confirmado por ele. A ficha foi montada só com o que mandou por WhatsApp em 03/12/2026, e segue assim: empreendimento, bloco, unidade, cota, fração, valor total, vendedora, CNPJ, RG, estado civil, telefone, e-mail e endereço ficam em branco porque não há de onde tirar. NÃO INSISTIR NO CONTRATO.\nREEMBOLSO JÁ LANÇADO EM 03/12/2026 NO VALOR QUE ELE PEDIU: R$ 1.560,00, por estorno no cartão.\nO QUE ELE INFORMOU, NA ÍNTEGRA: \"Fabiano Tanaka. CPF: 282.965.118-94. Valor pago: 01/07: WAM BRASIL NEGOCIOS IN 1.560,00 + parcelas mensais de Agosto a Dezembro. Data da compra: Junho. Motivo do cancelamento: O pedido se deve à impossibilidade de contato com a empresa/agência, apesar das tentativas realizadas. Ressalto que continuo efetuando pagamentos mensais, sem conseguir atendimento ou suporte adequado.\"\nVALOR PAGO REGISTRADO = R$ 1.560,00, que é o único número confirmado. Ele diz que além dessa cobrança de 01/07 houve parcelas mensais de agosto a dezembro, mas NÃO INFORMOU O VALOR DELAS. São cinco meses em aberto na conta. Duas leituras possíveis: ou as parcelas são do mesmo valor, e aí o total vira R$ 9.360,00 em seis vezes de R$ 1.560,00, ou os R$ 1.560,00 foram uma entrada e as mensais têm outro valor. PEDIR O PRINT DA FATURA — sem isso não dá para fechar número nenhum.\nELE CONTINUA SENDO COBRADO ATÉ HOJE. A parcela de dezembro é a mais recente e ainda está dentro do prazo de chargeback; a de julho, não. Então parte pode voltar por estorno no cartão e parte provavelmente terá de voltar por transferência. PARAR A COBRANÇA É A PRIMEIRA COISA A FAZER.\nO MOTIVO DECLARADO É FORTE: ele alega que não consegue contato com a empresa nem com a agência, apesar das tentativas, e mesmo assim segue pagando. Cobrança continuada sem prestação de serviço e sem canal de atendimento é um argumento melhor do que arrependimento — e aqui o arrependimento já não serve, porque a compra foi em junho.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO: compra em junho de 2026, hoje é 03/12/2026. É distrato comum.\n\"WAM BRASIL NEGOCIOS\" É O NOME QUE APARECE NA FATURA DO CARTÃO. Já apareceu como beneficiária da corretagem nas fichas 263 (Clenilde Ernesto) e 477 (Paula Steffany) — vale olhar essas duas para ver qual empreendimento e qual razão social costumam vir junto.\nO ANO DA COMPRA FOI DEDUZIDO, não informado: ele disse só \"Junho\", mas as cobranças vão de julho a dezembro e a mensagem é de 03/12/2026, então é junho de 2026. Registrei 15/06/2026 como data aproximada — CORRIGIR quando o contrato chegar.\nA FORMA DE DEVOLUÇÃO ESTÁ COMO ESTORNO CARTÃO por ser o único instrumento conhecido, mas pode virar Reembolso ou misto depois do print da fatura.\nO QUE AINDA VALE PEDIR A ELE, sem travar o processo: o print da fatura mostrando as cobranças de julho a dezembro, que é o que resolve o valor, e os dados de contato — telefone, e-mail, RG, estado civil e endereço — para o distrato sair completo.",
     parcelas: [],
     arquivos: []
+  },
+  {
+    id: 547,
+    nome: "Valeria Borba Costa Fernandes",
+    cpf: "781.513.336-34",
+    rg: "MG5874866 PC/MG",
+    estadoCivil: "Solteiro(a)",
+    profissao: "Enfermeira",
+    empresa: "LAGHETTO",
+    razaoSocial: "Canela Empreendimentos Imobiliários Ltda.",
+    cnpj: "30.145.972/0001-35",
+    empreendimento: "Golden Villagio Laghetto",
+    bloco: "D",
+    apartamento: "D250",
+    andar: "",
+    cota: "11",
+    fracao: "1/52",
+    localizacao: "Canela/RS",
+    valorTotal: "R$ 54.000,00",
+    valorPago: "R$ 6.000,00",
+    formaPagamentoEntrada: "Sem entrada. Parcela de intermediação de R$ 6.000,00 à parte, paga em 6x R$ 1.000,00 no cartão de crédito em 30/11/2026, confirmada pela própria carta dela. O preço do imóvel, R$ 54.000,00, são 120 parcelas de R$ 450,00 a partir de 10/06/2027 — nenhuma venceu.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-30",
+    telefone: "(31) 99121-5715",
+    email: "valeriabcfernandes@yahoo.com.br",
+    endereco: "Rua Boaventura, 2085, apto 608 torre 3, Liberdade, Belo Horizonte/MG, CEP 31270-310",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à parcela de intermediação",
+    observacoes: "Golden Villagio Laghetto — Rua Danton Correa da Silva, Centro, zona urbana de Canela/RS. Bloco D, unidade D250, Cota 11. Incorporação R-2-23.865, Livro 02, Cartório de Registro de Imóveis da Comarca de Canela/RS. Alvará de Licença 159/2020 da Prefeitura de Canela.\nContrato nº 22-D250/11.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 07/12/2026 — assinado em 30/11/2026 e hoje é 03/12/2026. Restam quatro dias. Este é um dos casos mais fortes da base.\nELA ASSINOU EM GRAMADO, MAS O RESORT É EM CANELA E A VENDEDORA FICA EM GOIÂNIA. A carta dela registra o local: \"Estande/sala de vendas externa em Gramado/RS\". A contratação foi fora do estabelecimento do fornecedor em três níveis — não foi no empreendimento, não foi na sede da vendedora e foi num estande externo. É exatamente a hipótese do artigo 49 do CDC, e derruba de antemão a defesa que a Laghetto costuma usar.\nA CARTA DE ARREPENDIMENTO JÁ ESTÁ PRONTA E BEM FEITA, anexada nesta ficha. Invoca o art. 49 do CDC e o art. 67-A, § 10, da Lei 4.591/1964 (incluído pela Lei 13.786/2018), que é a regra específica de multipropriedade e manda devolver tudo em caso de arrependimento. Pede: cancelamento sem ônus, multa ou retenção; estorno integral e imediato no cartão; cancelamento de todas as parcelas futuras, inclusive de contratos acessórios como a RCI; e o envio do termo de distrato por e-mail. SÓ FALTA PROTOCOLAR — e o prazo vence em 07/12.\nVALOR PAGO = R$ 6.000,00, a parcela de intermediação inteira, confirmada pela própria carta dela: \"no valor de R$ 6.000,00 em 6 parcela(s), realizado em 30/11/2026\". Foram 6x R$ 1.000,00 no cartão de crédito.\nA DEVOLUÇÃO É POR ESTORNO NO CARTÃO e a compra tem três dias — está no início do prazo de chargeback, a situação mais confortável possível. Por ser parcelado em 6x, o estorno precisa derrubar as seis parcelas, não só a que já caiu. Se a Laghetto empurrar, dá para pedir o chargeback direto na operadora com a carta como prova.\nNADA DO PREÇO DO IMÓVEL VENCEU: são 120 parcelas de R$ 450,00 a partir de 10/06/2027, somando R$ 54.000,00. A primeira cai daqui a um ano e meio. Tudo o que ela pagou até agora é corretagem.\nO CONTRATO RENUNCIA AO ARREPENDIMENTO DO ART. 420 DO CÓDIGO CIVIL logo na abertura, mas ressalva expressamente o artigo 49 do CDC — o mesmo texto da ficha 545. A renúncia não alcança o direito do consumidor.\nO QUADRO DE BENEFICIÁRIOS DA CORRETAGEM VEIO EM BRANCO: o contrato tem a tabela com as colunas Beneficiário, Cargo, CNPJ, Valor a receber e Forma de pagamento, mas nenhuma linha preenchida. Diferente da ficha 545, onde a LGM Participações aparece nomeada. PERGUNTAR A QUEM OS R$ 6.000,00 FORAM PAGOS, porque é de quem se cobra o estorno.\nENDEREÇO E TELEFONE SAÍRAM DA CARTA, QUE ESTÁ MAIS COMPLETA QUE O CONTRATO: o contrato traz só \"Rua Boaventura, 2085\" e um telefone; a carta acrescenta \"apto 608 torre 3\" e um segundo número, (31) 99121-5715.\nAssinado por DocuSign, envelope A905B05B-4BA8-8D3A-8288-7F64D3B42029, concluído em 30/11/2026 às 12:27:31. Do lado da Laghetto assinou José Martins Lemes Alves.\nVendedora: Canela Empreendimentos Imobiliários Ltda., CNPJ 30.145.972/0001-35, sede em Goiânia/GO — a mesma das fichas 496 e 497, da Isabella.\nA FRAÇÃO É 1/52 por padrão do empreendimento, como nas fichas 496 e 497, mas o contrato não diz o número de semanas no quadro-resumo. CONFERIR no Regulamento de Uso se for necessário no documento.\nSolteira, enfermeira, nascida em 05/11/1971, mora em Belo Horizonte/MG — a mais de mil quilômetros de Canela.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/547--contrato.pdf" },
+      { titulo: "Carta de arrependimento", arquivo: "contratos-pdf/547--carta-arrependimento.pdf" }
+    ]
   }
 ];
