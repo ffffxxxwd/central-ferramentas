@@ -1588,6 +1588,7 @@
   var TEXTO_FORMA = {
     "Estorno Cartão": "estorno no cartão utilizado na compra",
     "Estorno PIX": "estorno via PIX na chave informada no termo",
+    "Estorno TED": "devolução por transferência bancária (TED) na conta informada no termo",
     "Reembolso": "reembolso na chave PIX informada no termo",
     "Reembolso + Estorno": "reembolso via TED/PIX + cancelamento do parcelamento no cartão",
     "Cheque": "cheque"
@@ -1680,11 +1681,17 @@
     var pixJaNoDoc = cs.every(function (c) {
       return String(c.modeloDistrato || "").toLowerCase() === "golden" && txt(c.pix);
     });
+    // No Estorno TED o documento traz um quadro de dados bancários no lugar
+    // da linha do PIX — é isso que o cliente precisa preencher.
+    var precisaBanco = cs.some(function (c) { return formaReembolso(c) === "Estorno TED"; });
 
     // Agora sempre é 1 Termo consolidado, mesmo com N contratos.
     var passos = ["1. Confira os dados do termo;"];
     if (precisaPix && !pixJaNoDoc) {
       passos.push((passos.length + 1) + ". Preencha a chave PIX para o reembolso no campo indicado no documento;");
+    }
+    if (precisaBanco) {
+      passos.push((passos.length + 1) + ". Preencha os dados bancários para a transferência — banco, agência, conta, titular e CPF — no quadro indicado no documento;");
     }
     passos.push((passos.length + 1) + ". Assine o termo e devolva respondendo a este e-mail.");
 
@@ -1749,6 +1756,9 @@
 
     var passos = ["1. Conferir os dados do termo;"];
     if (precisaPix) passos.push((passos.length + 1) + ". Preencher a chave PIX no campo indicado;");
+    if (cs.some(function (c) { return formaReembolso(c) === "Estorno TED"; })) {
+      passos.push((passos.length + 1) + ". Preencher os dados bancários pra TED — banco, agência, conta e titular — no quadro indicado;");
+    }
     passos.push((passos.length + 1) + ". Assinar e me devolver o documento.");
 
     var total = ovrWhats || cs.reduce(function (s, c) { return s + (num(c.valorPago) || 0); }, 0);
