@@ -25885,5 +25885,40 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/559--contrato.pdf" }
     ]
+  },
+  {
+    id: 560,
+    nome: "Rochele do Nascimento Moura",
+    cpf: "641.008.393-91",
+    rg: "",
+    estadoCivil: "",
+    profissao: "",
+    empresa: "WAM",
+    razaoSocial: "Consórcio Dom Pedro Laguna",
+    cnpj: "43.740.923/0001-92",
+    empreendimento: "Hotel Dom Pedro Laguna",
+    bloco: "",
+    apartamento: "",
+    andar: "",
+    cota: "",
+    fracao: "",
+    localizacao: "Aquiraz/CE",
+    valorTotal: "",
+    valorPago: "R$ 3.200,00",
+    formaPagamentoEntrada: "Valor total pago de R$ 3.200,00, informado por ela em 08/12/2026 no formulário de cancelamento. A forma de pagamento não foi informada e o contrato não chegou — não se sabe se foi cartão, PIX ou boleto, nem se o valor cobre uma ou mais cotas.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-04-04",
+    telefone: "",
+    email: "",
+    endereco: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente ao valor pago no contrato",
+    observacoes: "ATENÇÃO ANTES DE ENVIAR QUALQUER DOCUMENTO: a ficha foi montada a partir do formulário que ela respondeu, sem contrato. Bloco, unidade, cota, fração, valor total e forma de pagamento não são conhecidos. Conferir tudo quando o PDF chegar.\nFICHA MONTADA SÓ COM O QUE ELA INFORMOU EM 08/12/2026. O que veio: nome, CPF, valor total pago de R$ 3.200,00, empreendimento Dom Pedro Laguna, data da compra 04/04/2026 e o motivo do cancelamento. PEDIR O CONTRATO.\nMUITO FORA DO PRAZO DE ARREPENDIMENTO — compra em 04/04/2026, hoje é 08/12/2026, oito meses depois. É distrato comum.\nA QUANTIDADE DE COTAS FICOU EM BRANCO NO FORMULÁRIO, E ISSO IMPORTA: ela escreveu \"Solicito o cancelamento imediato da (as) contas vinculado ao meu CPF\", no plural. Pode ser mais de uma cota, e aí esta ficha teria de virar duas ou mais. PERGUNTAR QUANTAS COTAS ANTES DE GERAR O DISTRATO — se for mais de uma, o valor de R$ 3.200,00 é o total e precisa ser rateado.\nA FORMA DE PAGAMENTO NÃO FOI INFORMADA, então a forma de devolução está como Reembolso por ser a mais comum da base. PERGUNTAR SE FOI CARTÃO, PIX OU BOLETO: se tiver sido cartão, muda para estorno; se for PIX ou boleto, fica Reembolso e precisa da chave PIX, que também está vazia.\nO MOTIVO QUE ELA DEU É BOM E VALE REGISTRAR NA ÍNTEGRA: \"FALTA DE TRANSPARÊNCIA. A equipe que antes demonstrava tanta disposição para vender simplesmente deixou de oferecer o mesmo atendimento. Não conseguimos contato, as ligações não são atendidas e, quando buscamos respostas, não recebemos o suporte. Foi criado um grupo de atendimento, com a orientação de que qualquer coisa poderia ser informado por lá. Porém, na prática, quando precisamos de ajuda, não encontramos respostas nem soluções.\" Ela acrescenta que o serviço não atende mais às condições financeiras atuais dela.\nABANDONO DE ATENDIMENTO É O ARGUMENTO FORTE AQUI, já que o prazo de arrependimento passou. É o mesmo relato do Fabiano Tanaka, ficha 546: vendem bem e somem depois. Dois clientes diferentes, da mesma empresa, descrevendo a mesma coisa — vale juntar os dois relatos se o caso escalar.\nO CPF CONFERE pelos dígitos verificadores: 641.008.393-91.\nVendedora presumida: Consórcio Dom Pedro Laguna, CNPJ 43.740.923/0001-92 — é a vendedora das outras 8 fichas de Dom Pedro Laguna da base. CONFIRMAR COM O CONTRATO.\nO QUE PEDIR A ELA: o contrato em PDF, quantas cotas são, como pagou (cartão, PIX ou boleto) e o comprovante, o RG, o estado civil, o telefone, o endereço completo e a chave PIX.",
+    parcelas: [],
+    arquivos: []
   }
 ];
