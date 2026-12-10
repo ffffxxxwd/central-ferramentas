@@ -25955,5 +25955,42 @@ window.CLIENTES = [
     observacoes: "FICHA ABERTA COM TRES INFORMACOES SO: nome, CPF e chave PIX, recebidos por mensagem em 10/12/2026. Nao ha contrato, nao se sabe a empresa, o empreendimento, a cota, o valor nem a data da compra. NAO GERAR DISTRATO NEM ENVIAR NADA ANTES DE COMPLETAR.\nCPF CONFIRMADO POR ELE EM 10/12/2026: 851.761.171-34. A mensagem original trazia \"85761171-34\", com 10 digitos, e o digito que faltava era um \"1\" na terceira casa. Digitos verificadores conferem.\nA CHAVE PIX E O TELEFONE: 61981751514, DDD 61, Brasilia/DF. Serve como chave e como contato.\nEMPRESA: TAP AIR PORTUGAL. Nao e contrato de multipropriedade — e reembolso de passagem aerea, atendido pela tela comprovante-reembolso-tap. Por isso nao tem empreendimento, bloco, cota nem fracao.\nO QUE PEDIR A ELA: o contrato em PDF, o CPF completo, o empreendimento e a cota, quanto pagou e como pagou (cartao, PIX ou boleto) com o comprovante, a data da compra, o RG, o estado civil, o e-mail e o endereco completo.\nA DEVOLUCAO E ESTORNO PIX, definido por ele em 10/12/2026, na chave (61) 98175-1514.",
     parcelas: [],
     arquivos: []
+  },
+  {
+    id: 562,
+    nome: "Rubenita Bento da Silva Souza Teixeira",
+    cpf: "028.029.974-59",
+    rg: "5519108 SDS - PE",
+    estadoCivil: "Casada",
+    profissao: "Agente comunitária de saúde",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "34.832.326/0001-05",
+    empreendimento: "Porto Alto Resort",
+    bloco: "BLOCO 03",
+    apartamento: "0207",
+    andar: "2",
+    cota: "21",
+    fracao: "1/26",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 67.647,13",
+    valorPago: "R$ 1.330,00",
+    formaPagamentoEntrada: "Comissão de corretagem de R$ 3.990,00 dividida em PIX de R$ 1.330,00 quitado em 05/12/2026 (Nº Documento 158146YNVJ0GRL) e 4 boletos de R$ 665,00, totalizando R$ 2.660,00, com primeiro vencimento em 05/01/2027 — nenhum pago. Sinal de Negócio de R$ 3.382,37 em 5x R$ 676,47 a partir de 05/05/2027. Saldo de R$ 60.274,76 em 91x R$ 662,36 a partir de 05/10/2027 — nada disso venceu.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-12-05",
+    telefone: "(81) 99200-7094",
+    email: "rubesouza4@gmail.com",
+    endereco: "Avenida Agamenon Magalhães, SN, São José, Carpina/PE, CEP 55815-060",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "CONTRATO Nº 373486. Porto Alto Resort, Bloco 03, 2º andar, apartamento 0207, Cota 21, 1 quarto. Area privativa 32,54 m2, comum 32 m2, total 64,54 m2. Fracao ideal 0,007927541780874%. Matricula 9.500, ficha 01, livro 02, Registro Geral de Imoveis de Ipojuca/PE (R-9).\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 12/12/2026 — assinado em 05/12/2026 as 20:02:53. Hoje e 10/12/2026, restam dois dias. PROTOCOLAR AGORA.\nVALOR PAGO = R$ 1.330,00, so o PIX. A corretagem de R$ 3.990,00 foi dividida em PIX de R$ 1.330,00 pago em 05/12/2026 (Nº Documento 158146YNVJ0GRL, POS RESV0676870095) mais 4 boletos de R$ 665,00 que somam R$ 2.660,00 e so comecam a vencer em 05/01/2027. Pela regra do boleto, entra so o quitado.\nNADA MAIS VENCEU: o sinal de R$ 3.382,37 sao 5x R$ 676,47 a partir de 05/05/2027 e o saldo de R$ 60.274,76 sao 91x R$ 662,36 a partir de 05/10/2027. Valor total da venda R$ 67.647,13. Cancelando agora, volta o PIX e os boletos de janeiro nem chegam a vencer — prejuizo zero.\nO INSTRUMENTO E O PIX, ENTAO A DEVOLUCAO E POR REEMBOLSO. PRECISA DA CHAVE PIX DELA, o campo esta vazio. PEDIR ANTES DE GERAR O DISTRATO.\nA FRACAO E 1/26, NAO 1/52: o contrato diz \"PERIODO DE UTILIZACAO 2 por Ano-Calendario\" e a clausula H.1.2 confirma — \"Cada Multiproprietario fara jus a 2 (duas) semanas durante\" o ano. Duas semanas por ano em 52 da 1/26. ATENCAO: as outras fichas de Porto Alto da base estao com 1/52, o que parece errado pelo mesmo motivo — vale revisar.\nCasada, mas o contrato traz o conjuge como Nao informado em todos os campos — so ela assina.\nAssinado por ZapSign em 05/12/2026, documento 851ccf01-0a30-4aeb-8de7-c53fb0616acf, criado as 19:44:33 e concluido as 20:02:54, com 4 de 4 assinaturas. Hash SHA256 do original no relatorio: 6f2c78cc752fb5a74c6e5bc7cab893a04b5765ada29ff9add6fa3c24e975f238. Do lado da GAV assinaram Atila Domiciano Gratao (parte) e as testemunhas Jeferson A Ferreira e Krislany Silva, todos do IP 168.138.254.47, dispositivo IntegracaoGav — assinatura automatizada do lado da empresa.\nVendedora: GAV Muro Alto Empreendimento Imobiliario SPE Ltda., CNPJ 34.832.326/0001-05, Rua das Piscinas Naturais, s/n, Quadra A, Lote 08-A, Nossa Senhora do O - Vila do Porto, Ipojuca/PE, CEP 55.900-000.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/562--contrato.pdf" }
+    ]
   }
 ];
