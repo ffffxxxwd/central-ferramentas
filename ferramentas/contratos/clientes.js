@@ -25924,7 +25924,7 @@ window.CLIENTES = [
   {
     id: 561,
     nome: "Luciara Meireles Flores",
-    cpf: "857.611.171-34",
+    cpf: "851.761.171-34",
     rg: "",
     estadoCivil: "",
     profissao: "",
@@ -25941,7 +25941,7 @@ window.CLIENTES = [
     valorTotal: "",
     valorPago: "",
     formaPagamentoEntrada: "Nao informada. A cliente mandou apenas nome, CPF e chave PIX em 10/12/2026 — nao se sabe quanto pagou nem por qual meio.",
-    formaReembolso: "Reembolso",
+    formaReembolso: "Estorno PIX",
     dataAssinatura: "",
     telefone: "(61) 98175-1514",
     email: "",
@@ -25952,7 +25952,7 @@ window.CLIENTES = [
     clausulaExtra: "",
     assinaturaEmpresa: "",
     referenciaValor: "referente ao valor pago no contrato",
-    observacoes: "FICHA ABERTA COM TRES INFORMACOES SO: nome, CPF e chave PIX, recebidos por mensagem em 10/12/2026. Nao ha contrato, nao se sabe a empresa, o empreendimento, a cota, o valor nem a data da compra. NAO GERAR DISTRATO NEM ENVIAR NADA ANTES DE COMPLETAR.\nO CPF VEIO FALTANDO UM DIGITO: a mensagem trouxe \"85761171-34\", que tem 10 digitos — CPF tem 11. Reconstruido como 857.611.171-34, que e a unica leitura natural: cai um \"1\" da sequencia \"1171\" e os digitos verificadores 34 batem. CONFIRMAR COM ELA ANTES DE USAR EM QUALQUER DOCUMENTO.\nA CHAVE PIX E O TELEFONE: 61981751514, DDD 61, Brasilia/DF. Serve como chave e como contato.\nA EMPRESA NAO FOI INFORMADA e a ficha aparece como GAV porque e o padrao do app quando o campo esta vazio — NAO esta confirmado. Pode ser GAV, WAM ou Laghetto.\nO QUE PEDIR A ELA: o contrato em PDF, o CPF completo, o empreendimento e a cota, quanto pagou e como pagou (cartao, PIX ou boleto) com o comprovante, a data da compra, o RG, o estado civil, o e-mail e o endereco completo.\nCOMO A CHAVE PIX JA VEIO, a forma de devolucao esta como Reembolso. Se o pagamento tiver sido no cartao, muda para Estorno Cartao.",
+    observacoes: "FICHA ABERTA COM TRES INFORMACOES SO: nome, CPF e chave PIX, recebidos por mensagem em 10/12/2026. Nao ha contrato, nao se sabe a empresa, o empreendimento, a cota, o valor nem a data da compra. NAO GERAR DISTRATO NEM ENVIAR NADA ANTES DE COMPLETAR.\nCPF CONFIRMADO POR ELE EM 10/12/2026: 851.761.171-34. A mensagem original trazia \"85761171-34\", com 10 digitos, e o digito que faltava era um \"1\" na terceira casa. Digitos verificadores conferem.\nA CHAVE PIX E O TELEFONE: 61981751514, DDD 61, Brasilia/DF. Serve como chave e como contato.\nA EMPRESA NAO FOI INFORMADA e a ficha aparece como GAV porque e o padrao do app quando o campo esta vazio — NAO esta confirmado. Pode ser GAV, WAM ou Laghetto.\nO QUE PEDIR A ELA: o contrato em PDF, o CPF completo, o empreendimento e a cota, quanto pagou e como pagou (cartao, PIX ou boleto) com o comprovante, a data da compra, o RG, o estado civil, o e-mail e o endereco completo.\nA DEVOLUCAO E ESTORNO PIX, definido por ele em 10/12/2026, na chave (61) 98175-1514.",
     parcelas: [],
     arquivos: []
   }
