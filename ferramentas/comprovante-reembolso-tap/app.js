@@ -267,38 +267,30 @@
   logo.addEventListener("error", semLogo);
   if (logo.complete && !logo.naturalWidth) semLogo();
 
-  /* O html2canvas ignora <img> que aponta para um .svg externo — o
-     "Copiar print" saia sem o logo. Lendo o arquivo e virando data URI,
-     a imagem passa a estar dentro do proprio documento e entra no print. */
-  (function embutirLogo() {
+  /* O html2canvas nao desenha SVG: o "Copiar print" saia sem o logo.
+     Entao o SVG e rasterizado uma vez em PNG assim que a pagina abre e o
+     <img> passa a apontar pro PNG — o print e a impressao pegam igual. */
+  (function rasterizarLogo() {
     if (!window.fetch) return;
     fetch("images/logo-tap.svg?t=" + (window.__t || ""))
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (svg) {
-        logo.src = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(svg)));
+        return new Promise(function (ok, falhou) {
+          var img = new Image();
+          img.onload = function () {
+            var L = 664, A = 84;                       // 4x o tamanho exibido
+            var cv = document.createElement("canvas");
+            cv.width = L; cv.height = A;
+            cv.getContext("2d").drawImage(img, 0, 0, L, A);
+            ok(cv.toDataURL("image/png"));
+          };
+          img.onerror = falhou;
+          img.src = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(svg)));
+        });
       })
-      .catch(function () { /* fica o arquivo mesmo; so o print perde o logo */ });
+      .then(function (png) { logo.src = png; })
+      .catch(function () { /* fica o SVG; so o print perde o logo */ });
   })();
-
-  // a tela pode chegar pronta por link: ?nome=...&cpf=...&pix=...
-  // (o nome do parametro e o id do campo sem o "f_")
-  function daURL() {
-    var q = location.search.replace(/^\?/, "");
-    if (!q) return false;
-    var achou = false;
-    q.split("&").forEach(function (par) {
-      var i = par.indexOf("=");
-      if (i < 0) return;
-      var k = decodeURIComponent(par.slice(0, i).replace(/\+/g, " "));
-      var v = decodeURIComponent(par.slice(i + 1).replace(/\+/g, " "));
-      var el = $("f_" + k);
-      if (!el) return;
-      var m = el.getAttribute("data-mascara");
-      el.value = m && MASC[m] ? MASC[m](v) : v;
-      achou = true;
-    });
-    return achou;
-  }
 
   if (!recuperar()) {
     var h = new Date();
