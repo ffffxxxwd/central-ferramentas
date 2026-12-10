@@ -206,11 +206,32 @@
   if (logo.complete && !logo.naturalWidth) logo.style.display = "none";
   logo.setAttribute("src", "images/logo-tap.png?t=" + (window.__t || ""));
 
+  // a tela pode chegar pronta por link: ?nome=...&cpf=...&pix=...
+  // (o nome do parametro e o id do campo sem o "f_")
+  function daURL() {
+    var q = location.search.replace(/^\?/, "");
+    if (!q) return false;
+    var achou = false;
+    q.split("&").forEach(function (par) {
+      var i = par.indexOf("=");
+      if (i < 0) return;
+      var k = decodeURIComponent(par.slice(0, i).replace(/\+/g, " "));
+      var v = decodeURIComponent(par.slice(i + 1).replace(/\+/g, " "));
+      var el = $("f_" + k);
+      if (!el) return;
+      var m = el.getAttribute("data-mascara");
+      el.value = m && MASC[m] ? MASC[m](v) : v;
+      achou = true;
+    });
+    return achou;
+  }
+
   if (!recuperar()) {
     var h = new Date();
     $("f_data").value = h.getFullYear() + "-" +
       String(h.getMonth() + 1).padStart(2, "0") + "-" + String(h.getDate()).padStart(2, "0");
     $("f_protocolo").value = novoProtocolo();
   }
+  if (daURL()) salvar();
   pintar();
 })();
