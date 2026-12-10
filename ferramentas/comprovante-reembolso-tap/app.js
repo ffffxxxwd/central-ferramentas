@@ -30,18 +30,31 @@
   }
   var MASC = { cpf: mCPF, dinheiro: mDinheiro };
 
-  /* ---------- como cada status se apresenta ---------- */
+  /* ---------- como cada status se apresenta ----------
+     Mesma tabela do comprovante GAV/WAM: cada status traz a cor, o ícone,
+     o título que vai no selo e o parágrafo de aviso que explica o estado. */
+
+  var AVISO_OK = "O valor foi creditado na forma selecionada, conforme confirmação do adquirente. Guarde este comprovante e o número de protocolo para acompanhamento.";
+  var AVISO_PROCESSAMENTO = "O reembolso está em processamento. O valor será creditado na forma selecionada assim que o processamento for concluído.";
+  var AVISO_ANALISE = "A solicitação está em análise. Após a aprovação, o valor será creditado na forma selecionada.";
+  var AVISO_PENDENTE = "A solicitação está pendente de processamento. O valor será creditado após a confirmação.";
+  var AVISO_CONGELADO = "O valor permanece congelado em nome do passageiro e não foi creditado. O saldo fica retido até a definição da destinação.";
+  var AVISO_BLOQUEADO = "Falha técnica no sistema de pagamentos. Não foi possível concluir o processamento, portanto nenhum valor foi creditado até aqui.";
+  var AVISO_NEGADO = "Reembolso não aprovado pelo setor financeiro. Nenhum valor será creditado.";
+  var AVISO_CANCELADO = "Esta solicitação de reembolso foi cancelada e nenhum valor será creditado. Se necessário, abra uma nova solicitação.";
 
   var STATUS = {
-    "Efetivado":        { classe: "",       icone: "✓" },
-    "Aprovado":         { classe: "",       icone: "✓" },
-    "Concluído":        { classe: "",       icone: "✓" },
-    "Estornado":        { classe: "",       icone: "✓" },
-    "Em processamento": { classe: "espera", icone: "⋯" },
-    "Em análise":       { classe: "espera", icone: "⋯" },
-    "Pendente":         { classe: "espera", icone: "⋯" },
-    "Negado":           { classe: "nao",    icone: "✕" },
-    "Cancelado":        { classe: "nao",    icone: "✕" }
+    "Efetivado":        { classe: "",       icone: "\u2713", titulo: "Reembolso efetivado",        aviso: AVISO_OK },
+    "Aprovado":         { classe: "",       icone: "\u2713", titulo: "Reembolso aprovado",         aviso: AVISO_OK },
+    "Concluído":        { classe: "",       icone: "\u2713", titulo: "Reembolso concluído",        aviso: AVISO_OK },
+    "Estornado":        { classe: "",       icone: "\u2713", titulo: "Reembolso estornado",        aviso: AVISO_OK },
+    "Saldo congelado":  { classe: "frio",   icone: "\u2014", titulo: "Saldo congelado",            aviso: AVISO_CONGELADO },
+    "Bloqueado":        { classe: "nao",    icone: "\u2715", titulo: "Reembolso bloqueado",        aviso: AVISO_BLOQUEADO },
+    "Em processamento": { classe: "espera", icone: "\u22ef", titulo: "Reembolso em processamento", aviso: AVISO_PROCESSAMENTO },
+    "Em análise":       { classe: "espera", icone: "\u22ef", titulo: "Reembolso em análise",       aviso: AVISO_ANALISE },
+    "Pendente":         { classe: "espera", icone: "\u22ef", titulo: "Reembolso pendente",         aviso: AVISO_PENDENTE },
+    "Negado":           { classe: "nao",    icone: "\u2715", titulo: "Reembolso negado",           aviso: AVISO_NEGADO },
+    "Cancelado":        { classe: "morto",  icone: "\u2715", titulo: "Reembolso cancelado",        aviso: AVISO_CANCELADO }
   };
 
   /* o destino do dinheiro muda conforme a forma escolhida */
@@ -95,10 +108,14 @@
     var st = $("f_status").value;
     var cfg = STATUS[st] || STATUS["Efetivado"];
     var cp = $("cp");
-    cp.classList.remove("espera", "nao");
+    cp.classList.remove("espera", "nao", "frio", "morto");
     if (cfg.classe) cp.classList.add(cfg.classe);
     texto("c_check", cfg.icone);
-    texto("c_status", st);
+    texto("c_status", cfg.titulo);
+
+    var avStatus = $("c_avisoStatus");
+    avStatus.textContent = cfg.aviso || "";
+    avStatus.hidden = !cfg.aviso;
 
     var voo = $("f_voo").value.trim(), dv = dataBR($("f_datavoo").value);
     texto("c_voo", voo + (voo && dv ? " · " : "") + dv);
@@ -109,6 +126,11 @@
     aviso.textContent = prazo ? "Prazo informado ao passageiro: " + prazo + "." : "";
     aviso.hidden = !prazo;
 
+    var msg = $("f_mensagem").value.trim();
+    var elMsg = $("c_mensagem");
+    elMsg.textContent = msg;
+    elMsg.hidden = !msg;
+
     ["nome", "cpf", "email", "localizador", "bilhete", "voo", "trecho", "forma", "destino", "protocolo", "data"]
       .forEach(function (k) { linha("l_" + k, ($("c_" + k) || {}).textContent); });
   }
@@ -117,7 +139,7 @@
 
   function salvar() {
     var d = {};
-    Array.prototype.forEach.call(form.querySelectorAll("input, select"), function (el) { d[el.id] = el.value; });
+    Array.prototype.forEach.call(form.querySelectorAll("input, select, textarea"), function (el) { d[el.id] = el.value; });
     try { localStorage.setItem(CHAVE, JSON.stringify(d)); } catch (e) {}
   }
 

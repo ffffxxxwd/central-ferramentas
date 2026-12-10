@@ -20,6 +20,8 @@
   --ok: #17803d;
   --espera: #b45309;
   --nao: #b42318;
+  --frio: #0e7490;
+  --morto: #5b6470;
   --radius: 12px;
 }
 
@@ -113,9 +115,13 @@ input:focus, select:focus, textarea:focus {
 }
 .cp.espera .cp__check { background: var(--espera); }
 .cp.nao .cp__check { background: var(--nao); }
+.cp.frio .cp__check { background: var(--frio); }
+.cp.morto .cp__check { background: var(--morto); }
 .cp__status { font-size: 16.5px; font-weight: 750; color: var(--ok); }
 .cp.espera .cp__status { color: var(--espera); }
 .cp.nao .cp__status { color: var(--nao); }
+.cp.frio .cp__status { color: var(--frio); }
+.cp.morto .cp__status { color: var(--morto); }
 
 .cp__valor { font-size: 30px; font-weight: 800; text-align: center; padding: 4px 22px 16px; letter-spacing: -.5px; }
 
@@ -132,6 +138,19 @@ input:focus, select:focus, textarea:focus {
   font-size: 12.5px; line-height: 1.45;
 }
 .cp__aviso[hidden] { display: none; }
+.cp.nao .cp__aviso { background: #fdecec; border-color: #f3b4b4; color: #8c2020; }
+.cp.frio .cp__aviso { background: #e3f2f7; border-color: #9fcedb; color: #0b5a6e; }
+.cp.morto .cp__aviso { background: #f0f2f4; border-color: #cfd5dc; color: #49525d; }
+.cp:not(.espera):not(.nao):not(.frio):not(.morto) .cp__aviso {
+  background: #eaf6ee; border-color: #a8d7ba; color: #14602f;
+}
+
+/* mensagem final, escrita a mao: sem caixa, so uma linha separada */
+.cp__msg {
+  margin: -4px 22px 14px; padding: 9px 2px 0; border-top: 1px dashed #d9dfea;
+  font-size: 12.5px; line-height: 1.45; color: #2b3450; font-weight: 600;
+}
+.cp__msg[hidden] { display: none; }
 
 .cp__rodape {
   padding: 12px 22px 16px; border-top: 1px solid #edf0f7;

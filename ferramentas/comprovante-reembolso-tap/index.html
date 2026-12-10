@@ -98,6 +98,10 @@
               <option value="Concluído">Concluído</option>
               <option value="Estornado">Estornado</option>
             </optgroup>
+            <optgroup label="Retido">
+              <option value="Saldo congelado">Saldo congelado</option>
+              <option value="Bloqueado">Bloqueado</option>
+            </optgroup>
             <optgroup label="Em andamento">
               <option value="Em processamento">Em processamento</option>
               <option value="Em análise">Em análise</option>
@@ -173,6 +177,11 @@
         <input type="text" id="f_prazo" placeholder="até 2 ciclos de fatura">
         <p class="dica">Aparece como aviso no comprovante. Vazio não mostra nada.</p>
       </div>
+      <div class="campo">
+        <label for="f_mensagem">Mensagem final</label>
+        <textarea id="f_mensagem" rows="2" placeholder="Reembolso negado, método de pagamento utilizado (cartão de crédito)."></textarea>
+        <p class="dica">Última linha do comprovante, abaixo do aviso do status.</p>
+      </div>
     </section>
 
     <section class="bloco">
@@ -218,7 +227,9 @@
         <div class="cp__l" id="l_data"><span>Data</span><span id="c_data"></span></div>
       </div>
 
+      <p class="cp__aviso" id="c_avisoStatus" hidden></p>
       <p class="cp__aviso" id="c_aviso" hidden></p>
+      <p class="cp__msg" id="c_mensagem" hidden></p>
 
       <div class="cp__rodape">
         <div id="c_emissor"></div>
