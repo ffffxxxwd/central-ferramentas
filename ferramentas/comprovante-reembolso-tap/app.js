@@ -211,6 +211,45 @@
     return function () { guardados.forEach(function (p) { try { p[0].title = p[1]; } catch (e) {} }); };
   }
 
+  /* Copiar print: rasteriza so o cartao do comprovante e joga no
+     clipboard como PNG. Navegador sem ClipboardItem baixa o arquivo. */
+  var btnCopiar = $("btnCopiar");
+  var ROTULO_COPIAR = btnCopiar.textContent;
+  function avisar(txt) {
+    btnCopiar.textContent = txt;
+    btnCopiar.disabled = true;
+    setTimeout(function () { btnCopiar.textContent = ROTULO_COPIAR; btnCopiar.disabled = false; }, 1600);
+  }
+
+  btnCopiar.addEventListener("click", function () {
+    if (typeof html2canvas !== "function") { alert("A biblioteca de imagem não carregou. Recarregue a página."); return; }
+    btnCopiar.disabled = true;
+    btnCopiar.textContent = "Gerando…";
+    html2canvas($("cp"), { scale: 2, backgroundColor: "#ffffff", useCORS: true, logging: false })
+      .then(function (canvas) {
+        return new Promise(function (ok) { canvas.toBlob(ok, "image/png"); });
+      })
+      .then(function (blob) {
+        if (!blob) throw new Error("sem imagem");
+        if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+          var item = {}; item["image/png"] = blob;
+          return navigator.clipboard.write([new ClipboardItem(item)]).then(function () { avisar("Copiado"); });
+        }
+        // sem clipboard de imagem: salva o arquivo, que serve pro mesmo fim
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = nomeDoArquivo() + ".png";
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+        avisar("Baixado");
+      })
+      .catch(function (e) {
+        btnCopiar.disabled = false;
+        btnCopiar.textContent = ROTULO_COPIAR;
+        alert("Não deu pra copiar: " + (e && e.message ? e.message : e));
+      });
+  });
+
   $("btnPdf").addEventListener("click", function () {
     var devolver = trocarTitulo(nomeDoArquivo());
     var restaurar = function () { devolver(); window.removeEventListener("afterprint", restaurar); };
@@ -221,12 +260,12 @@
 
   /* ---------- início ---------- */
 
-  // logo que ainda não existe na pasta some em vez de virar ícone
-  // quebrado; o texto "TAP AIR PORTUGAL" cobre o lugar dela
+  // se o arquivo do logo sumir da pasta, cai no wordmark de texto em vez
+  // de deixar um icone quebrado no meio do comprovante
   var logo = $("c_logo");
-  logo.addEventListener("error", function () { logo.style.display = "none"; });
-  if (logo.complete && !logo.naturalWidth) logo.style.display = "none";
-  logo.setAttribute("src", "images/logo-tap.png?t=" + (window.__t || ""));
+  function semLogo() { logo.style.display = "none"; $("c_marcaTexto").hidden = false; }
+  logo.addEventListener("error", semLogo);
+  if (logo.complete && !logo.naturalWidth) semLogo();
 
   // a tela pode chegar pronta por link: ?nome=...&cpf=...&pix=...
   // (o nome do parametro e o id do campo sem o "f_")

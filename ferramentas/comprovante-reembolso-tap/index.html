@@ -20,6 +20,7 @@
   <div class="toolbar__actions">
     <button type="button" class="btn" id="btnProtocolo">Gerar protocolo</button>
     <button type="button" class="btn" id="btnLimpar">Limpar</button>
+    <button type="button" class="btn" id="btnCopiar">Copiar print</button>
     <button type="button" class="btn btn-primary" id="btnPdf">Gerar PDF</button>
   </div>
 </header>
@@ -201,8 +202,8 @@
   <div class="palco">
     <div class="cp" id="cp">
       <div class="cp__topo">
-        <img class="cp__logo" id="c_logo" alt="">
-        <p class="cp__marca" id="c_marcaTexto">TAP<small>AIR PORTUGAL</small></p>
+        <img class="cp__logo" id="c_logo" src="images/logo-tap.svg" alt="TAP Air Portugal">
+        <p class="cp__marca" id="c_marcaTexto" hidden>TAP<small>AIR PORTUGAL</small></p>
         <p class="cp__titulo">Comprovante de reembolso</p>
       </div>
 
@@ -240,6 +241,7 @@
   </div>
 </div>
 
+<script src="../../assets/lib/html2canvas.min.js"></script>
 <script>document.write('<scr' + 'ipt src="app.js?t=' + window.__t + '"></scr' + 'ipt>');</script>
 </body>
 </html>
