@@ -267,6 +267,19 @@
   logo.addEventListener("error", semLogo);
   if (logo.complete && !logo.naturalWidth) semLogo();
 
+  /* O html2canvas ignora <img> que aponta para um .svg externo — o
+     "Copiar print" saia sem o logo. Lendo o arquivo e virando data URI,
+     a imagem passa a estar dentro do proprio documento e entra no print. */
+  (function embutirLogo() {
+    if (!window.fetch) return;
+    fetch("images/logo-tap.svg?t=" + (window.__t || ""))
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (svg) {
+        logo.src = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(svg)));
+      })
+      .catch(function () { /* fica o arquivo mesmo; so o print perde o logo */ });
+  })();
+
   // a tela pode chegar pronta por link: ?nome=...&cpf=...&pix=...
   // (o nome do parametro e o id do campo sem o "f_")
   function daURL() {
