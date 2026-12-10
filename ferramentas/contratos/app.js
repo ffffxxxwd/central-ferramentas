@@ -249,6 +249,13 @@
       logo: "images/logo-laghetto.png",
       pasta: "termo-distrato-laghetto", chave: "termo-distrato-laghetto-v1",
       comprovante: "comprovante-reembolso-laghetto", whatsapp: ""
+    },
+    TAP: {
+      rotulo: "TAP", classe: "tap",
+      pagadora: "TAP Air Portugal",
+      logo: "",
+      pasta: "", chave: "",
+      comprovante: "comprovante-reembolso-tap", whatsapp: ""
     }
   };
   // aceita a ficha inteira ou só o nome da empresa; desconhecido cai em GAV
@@ -3066,6 +3073,21 @@
   $("busca").addEventListener("input", function () { termo = this.value; renderGrid(); });
 
   $("filtroData").addEventListener("change", function () { filtroData = this.value; renderGrid(); });
+
+  /* Os chips de empresa saem da tabela EMPRESAS, nao de uma lista escrita
+     a mao no HTML: empresa nova aparece no filtro sozinha. */
+  (function montarChipsEmpresa() {
+    var caixa = $("chipsEmpresa");
+    Object.keys(EMPRESAS).forEach(function (k) {
+      var rot = EMPRESAS[k].rotulo;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip";
+      b.setAttribute("data-empresa", rot);
+      b.textContent = rot;
+      caixa.appendChild(b);
+    });
+  })();
 
   $("chipsEmpresa").addEventListener("click", function (e) {
     var chip = e.target.closest(".chip");

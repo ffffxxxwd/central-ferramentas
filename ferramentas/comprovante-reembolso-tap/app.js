@@ -221,6 +221,17 @@
     setTimeout(function () { btnCopiar.textContent = ROTULO_COPIAR; btnCopiar.disabled = false; }, 1600);
   }
 
+  function baixarPng(blob) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = nomeDoArquivo() + ".png";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    avisar("Baixado");
+  }
+
   btnCopiar.addEventListener("click", function () {
     if (typeof html2canvas !== "function") { alert("A biblioteca de imagem não carregou. Recarregue a página."); return; }
     btnCopiar.disabled = true;
@@ -230,18 +241,15 @@
         return new Promise(function (ok) { canvas.toBlob(ok, "image/png"); });
       })
       .then(function (blob) {
-        if (!blob) throw new Error("sem imagem");
-        if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
-          var item = {}; item["image/png"] = blob;
-          return navigator.clipboard.write([new ClipboardItem(item)]).then(function () { avisar("Copiado"); });
-        }
-        // sem clipboard de imagem: salva o arquivo, que serve pro mesmo fim
-        var a = document.createElement("a");
-        a.href = URL.createObjectURL(blob);
-        a.download = nomeDoArquivo() + ".png";
-        a.click();
-        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-        avisar("Baixado");
+        if (!blob) throw new Error("não deu pra gerar a imagem");
+        // O Firefox so libera imagem no clipboard em versao recente e
+        // exige gesto do usuario; quando recusa, o arquivo baixa sozinho
+        // em vez de deixar o botao no vazio.
+        if (!(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write)) { baixarPng(blob); return; }
+        var item = {}; item["image/png"] = blob;
+        return navigator.clipboard.write([new ClipboardItem(item)])
+          .then(function () { avisar("Copiado"); })
+          .catch(function () { baixarPng(blob); });
       })
       .catch(function (e) {
         btnCopiar.disabled = false;

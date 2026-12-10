@@ -33,6 +33,8 @@
   --wam:        #14603c;
   --wam-bg:     #d5ebdf;
   --laghetto:   #7a2338;
+  --tap: #ED1C24;
+  --tap-bg: #fdecec;
   --laghetto-bg:#f3dde3;
 
   /* semânticos — cor de texto escura o bastante pra ler sobre o próprio fundo */
@@ -197,6 +199,7 @@ body {
 .ficha:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ficha.wam { border-left-color: var(--wam); }
 .ficha.laghetto { border-left-color: var(--laghetto); }
+.ficha.tap { border-left-color: var(--tap); }
 .ficha.pendente { border-left-color: #d9a93f; border-left-style: dashed; }
 /* Arquivada: fica discreta pela COR, não por transparência — texto translúcido
    é o que mais atrapalha a leitura. Continua 100% legível. */
@@ -220,6 +223,7 @@ body {
 .ficha__topo { background: var(--gav); border-bottom-color: var(--gav); }
 .ficha.wam .ficha__topo { background: var(--wam); border-bottom-color: var(--wam); }
 .ficha.laghetto .ficha__topo { background: var(--laghetto); border-bottom-color: var(--laghetto); }
+.ficha.tap .ficha__topo { background: var(--tap); border-bottom-color: var(--tap); }
 .ficha.arquivada .ficha__topo { background: #64748b; border-bottom-color: #64748b; }
 .ficha__topo-dir {
   display: flex; align-items: center; gap: 8px;
@@ -278,6 +282,7 @@ body {
 }
 .ficha.wam .ficha__emp { color: var(--wam); }
 .ficha.laghetto .ficha__emp { color: var(--laghetto); }
+.ficha.tap .ficha__emp { color: var(--tap); }
 .ficha__local { font-size: 12px; color: var(--muted); margin-top: 1px; }
 .ficha__unidade {
   display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px;
@@ -392,12 +397,16 @@ body {
 .ficha.wam .ficha__btn.destaque:hover { background: #155a39; border-color: #155a39; }
 .ficha.laghetto .ficha__btn.destaque { background: var(--laghetto); border-color: var(--laghetto); }
 .ficha.laghetto .ficha__btn.destaque:hover { background: #6a1e30; border-color: #6a1e30; }
+.ficha.tap .ficha__btn.destaque { background: var(--tap); border-color: var(--tap); }
+.ficha.tap .ficha__btn.destaque:hover { background: #9d1016; border-color: #9d1016; }
 .ficha__btn.reembolso { background: var(--surface); border-color: var(--brand); color: var(--brand); }
 .ficha__btn.reembolso:hover { background: var(--brand-100); }
 .ficha.wam .ficha__btn.reembolso { border-color: var(--wam); color: var(--wam); }
 .ficha.wam .ficha__btn.reembolso:hover { background: var(--wam-bg); }
 .ficha.laghetto .ficha__btn.reembolso { border-color: var(--laghetto); color: var(--laghetto); }
 .ficha.laghetto .ficha__btn.reembolso:hover { background: var(--laghetto-bg); }
+.ficha.tap .ficha__btn.reembolso { border-color: var(--tap); color: var(--tap); }
+.ficha.tap .ficha__btn.reembolso:hover { background: var(--tap-bg); }
 
 /* ---------- Selos (tags) ----------
    Três categorias, cada uma com um peso visual próprio, pra bater o olho
@@ -421,6 +430,8 @@ body {
 .modal__topo .tag.wam { background: var(--wam); border-color: var(--wam); color: #fff; }
 .tag.empresa.laghetto,
 .modal__topo .tag.laghetto { background: var(--laghetto); border-color: var(--laghetto); color: #fff; }
+.tag.empresa.tap,
+.modal__topo .tag.tap { background: var(--tap); border-color: var(--tap); color: #fff; }
 
 /* 2. forma de devolução — contorno grosso, texto escuro */
 .tag.forma { border-width: 1.5px; }

@@ -25928,10 +25928,10 @@ window.CLIENTES = [
     rg: "",
     estadoCivil: "",
     profissao: "",
-    empresa: "",
-    razaoSocial: "",
+    empresa: "TAP",
+    razaoSocial: "TAP Air Portugal",
     cnpj: "",
-    empreendimento: "",
+    empreendimento: "Reembolso de passagem aérea",
     bloco: "",
     apartamento: "",
     andar: "",
@@ -25952,7 +25952,7 @@ window.CLIENTES = [
     clausulaExtra: "",
     assinaturaEmpresa: "",
     referenciaValor: "referente ao valor pago no contrato",
-    observacoes: "FICHA ABERTA COM TRES INFORMACOES SO: nome, CPF e chave PIX, recebidos por mensagem em 10/12/2026. Nao ha contrato, nao se sabe a empresa, o empreendimento, a cota, o valor nem a data da compra. NAO GERAR DISTRATO NEM ENVIAR NADA ANTES DE COMPLETAR.\nCPF CONFIRMADO POR ELE EM 10/12/2026: 851.761.171-34. A mensagem original trazia \"85761171-34\", com 10 digitos, e o digito que faltava era um \"1\" na terceira casa. Digitos verificadores conferem.\nA CHAVE PIX E O TELEFONE: 61981751514, DDD 61, Brasilia/DF. Serve como chave e como contato.\nA EMPRESA NAO FOI INFORMADA e a ficha aparece como GAV porque e o padrao do app quando o campo esta vazio — NAO esta confirmado. Pode ser GAV, WAM ou Laghetto.\nO QUE PEDIR A ELA: o contrato em PDF, o CPF completo, o empreendimento e a cota, quanto pagou e como pagou (cartao, PIX ou boleto) com o comprovante, a data da compra, o RG, o estado civil, o e-mail e o endereco completo.\nA DEVOLUCAO E ESTORNO PIX, definido por ele em 10/12/2026, na chave (61) 98175-1514.",
+    observacoes: "FICHA ABERTA COM TRES INFORMACOES SO: nome, CPF e chave PIX, recebidos por mensagem em 10/12/2026. Nao ha contrato, nao se sabe a empresa, o empreendimento, a cota, o valor nem a data da compra. NAO GERAR DISTRATO NEM ENVIAR NADA ANTES DE COMPLETAR.\nCPF CONFIRMADO POR ELE EM 10/12/2026: 851.761.171-34. A mensagem original trazia \"85761171-34\", com 10 digitos, e o digito que faltava era um \"1\" na terceira casa. Digitos verificadores conferem.\nA CHAVE PIX E O TELEFONE: 61981751514, DDD 61, Brasilia/DF. Serve como chave e como contato.\nEMPRESA: TAP AIR PORTUGAL. Nao e contrato de multipropriedade — e reembolso de passagem aerea, atendido pela tela comprovante-reembolso-tap. Por isso nao tem empreendimento, bloco, cota nem fracao.\nO QUE PEDIR A ELA: o contrato em PDF, o CPF completo, o empreendimento e a cota, quanto pagou e como pagou (cartao, PIX ou boleto) com o comprovante, a data da compra, o RG, o estado civil, o e-mail e o endereco completo.\nA DEVOLUCAO E ESTORNO PIX, definido por ele em 10/12/2026, na chave (61) 98175-1514.",
     parcelas: [],
     arquivos: []
   }
