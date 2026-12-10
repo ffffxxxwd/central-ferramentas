@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>window.__t = Date.now();</script>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprovante de Reembolso | TAP Air Portugal</title>
+<script>document.write('<link rel="stylesheet" href="style.css?t=' + window.__t + '">');</script>
+</head>
+<body>
+
+<header class="toolbar">
+  <div class="toolbar__title">
+    <strong>Comprovante de Reembolso — TAP Air Portugal</strong>
+    <small>Preencha à esquerda; o comprovante monta sozinho ao lado</small>
+  </div>
+  <div class="toolbar__actions">
+    <button type="button" class="btn" id="btnProtocolo">Gerar protocolo</button>
+    <button type="button" class="btn" id="btnLimpar">Limpar</button>
+    <button type="button" class="btn btn-primary" id="btnPdf">Gerar PDF</button>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <form class="painel" id="form" autocomplete="off">
+
+    <section class="bloco">
+      <h2>Passageiro</h2>
+      <div class="campo">
+        <label for="f_nome">Nome do passageiro</label>
+        <input type="text" id="f_nome" data-cp="c_nome">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_cpf">CPF</label>
+          <input type="text" id="f_cpf" data-cp="c_cpf" data-mascara="cpf" inputmode="numeric" placeholder="000.000.000-00">
+        </div>
+        <div class="campo">
+          <label for="f_email">E-mail</label>
+          <input type="text" id="f_email" data-cp="c_email">
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Bilhete e voo</h2>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_localizador">Localizador (PNR)</label>
+          <input type="text" id="f_localizador" data-cp="c_localizador" maxlength="8" placeholder="ABCDEF">
+        </div>
+        <div class="campo">
+          <label for="f_bilhete">Nº do bilhete</label>
+          <input type="text" id="f_bilhete" data-cp="c_bilhete" inputmode="numeric" placeholder="047-1234567890">
+          <p class="dica">O da TAP começa em 047.</p>
+        </div>
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_voo">Voo</label>
+          <input type="text" id="f_voo" data-cp="c_voo" placeholder="TP 1234">
+        </div>
+        <div class="campo">
+          <label for="f_datavoo">Data do voo</label>
+          <input type="date" id="f_datavoo">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_trecho">Trecho</label>
+        <input type="text" id="f_trecho" data-cp="c_trecho" placeholder="GRU - LIS">
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Reembolso</h2>
+      <div class="campo">
+        <label for="f_valor">Valor</label>
+        <input type="text" id="f_valor" data-mascara="dinheiro" inputmode="numeric" placeholder="0,00">
+      </div>
+      <div class="linha">
+        <div class="campo">
+          <label for="f_moeda">Moeda</label>
+          <select id="f_moeda">
+            <option value="R$">Real (R$)</option>
+            <option value="€">Euro (€)</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f_status">Status</label>
+          <select id="f_status">
+            <optgroup label="Aprovado">
+              <option value="Efetivado">Efetivado</option>
+              <option value="Aprovado">Aprovado</option>
+              <option value="Concluído">Concluído</option>
+              <option value="Estornado">Estornado</option>
+            </optgroup>
+            <optgroup label="Em andamento">
+              <option value="Em processamento">Em processamento</option>
+              <option value="Em análise">Em análise</option>
+              <option value="Pendente">Pendente</option>
+            </optgroup>
+            <optgroup label="Não aprovado">
+              <option value="Negado">Negado</option>
+              <option value="Cancelado">Cancelado</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_forma">Forma de devolução</label>
+        <select id="f_forma">
+          <option value="Estorno no cartão de compra">Estorno no cartão de compra</option>
+          <option value="PIX">PIX</option>
+          <option value="Transferência bancária">Transferência bancária</option>
+          <option value="Crédito em viagem (voucher)">Crédito em viagem (voucher)</option>
+          <option value="Milhas TAP Miles&amp;Go">Milhas TAP Miles&amp;Go</option>
+        </select>
+      </div>
+
+      <div class="condicional" id="boxCartao">
+        <div class="linha">
+          <div class="campo">
+            <label for="f_bandeira">Bandeira</label>
+            <input type="text" id="f_bandeira" placeholder="Visa">
+          </div>
+          <div class="campo">
+            <label for="f_final">4 últimos dígitos</label>
+            <input type="text" id="f_final" maxlength="4" inputmode="numeric" placeholder="0000">
+          </div>
+        </div>
+      </div>
+
+      <div class="condicional" id="boxPix">
+        <div class="campo">
+          <label for="f_pix">Chave PIX</label>
+          <input type="text" id="f_pix">
+        </div>
+      </div>
+
+      <div class="condicional" id="boxBanco">
+        <div class="linha">
+          <div class="campo">
+            <label for="f_banco">Banco</label>
+            <input type="text" id="f_banco">
+          </div>
+          <div class="campo">
+            <label for="f_agencia">Agência</label>
+            <input type="text" id="f_agencia">
+          </div>
+          <div class="campo">
+            <label for="f_conta">Conta</label>
+            <input type="text" id="f_conta">
+          </div>
+        </div>
+      </div>
+
+      <div class="linha">
+        <div class="campo">
+          <label for="f_protocolo">Protocolo</label>
+          <input type="text" id="f_protocolo" data-cp="c_protocolo">
+        </div>
+        <div class="campo">
+          <label for="f_data">Data do comprovante</label>
+          <input type="date" id="f_data">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f_prazo">Prazo informado ao passageiro</label>
+        <input type="text" id="f_prazo" placeholder="até 2 ciclos de fatura">
+        <p class="dica">Aparece como aviso no comprovante. Vazio não mostra nada.</p>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Quem emitiu</h2>
+      <div class="campo">
+        <label for="f_emissor">Empresa que emitiu</label>
+        <input type="text" id="f_emissor" data-cp="c_emissor">
+        <p class="dica">Identifica quem processou o reembolso. Sai no rodapé.</p>
+      </div>
+      <div class="campo">
+        <label for="f_atendente">Atendente</label>
+        <input type="text" id="f_atendente" data-cp="c_atendente">
+      </div>
+    </section>
+  </form>
+
+  <div class="palco">
+    <div class="cp" id="cp">
+      <div class="cp__topo">
+        <img class="cp__logo" id="c_logo" alt="">
+        <p class="cp__marca" id="c_marcaTexto">TAP<small>AIR PORTUGAL</small></p>
+        <p class="cp__titulo">Comprovante de reembolso</p>
+      </div>
+
+      <div class="cp__selo">
+        <div class="cp__check" id="c_check">✓</div>
+        <div class="cp__status" id="c_status">Efetivado</div>
+      </div>
+
+      <div class="cp__valor" id="c_valor">R$ 0,00</div>
+
+      <div class="cp__linhas">
+        <div class="cp__l" id="l_nome"><span>Passageiro</span><span id="c_nome"></span></div>
+        <div class="cp__l" id="l_cpf"><span>CPF</span><span id="c_cpf"></span></div>
+        <div class="cp__l" id="l_email"><span>E-mail</span><span id="c_email"></span></div>
+        <div class="cp__l" id="l_localizador"><span>Localizador</span><span id="c_localizador"></span></div>
+        <div class="cp__l" id="l_bilhete"><span>Bilhete</span><span id="c_bilhete"></span></div>
+        <div class="cp__l" id="l_voo"><span>Voo</span><span id="c_voo"></span></div>
+        <div class="cp__l" id="l_trecho"><span>Trecho</span><span id="c_trecho"></span></div>
+        <div class="cp__l" id="l_forma"><span>Forma</span><span id="c_forma"></span></div>
+        <div class="cp__l" id="l_destino"><span>Destino</span><span id="c_destino"></span></div>
+        <div class="cp__l" id="l_protocolo"><span>Protocolo</span><span id="c_protocolo"></span></div>
+        <div class="cp__l" id="l_data"><span>Data</span><span id="c_data"></span></div>
+      </div>
+
+      <p class="cp__aviso" id="c_aviso" hidden></p>
+
+      <div class="cp__rodape">
+        <div id="c_emissor"></div>
+        <div id="c_atendente"></div>
+        <div>Documento gerado eletronicamente. Guarde este comprovante.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>document.write('<scr' + 'ipt src="app.js?t=' + window.__t + '"></scr' + 'ipt>');</script>
+</body>
+</html>

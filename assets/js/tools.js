@@ -81,6 +81,15 @@ window.FERRAMENTAS = [
     pronta: true
   },
   {
+    id: "comprovante-reembolso-tap",
+    nome: "Reembolso TAP",
+    descricao: "Comprovante de reembolso TAP Air Portugal: dados do passageiro, voo, valor e forma de devolucao.",
+    icone: "recibo",
+    categoria: "Financeiro",
+    url: "ferramentas/comprovante-reembolso-tap/index.html",
+    pronta: true
+  },
+  {
     id: "reembolso-wam",
     nome: "Reembolso WAM",
     descricao: "Central de Reembolsos WAM: preenche os dados do cliente e o valor e emite o comprovante de reembolso.",
