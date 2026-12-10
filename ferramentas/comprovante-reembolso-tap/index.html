@@ -1,247 +1,252 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<script>window.__t = Date.now();</script>
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comprovante de Reembolso | TAP Air Portugal</title>
-<script>document.write('<link rel="stylesheet" href="style.css?t=' + window.__t + '">');</script>
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Central de Reembolsos | TAP Air Portugal</title>
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="apple-touch-icon" href="images/logo-tap.svg">
+  <link rel="icon" type="image/svg+xml" href="images/logo-tap.svg">
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/sweetalert2.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<header class="toolbar">
-  <div class="toolbar__title">
-    <strong>Comprovante de Reembolso — TAP Air Portugal</strong>
-    <small>Preencha à esquerda; o comprovante monta sozinho ao lado</small>
-  </div>
-  <div class="toolbar__actions">
-    <button type="button" class="btn" id="btnProtocolo">Gerar protocolo</button>
-    <button type="button" class="btn" id="btnLimpar">Limpar</button>
-    <button type="button" class="btn" id="btnCopiar">Copiar print</button>
-    <button type="button" class="btn btn-primary" id="btnPdf">Gerar PDF</button>
-  </div>
-</header>
-
-<div class="wrap">
-
-  <form class="painel" id="form" autocomplete="off">
-
-    <section class="bloco">
-      <h2>Passageiro</h2>
-      <div class="campo">
-        <label for="f_nome">Nome do passageiro</label>
-        <input type="text" id="f_nome" data-cp="c_nome">
-      </div>
-      <div class="linha">
-        <div class="campo">
-          <label for="f_cpf">CPF</label>
-          <input type="text" id="f_cpf" data-cp="c_cpf" data-mascara="cpf" inputmode="numeric" placeholder="000.000.000-00">
-        </div>
-        <div class="campo">
-          <label for="f_email">E-mail</label>
-          <input type="text" id="f_email" data-cp="c_email">
-        </div>
-      </div>
-    </section>
-
-    <section class="bloco">
-      <h2>Bilhete e voo</h2>
-      <div class="linha">
-        <div class="campo">
-          <label for="f_localizador">Localizador (PNR)</label>
-          <input type="text" id="f_localizador" data-cp="c_localizador" maxlength="8" placeholder="ABCDEF">
-        </div>
-        <div class="campo">
-          <label for="f_bilhete">Nº do bilhete</label>
-          <input type="text" id="f_bilhete" data-cp="c_bilhete" inputmode="numeric" placeholder="047-1234567890">
-          <p class="dica">O da TAP começa em 047.</p>
-        </div>
-      </div>
-      <div class="linha">
-        <div class="campo">
-          <label for="f_voo">Voo</label>
-          <input type="text" id="f_voo" data-cp="c_voo" placeholder="TP 1234">
-        </div>
-        <div class="campo">
-          <label for="f_datavoo">Data do voo</label>
-          <input type="date" id="f_datavoo">
-        </div>
-      </div>
-      <div class="campo">
-        <label for="f_trecho">Trecho</label>
-        <input type="text" id="f_trecho" data-cp="c_trecho" placeholder="GRU - LIS">
-      </div>
-    </section>
-
-    <section class="bloco">
-      <h2>Reembolso</h2>
-      <div class="campo">
-        <label for="f_valor">Valor</label>
-        <input type="text" id="f_valor" data-mascara="dinheiro" inputmode="numeric" placeholder="0,00">
-      </div>
-      <div class="linha">
-        <div class="campo">
-          <label for="f_moeda">Moeda</label>
-          <select id="f_moeda">
-            <option value="R$">Real (R$)</option>
-            <option value="€">Euro (€)</option>
-          </select>
-        </div>
-        <div class="campo">
-          <label for="f_status">Status</label>
-          <select id="f_status">
-            <optgroup label="Aprovado">
-              <option value="Efetivado">Efetivado</option>
-              <option value="Aprovado">Aprovado</option>
-              <option value="Concluído">Concluído</option>
-              <option value="Estornado">Estornado</option>
-            </optgroup>
-            <optgroup label="Retido">
-              <option value="Saldo congelado">Saldo congelado</option>
-              <option value="Bloqueado">Bloqueado</option>
-            </optgroup>
-            <optgroup label="Em andamento">
-              <option value="Em processamento">Em processamento</option>
-              <option value="Em análise">Em análise</option>
-              <option value="Pendente">Pendente</option>
-            </optgroup>
-            <optgroup label="Não aprovado">
-              <option value="Negado">Negado</option>
-              <option value="Cancelado">Cancelado</option>
-            </optgroup>
-          </select>
-        </div>
-      </div>
-      <div class="campo">
-        <label for="f_forma">Forma de devolução</label>
-        <select id="f_forma">
-          <option value="Estorno no cartão de compra">Estorno no cartão de compra</option>
-          <option value="PIX">PIX</option>
-          <option value="Transferência bancária">Transferência bancária</option>
-          <option value="Crédito em viagem (voucher)">Crédito em viagem (voucher)</option>
-          <option value="Milhas TAP Miles&amp;Go">Milhas TAP Miles&amp;Go</option>
-        </select>
-      </div>
-
-      <div class="condicional" id="boxCartao">
-        <div class="linha">
-          <div class="campo">
-            <label for="f_bandeira">Bandeira</label>
-            <input type="text" id="f_bandeira" placeholder="Visa">
-          </div>
-          <div class="campo">
-            <label for="f_final">4 últimos dígitos</label>
-            <input type="text" id="f_final" maxlength="4" inputmode="numeric" placeholder="0000">
-          </div>
-        </div>
-      </div>
-
-      <div class="condicional" id="boxPix">
-        <div class="campo">
-          <label for="f_pix">Chave PIX</label>
-          <input type="text" id="f_pix">
-        </div>
-      </div>
-
-      <div class="condicional" id="boxBanco">
-        <div class="linha">
-          <div class="campo">
-            <label for="f_banco">Banco</label>
-            <input type="text" id="f_banco">
-          </div>
-          <div class="campo">
-            <label for="f_agencia">Agência</label>
-            <input type="text" id="f_agencia">
-          </div>
-          <div class="campo">
-            <label for="f_conta">Conta</label>
-            <input type="text" id="f_conta">
-          </div>
-        </div>
-      </div>
-
-      <div class="linha">
-        <div class="campo">
-          <label for="f_protocolo">Protocolo</label>
-          <input type="text" id="f_protocolo" data-cp="c_protocolo">
-        </div>
-        <div class="campo">
-          <label for="f_data">Data do comprovante</label>
-          <input type="date" id="f_data">
-        </div>
-      </div>
-      <div class="campo">
-        <label for="f_prazo">Prazo informado ao passageiro</label>
-        <input type="text" id="f_prazo" placeholder="até 2 ciclos de fatura">
-        <p class="dica">Aparece como aviso no comprovante. Vazio não mostra nada.</p>
-      </div>
-      <div class="campo">
-        <label for="f_mensagem">Mensagem final</label>
-        <textarea id="f_mensagem" rows="2" placeholder="Reembolso negado, método de pagamento utilizado (cartão de crédito)."></textarea>
-        <p class="dica">Última linha do comprovante, abaixo do aviso do status.</p>
-      </div>
-    </section>
-
-    <section class="bloco">
-      <h2>Quem emitiu</h2>
-      <div class="campo">
-        <label for="f_emissor">Empresa que emitiu</label>
-        <input type="text" id="f_emissor" data-cp="c_emissor">
-        <p class="dica">Identifica quem processou o reembolso. Sai no rodapé.</p>
-      </div>
-      <div class="campo">
-        <label for="f_atendente">Atendente</label>
-        <input type="text" id="f_atendente" data-cp="c_atendente">
-      </div>
-    </section>
-  </form>
-
-  <div class="palco">
-    <div class="cp" id="cp">
-      <div class="cp__topo">
-        <img class="cp__logo" id="c_logo" src="images/logo-tap.svg" alt="TAP Air Portugal">
-        <p class="cp__marca" id="c_marcaTexto" hidden>TAP<small>AIR PORTUGAL</small></p>
-        <p class="cp__titulo">Comprovante de reembolso</p>
-      </div>
-
-      <div class="cp__selo">
-        <div class="cp__check" id="c_check">✓</div>
-        <div class="cp__status" id="c_status">Efetivado</div>
-      </div>
-
-      <div class="cp__valor" id="c_valor">R$ 0,00</div>
-
-      <div class="cp__linhas">
-        <div class="cp__l" id="l_nome"><span>Passageiro</span><span id="c_nome"></span></div>
-        <div class="cp__l" id="l_cpf"><span>CPF</span><span id="c_cpf"></span></div>
-        <div class="cp__l" id="l_email"><span>E-mail</span><span id="c_email"></span></div>
-        <div class="cp__l" id="l_localizador"><span>Localizador</span><span id="c_localizador"></span></div>
-        <div class="cp__l" id="l_bilhete"><span>Bilhete</span><span id="c_bilhete"></span></div>
-        <div class="cp__l" id="l_voo"><span>Voo</span><span id="c_voo"></span></div>
-        <div class="cp__l" id="l_trecho"><span>Trecho</span><span id="c_trecho"></span></div>
-        <div class="cp__l" id="l_forma"><span>Forma</span><span id="c_forma"></span></div>
-        <div class="cp__l" id="l_destino"><span>Destino</span><span id="c_destino"></span></div>
-        <div class="cp__l" id="l_protocolo"><span>Protocolo</span><span id="c_protocolo"></span></div>
-        <div class="cp__l" id="l_data"><span>Data</span><span id="c_data"></span></div>
-      </div>
-
-      <p class="cp__aviso" id="c_avisoStatus" hidden></p>
-      <p class="cp__aviso" id="c_aviso" hidden></p>
-      <p class="cp__msg" id="c_mensagem" hidden></p>
-
-      <div class="cp__rodape">
-        <div id="c_emissor"></div>
-        <div id="c_atendente"></div>
-        <div>Documento gerado eletronicamente. Guarde este comprovante.</div>
+  <!-- ===== Navbar (topo) ===== -->
+  <nav class="navbar navbar-expand-lg site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="https://gavcancelamentos.com.br/">
+        <img src="images/logo-tap.svg" alt="TAP Air Portugal" height="38">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Reembolso 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="reembolso2.html">Reembolso 2</a></li>
+        </ul>
       </div>
     </div>
-  </div>
-</div>
+  </nav>
 
-<script src="../../assets/lib/html2canvas.min.js"></script>
-<script>document.write('<scr' + 'ipt src="app.js?t=' + window.__t + '"></scr' + 'ipt>');</script>
-</body>
-</html>
+  <!-- ===== Cabeçalho da página ===== -->
+  <header class="page-hero">
+    <div class="container">
+      <span class="page-hero__eyebrow">Área administrativa</span>
+      <h1 class="page-hero__title">Central de Reembolsos</h1>
+      <p class="page-hero__text">Preencha os dados do cliente e o valor para emitir o comprovante de reembolso.</p>
+    </div>
+  </header>
+
+  <!-- ===== Conteúdo ===== -->
+  <main class="container main-wrap">
+    <div class="panel">
+
+      <form id="formReembolso" method="POST" autocomplete="off" novalidate="">
+        <h2 class="panel__title">Dados do reembolso</h2>
+
+        <div class="row">
+          <div class="col-md-7 mb-3">
+            <label for="cliente" class="form-label">Nome do cliente</label>
+            <input type="text" class="form-control" name="cliente" id="cliente" placeholder="Nome completo do cliente" required="">
+          </div>
+          <div class="col-md-5 mb-3">
+            <label for="cpf" class="form-label">CPF <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" name="cpf" id="cpf" placeholder="000.000.000-00" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-7 mb-3">
+            <label for="empreendimento" class="form-label">Motivo do reembolso <span class="opcional">(opcional)</span></label>
+            <select class="form-select" name="empreendimento" id="empreendimento">
+              <option value="">Selecione o motivo</option>
+            </select>
+          </div>
+          <div class="col-md-5 mb-3">
+            <label for="cota" class="form-label">Localizador / bilhete <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" name="cota" id="cota" placeholder="Informe a(s) cota(s)">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-5 mb-3">
+            <label for="valor" class="form-label">Valor do reembolso</label>
+            <div class="input-group">
+              <span class="input-group-text">R$</span>
+              <input type="text" class="form-control" name="valor" id="valor" placeholder="0,00" inputmode="numeric" required="">
+            </div>
+          </div>
+          <div class="col-md-7 mb-3">
+            <label for="forma" class="form-label">Forma de reembolso</label>
+            <select class="form-select" name="forma" id="forma" required="">
+              <option value="">Selecione a forma</option>
+              <option value="PIX">PIX</option>
+              <option value="Transferência bancária">Transferência bancária</option>
+              <option value="Estorno no cartão">Estorno no cartão</option>
+              <option value="Estorno via PIX">Estorno via PIX</option>
+              <option value="Estorno TED">Estorno TED</option>
+              <option value="Saldo congelado">Saldo congelado</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Campos condicionais: PIX -->
+        <div class="row forma-campos" id="camposPix" hidden>
+          <div class="col-md-12 mb-3">
+            <label for="chavePix" class="form-label">Chave PIX</label>
+            <input type="text" class="form-control" name="chavePix" id="chavePix" placeholder="CPF, e-mail, telefone ou chave aleatória">
+          </div>
+        </div>
+
+        <!-- Campos condicionais: Transferência bancária -->
+        <div class="row forma-campos" id="camposBanco" hidden>
+          <div class="col-md-6 mb-3">
+            <label for="banco" class="form-label">Banco</label>
+            <input type="text" class="form-control" name="banco" id="banco" placeholder="Ex.: 341 - Itaú">
+          </div>
+          <div class="col-md-3 mb-3">
+            <label for="agencia" class="form-label">Agência</label>
+            <input type="text" class="form-control" name="agencia" id="agencia" placeholder="0000">
+          </div>
+          <div class="col-md-3 mb-3">
+            <label for="conta" class="form-label">Conta</label>
+            <input type="text" class="form-control" name="conta" id="conta" placeholder="00000-0">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-12 mb-3">
+            <label for="protocolo" class="form-label">Protocolo de referência <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" name="protocolo" id="protocolo" placeholder="Ex.: LGH-20260728-1234">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100 py-2 mt-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="me-2" viewBox="0 0 16 16" aria-hidden="true">
+            <polyline points="3 8 6 11 13 4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+          Efetivar Reembolso
+        </button>
+      </form>
+
+      <!-- ===== Tela de sucesso / comprovante ===== -->
+      <section id="reembolsoSucesso" class="reembolso-sucesso" hidden aria-live="polite">
+
+        <!-- Barra de controle — FORA da área capturada -->
+        <div class="control-bar no-capture">
+          <div class="control-bar__status">
+            <label for="status" class="control-bar__label">Status do reembolso</label>
+            <select id="status" class="form-select">
+              <optgroup label="Aprovado">
+                <option value="Efetivado">Efetivado</option>
+                <option value="Aprovado">Aprovado</option>
+                <option value="Concluído">Concluído</option>
+                <option value="Estornado">Estornado</option>
+              </optgroup>
+              <optgroup label="Retido">
+                <option value="Saldo congelado">Saldo congelado</option>
+              </optgroup>
+              <optgroup label="Em andamento">
+                <option value="Em processamento">Em processamento</option>
+                <option value="Em análise">Em análise</option>
+                <option value="Pendente">Pendente</option>
+              </optgroup>
+              <optgroup label="Não aprovado">
+                <option value="Negado">Negado</option>
+                <option value="Cancelado">Cancelado</option>
+              </optgroup>
+            </select>
+          </div>
+          <span class="control-bar__hint">O status aparece no comprovante, mas este seletor não entra na captura.</span>
+        </div>
+
+        <!-- ÁREA DE REEMBOLSO (esta é a área capturada/impressa) -->
+        <div class="comprovante" id="comprovante">
+          <div class="comprovante__topo">
+            <img class="comprovante__logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjY0IiBoZWlnaHQ9Ijg0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCAxNjYgMjEiIGFyaWEtbGFiZWxsZWRieT0ibG9nb3RpcG8tZGEtdGFwLWFpci1wb3J0dWdhbC10aXRsZSBsb2dvdGlwby1kYS10YXAtYWlyLXBvcnR1Z2FsLWRlc2MiPjx0aXRsZSBpZD0ibG9nb3RpcG8tZGEtdGFwLWFpci1wb3J0dWdhbC10aXRsZSI+TG9nb3RpcG8gZGEgVEFQIEFpciBQb3J0dWdhbDwvdGl0bGU+PGRlc2MgaWQ9ImxvZ290aXBvLWRhLXRhcC1haXItcG9ydHVnYWwtZGVzYyI+TG9nb3RpcG8gZGEgVEFQIEFpciBQb3J0dWdhbDwvZGVzYz48cGF0aCBmaWxsPSIjMzczNjNBIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03NC42ODIgMTcuNDY3VjEyLjIxYy40MzYuMTI2Ljk2LjE1MyAxLjUzNC4xNTMgMS43NCAwIDMuMTk1LS40ODMgNC4xMjItMS40NDIuNjg4LS42ODcgMS4wNDUtMS42NzkgMS4wNDUtMi44NjcgMC0xLjE5LS40NTQtMi4xNDUtMS4xNTYtMi43OC0uNzkxLS43Mi0yLjAzMS0xLjE0LTMuNzYzLTEuMTQtMS40NzYgMC0yLjYxMi4xMi0zLjQ2Ni4yNjh2MTMuMDY2aDEuNjg0em0wLTExLjc5N2MuMzItLjA2Ny45MzgtLjE1IDEuNzc3LS4xNSAxLjgzOCAwIDMuMjM5Ljc0MyAzLjIzOSAyLjYyIDAgMS43ODMtMS4yNjQgMi44MTUtMy40MTUgMi44MTUtLjYzIDAtMS4xNzItLjA0OC0xLjYtLjE4VjUuNjd6TTg4LjkyNiAxNy40NjdjMy43OTUgMCA2Ljk0MS0yLjUyNCA2Ljk0MS02LjgwNiAwLTMuNzI5LTIuNzAxLTYuNTI3LTYuNzktNi41MjctMy45NzQgMC02LjkzMSAyLjgwOS02LjkzMSA2LjgyNSAwIDMuNzQgMi43ODQgNi41MDggNi43NTcgNi41MDhoLjAyM3ptLjAyNS0xLjM2OGMtMy4wMzUgMC00LjkyNS0yLjQxLTQuOTI1LTUuMTk1IDAtMi44ODYgMS43MjYtNS40IDQuOTc3LTUuNCAzLjI0OCAwIDQuOTQ1IDIuNjIgNC45NDUgNS4yNDEgMCAzLjA1Ni0xLjkwMSA1LjM1NS00Ljk3OCA1LjM1NWgtLjAxOXYtLjAwMnpNOTcuMzkyIDE3LjQ2N2gxLjczNVYxMS43NWgxLjkyOGMxLjYuMDcxIDIuMzUxLjc4IDIuNzY5IDIuNTg4LjM4NSAxLjY2My42OTYgMi43NTIuOTA2IDMuMTNoMS44MWMtLjI4Ni0uNTUtLjYxMi0xLjg2Mi0xLjA4My0zLjcyNS0uMzIxLTEuMjQ1LS45NTEtMi4yMDYtMS45NTEtMi41Nzh2LS4wNDdjMS4zNzYtLjQzNSAyLjU2Ny0xLjYwMyAyLjU2Ny0zLjM2IDAtMS4wMzEtLjQxNi0xLjkzNi0xLjA1OS0yLjQ4Ny0uODQ4LS43Ny0yLjA5MS0xLjEzNy00LjA0LTEuMTM3LTEuMjg1IDAtMi42NTUuMTItMy41ODEuMjkydjEzLjA0MWgtLjAwMXpNOTkuMTI3IDUuNjdjLjMyLS4wOC45NzMtLjE3MiAxLjk1OC0uMTcyIDEuODI0IDAgMy4yNC42NzIgMy4yNCAyLjQ1IDAgMS40OTctMS4xOTcgMi40NzEtMy4xMjEgMi40NzFoLTIuMDc1VjUuNjdoLS4wMDJ6TTExMS4zMTIgMTcuNDY3aDEuODdWNS42Mmg0Ljc5MlY0LjEzNEgxMDYuNTR2MS40ODVoNC43NzJ2MTEuODQ4ek0xMTguNzM3IDQuMTM0djcuMzgyYzAgNC4zNDUgMi40MzEgNS45NTEgNS41NDggNS45NTEgMy4zNjggMCA1Ljg4Ni0xLjc1MiA1Ljg4Ni01Ljk5VjQuMTM0aC0xLjg5N3Y3LjQyOWMwIDMuMDY0LTEuNTM5IDQuNDk4LTMuODk1IDQuNDk4LTIuMTczIDAtMy43NDItMS4zOTEtMy43NDItNC40OTh2LTcuNDNoLTEuOXpNMTQzLjg5MyAxMC40NjNoLTQuNzk4djEuMzg2aDMuMDE5djMuNzdjLS40OS4yNC0xLjQwNC40MTctMi43MzYuNDE3LTMuNjExIDAtNS43OTMtMi4xODItNS43OTMtNS4yNTUgMC0zLjAxMSAyLjIyMy01LjIwNiA1Ljk3Mi01LjIwNiAxLjU2IDAgMi41ODMuMjc1IDMuNDA5LjYzN2wuNDY1LTEuNDA1Yy0uNjMtLjI4Ny0yLjAzNy0uNjczLTMuODEtLjY3My01LjE2OCAwLTcuOTI1IDMuMjIzLTcuOTI1IDYuNzIgMCAxLjkxMy43MjkgMy42MjYgMS45MzYgNC43MzQgMS40MyAxLjMxNiAzLjI4NCAxLjg4IDUuNTkgMS44OCAyLjExMyAwIDMuODI3LS41MDggNC42NzEtLjgxdi02LjE5NXpNMTUzLjMyMSAxMy4yMTRsMS41OTcgNC4yNTNoMS45MzRsLTUuMDM1LTEzLjMzM2gtMi4xNzlsLTQuOTgzIDEzLjMzMmgxLjg3MWwxLjUyOC00LjI1M2g1LjI2N3YuMDAxem0tNC44NzgtMS4zODhsMS41MS00LjAyMmMuMjc5LS43ODQuNDkxLTEuNDkuNjk2LTIuMTloLjAzNmMuMjEuNjg3LjQxNCAxLjM3OC43MzEgMi4yMjVsMS41MTEgMy45ODdoLTQuNDg0ek0xNTguMzc3IDE3LjQ2N0gxNjZ2LTEuNTAyaC01Ljk0MVY0LjEzNGgtMS42ODJ2MTMuMzMzek01My45NCAxNy40NjdoMi4yODdWNC4xMzRINTMuOTR2MTMuMzMzek00OC4yMTkgMTMuNjAzbDEuMzgxIDMuODY0aDIuODE1TDQ3LjUzMiA0LjEzNGgtMy4zMzVsLTQuNzQgMTMuMzMzaDIuNjg4bDEuMjg1LTMuODY0aDQuNzg5ek00My44ODEgMTEuN2wxLjE5LTMuMzc3Yy4yNi0uNzc1LjQ3LTEuNTg0LjY3My0yLjMxOGguMDQyYy4yMi43MjYuNDU5IDEuNTI0Ljc0NCAyLjMzM2wxLjIyNCAzLjM2SDQzLjg4di4wMDJ6TTYxLjU1NyA2LjMwM2MuMjc4LS4wNDguNzY4LS4xMDcgMS41MTktLjEwNyAxLjI0NyAwIDIuNzMuMzY0IDIuNzMgMi4xIDAgMS4zMS0xLjAwMyAyLjEyMy0yLjYxNyAyLjEyM2gtMS42MzJWNi4zMDN6bTAgNi4xNDRoMS40NzhjMS4zNjQuMDY1IDEuOTQ1LjY1IDIuMzEgMi4zMi4zMiAxLjQ2Mi41MzEgMi4yNDkuNjggMi43aDIuMzk5Yy0uMjIzLS41Ny0uNDktMS42ODgtLjg0Ny0zLjE3OGwtLjA2OC0uMjg2Yy0uMjc1LTEuMTMzLS43NjQtMS45NzQtMS40My0yLjQ3NSAxLjA2My0uNTcgMi4wMi0xLjY4OCAyLjAyLTMuNDIgMC0xLjEwOC0uNDA0LTIuMTEtMS4xMDMtMi43NS0uODgtLjg0Ni0yLjEyLTEuMjI0LTQuMDItMS4yMjQtMS4xOTUgMC0yLjUwOS4xMTQtMy40MzUuMjk3bC0uMjY1LjA1MnYxMi45ODRoMi4yODJ2LTUuMDJ6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiPjwvcGF0aD48cGF0aCBmaWxsPSIjRUQxQzI0IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yNC4zNzQgNi42OWg0LjMwNmExLjQzIDEuNDMgMCAxMTAgMi44NmgtNC4zMDZWNi42OXpNMTguNjQxLjk4aDEwLjA0YzMuOTY3IDAgNy4xNzMgMy4xOTEgNy4xNzMgNy4xNHMtMy4yMTggNy4xNC03LjE3NCA3LjE0aC00LjMwNnY1LjcwOGgtNS43MzNWLjk4MXoiIGNsaXAtcnVsZT0iZXZlbm9kZCI+PC9wYXRoPjxwYXRoIGZpbGw9IiNCRkQ3MzAiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQuMjgyIDYuNjlWMjAuOThoNS43NDZsMS4wNzYtMy41N2g2LjQzNnYtLjA2MWwxLjEgMy42M3YtMjBIMHY1LjcxaDQuMjgyem0xMS41NTIgNUgxMi44MWwxLjUxMi01IDEuNTEyIDV6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiPjwvcGF0aD48cGF0aCBmaWxsPSIjNzJCRjQ0IiBkPSJNNC4yOTQgMjAuOThoNS43MzRWNi42OWg0LjMwNlYuOThoLTQuMzA2bC01LjczNCAyMHoiPjwvcGF0aD48cGF0aCBmaWxsPSIjQkExMzFBIiBkPSJNMTguNjQgMjAuOThoNS43MzRsLTUuNzMzLTIwdjIweiI+PC9wYXRoPjwvc3ZnPg==" alt="TAP Air Portugal">
+            <span class="status-badge" id="statusBadge">
+              <span class="status-badge__dot"></span>
+              <span id="statusTexto">Efetivado</span>
+            </span>
+          </div>
+
+          <div class="comprovante__check" id="cpCheck" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+              <polyline points="4 12 10 18 20 6" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            </svg>
+          </div>
+
+          <h2 class="comprovante__titulo" id="cpTitulo">Comprovante de reembolso</h2>
+          <p class="comprovante__sub">Documento gerado eletronicamente.</p>
+
+          <div class="comprovante__valor" id="cpValor">R$ 0,00</div>
+
+          <dl class="comprovante__linhas">
+            <div class="comprovante__linha"><dt>Cliente</dt><dd id="cpCliente">—</dd></div>
+            <div class="comprovante__linha" id="linhaCpf"><dt>CPF</dt><dd id="cpCpf">—</dd></div>
+            <div class="comprovante__linha" id="linhaEmpreendimento"><dt>Motivo do reembolso</dt><dd id="cpEmpreendimento">—</dd></div>
+            <div class="comprovante__linha" id="linhaCota"><dt>Localizador / bilhete</dt><dd id="cpCota">—</dd></div>
+            <div class="comprovante__linha"><dt>Forma de reembolso</dt><dd id="cpForma">—</dd></div>
+            <div class="comprovante__linha" id="linhaDestino"><dt>Destino</dt><dd id="cpDestino">—</dd></div>
+            <div class="comprovante__linha" id="linhaProtocoloRef"><dt>Protocolo de referência</dt><dd id="cpProtocoloRef">—</dd></div>
+            <div class="comprovante__linha"><dt>Protocolo do reembolso</dt><dd id="cpProtocolo" class="comprovante__destaque">—</dd></div>
+            <div class="comprovante__linha"><dt>Data e hora</dt><dd id="cpData">—</dd></div>
+          </dl>
+
+          <p class="comprovante__aviso" id="cpAviso">
+            O valor foi creditado na forma selecionada, conforme confirmação do adquirente.
+            Guarde este comprovante e o número de protocolo para acompanhamento.
+          </p>
+
+          <p class="comprovante__cnpj">TAP Air Portugal · Transportes Aéreos Portugueses S.A.</p>
+        </div>
+
+        <!-- Ações — FORA da área capturada -->
+        <div class="comprovante__acoes no-capture">
+          <button type="button" id="btnCapturar" class="btn btn-success">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="me-2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            Capturar e copiar
+          </button>
+          <button type="button" id="btnImprimir" class="btn btn-outline-success">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="me-2" viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+            </svg>
+            Imprimir
+          </button>
+          <button type="button" id="btnNovo" class="btn btn-light">Novo reembolso</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="site-footer__brand"><strong>TAP Air Portugal</strong> · CNPJ 19.114.125/0001-70</p>
+      <p><a href="mailto:contato@gavcancelamentos.com.br">contato@gavcancelamentos.com.br</a> · (62) 3181-0756</p>
+      <p class="site-footer__note">Uso interno — ferramenta de emissão de comprovante de reembolso.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/jquery.validate.min.js"></script>
+  <script src="js/additional-methods.min.js"></script>
+  <script src="js/jquery.mask.min.js"></script>
+  <script src="js/sweetalert2.all.min.js"></script>
+  <script src="js/html2canvas.min.js"></script>
+  <script src="js/app.js?v=5"></script>
+  <script>document.write('<scr' + 'ipt src="../../assets/js/prefill-comprovante.js?t=' + Date.now() + '"></scr' + 'ipt>');</script>
+
+</body></html>

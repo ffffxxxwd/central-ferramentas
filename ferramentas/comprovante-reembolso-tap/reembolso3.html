@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Declaração de Inexistência de Cobranças Futuras | TAP Air Portugal</title>
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="apple-touch-icon" href="images/icon.webp">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/icon.webp">
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/sweetalert2.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* ===== Declaração — folha de documento ===== */
+    .folha {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #e3e8f2;
+      border-radius: 14px;
+      padding: 38px 42px 30px;
+      box-shadow: 0 10px 30px rgba(16, 24, 43, .08);
+      color: #17203a;
+    }
+    .folha__topo {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 18px; border-bottom: 2px solid #17203a;
+    }
+    .folha__logo { height: 42px; width: auto; }
+    .folha__selo {
+      font: 700 11px/1 system-ui, sans-serif; letter-spacing: .08em;
+      text-transform: uppercase; color: #17b26a;
+      border: 1px solid #b7e4cd; background: #f2f9f5;
+      padding: 7px 12px; border-radius: 20px;
+    }
+    .folha__titulo {
+      text-align: center; font: 700 17px/1.4 system-ui, sans-serif;
+      letter-spacing: -.01em; margin: 28px 0 24px; text-transform: uppercase;
+    }
+    .folha p { font-size: 14.5px; line-height: 1.75; text-align: justify; margin: 0 0 16px; }
+    .folha ul { font-size: 14.5px; line-height: 1.75; padding-left: 22px; margin: 0 0 16px; }
+    .folha li { margin-bottom: 7px; }
+    .folha__dados {
+      background: #f6f8fc; border: 1px solid #e3e8f2; border-radius: 10px;
+      padding: 14px 18px; margin: 0 0 22px;
+    }
+    .folha__linha { display: flex; justify-content: space-between; gap: 14px; padding: 5px 0; font-size: 14px; }
+    .folha__linha dt { color: #6b7690; margin: 0; }
+    .folha__linha dd { margin: 0; font-weight: 700; text-align: right; }
+    .folha__local { font-size: 14.5px; margin: 26px 0 0; }
+    .folha__assinatura { margin-top: 46px; text-align: center; }
+    .folha__assinatura-linha { border-top: 1px solid #17203a; width: 320px; margin: 0 auto 6px; }
+    .folha__assinatura-nome { font: 700 13.5px/1.4 system-ui, sans-serif; }
+    .folha__assinatura-sub { font-size: 12px; color: #6b7690; }
+    .folha__rodape {
+      margin-top: 26px; padding-top: 14px; border-top: 1px solid #e3e8f2;
+      text-align: center; font-size: 11.5px; color: #6b7690;
+    }
+    @media print {
+      .no-print, .navbar, .page-hero, .panel { display: none !important; }
+      .folha { border: none; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/logo-tap.svg" alt="TAP Air Portugal"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Reembolso 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="reembolso2.html">Reembolso 2</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="reembolso3.html">Reembolso 3</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="page-hero__eyebrow">Área administrativa</span>
+      <h1 class="page-hero__title">Declaração de inexistência de cobranças futuras</h1>
+      <p class="page-hero__sub">Documento entregue ao cliente após o distrato, confirmando que não restam parcelas, saldos ou apontamentos.</p>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <div class="panel no-print">
+
+      <form id="formDeclaracao" autocomplete="off" novalidate>
+        <h2 class="panel__title">Dados da declaração</h2>
+
+        <div class="row">
+          <div class="col-md-7 mb-3">
+            <label for="cliente" class="form-label">Nome do cliente</label>
+            <input type="text" class="form-control" id="cliente" placeholder="Nome completo do cliente" required>
+          </div>
+          <div class="col-md-5 mb-3">
+            <label for="cpf" class="form-label">CPF</label>
+            <input type="text" class="form-control" id="cpf" placeholder="000.000.000-00" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-7 mb-3">
+            <label for="empreendimento" class="form-label">Motivo do reembolso</label>
+            <select class="form-select" id="empreendimento">
+              <option value="">Selecione o motivo</option>
+            </select>
+          </div>
+          <div class="col-md-5 mb-3">
+            <label for="cota" class="form-label">Localizador / bilhete / unidade</label>
+            <input type="text" class="form-control" id="cota" placeholder="Ex.: Apartamento 202, Cota 03">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <label for="contrato" class="form-label">Nº do contrato <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" id="contrato" placeholder="Ex.: CT.01-C202/03">
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="dataDistrato" class="form-label">Data do distrato</label>
+            <input type="date" class="form-control" id="dataDistrato">
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="protocolo" class="form-label">Protocolo <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" id="protocolo" placeholder="Gerado automaticamente">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="cidade" class="form-label">Cidade</label>
+            <input type="text" class="form-control" id="cidade" placeholder="Ex.: Goiânia - GO">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="responsavel" class="form-label">Responsável pela declaração <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" id="responsavel" placeholder="Nome de quem assina">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Gerar declaração</button>
+      </form>
+    </div>
+
+    <div class="comprovante-wrap" id="saida" hidden>
+
+      <!-- ÁREA CAPTURADA -->
+      <div class="folha" id="declaracao">
+        <div class="folha__topo">
+          <img class="folha__logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjY0IiBoZWlnaHQ9Ijg0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCAxNjYgMjEiIGFyaWEtbGFiZWxsZWRieT0ibG9nb3RpcG8tZGEtdGFwLWFpci1wb3J0dWdhbC10aXRsZSBsb2dvdGlwby1kYS10YXAtYWlyLXBvcnR1Z2FsLWRlc2MiPjx0aXRsZSBpZD0ibG9nb3RpcG8tZGEtdGFwLWFpci1wb3J0dWdhbC10aXRsZSI+TG9nb3RpcG8gZGEgVEFQIEFpciBQb3J0dWdhbDwvdGl0bGU+PGRlc2MgaWQ9ImxvZ290aXBvLWRhLXRhcC1haXItcG9ydHVnYWwtZGVzYyI+TG9nb3RpcG8gZGEgVEFQIEFpciBQb3J0dWdhbDwvZGVzYz48cGF0aCBmaWxsPSIjMzczNjNBIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03NC42ODIgMTcuNDY3VjEyLjIxYy40MzYuMTI2Ljk2LjE1MyAxLjUzNC4xNTMgMS43NCAwIDMuMTk1LS40ODMgNC4xMjItMS40NDIuNjg4LS42ODcgMS4wNDUtMS42NzkgMS4wNDUtMi44NjcgMC0xLjE5LS40NTQtMi4xNDUtMS4xNTYtMi43OC0uNzkxLS43Mi0yLjAzMS0xLjE0LTMuNzYzLTEuMTQtMS40NzYgMC0yLjYxMi4xMi0zLjQ2Ni4yNjh2MTMuMDY2aDEuNjg0em0wLTExLjc5N2MuMzItLjA2Ny45MzgtLjE1IDEuNzc3LS4xNSAxLjgzOCAwIDMuMjM5Ljc0MyAzLjIzOSAyLjYyIDAgMS43ODMtMS4yNjQgMi44MTUtMy40MTUgMi44MTUtLjYzIDAtMS4xNzItLjA0OC0xLjYtLjE4VjUuNjd6TTg4LjkyNiAxNy40NjdjMy43OTUgMCA2Ljk0MS0yLjUyNCA2Ljk0MS02LjgwNiAwLTMuNzI5LTIuNzAxLTYuNTI3LTYuNzktNi41MjctMy45NzQgMC02LjkzMSAyLjgwOS02LjkzMSA2LjgyNSAwIDMuNzQgMi43ODQgNi41MDggNi43NTcgNi41MDhoLjAyM3ptLjAyNS0xLjM2OGMtMy4wMzUgMC00LjkyNS0yLjQxLTQuOTI1LTUuMTk1IDAtMi44ODYgMS43MjYtNS40IDQuOTc3LTUuNCAzLjI0OCAwIDQuOTQ1IDIuNjIgNC45NDUgNS4yNDEgMCAzLjA1Ni0xLjkwMSA1LjM1NS00Ljk3OCA1LjM1NWgtLjAxOXYtLjAwMnpNOTcuMzkyIDE3LjQ2N2gxLjczNVYxMS43NWgxLjkyOGMxLjYuMDcxIDIuMzUxLjc4IDIuNzY5IDIuNTg4LjM4NSAxLjY2My42OTYgMi43NTIuOTA2IDMuMTNoMS44MWMtLjI4Ni0uNTUtLjYxMi0xLjg2Mi0xLjA4My0zLjcyNS0uMzIxLTEuMjQ1LS45NTEtMi4yMDYtMS45NTEtMi41Nzh2LS4wNDdjMS4zNzYtLjQzNSAyLjU2Ny0xLjYwMyAyLjU2Ny0zLjM2IDAtMS4wMzEtLjQxNi0xLjkzNi0xLjA1OS0yLjQ4Ny0uODQ4LS43Ny0yLjA5MS0xLjEzNy00LjA0LTEuMTM3LTEuMjg1IDAtMi42NTUuMTItMy41ODEuMjkydjEzLjA0MWgtLjAwMXpNOTkuMTI3IDUuNjdjLjMyLS4wOC45NzMtLjE3MiAxLjk1OC0uMTcyIDEuODI0IDAgMy4yNC42NzIgMy4yNCAyLjQ1IDAgMS40OTctMS4xOTcgMi40NzEtMy4xMjEgMi40NzFoLTIuMDc1VjUuNjdoLS4wMDJ6TTExMS4zMTIgMTcuNDY3aDEuODdWNS42Mmg0Ljc5MlY0LjEzNEgxMDYuNTR2MS40ODVoNC43NzJ2MTEuODQ4ek0xMTguNzM3IDQuMTM0djcuMzgyYzAgNC4zNDUgMi40MzEgNS45NTEgNS41NDggNS45NTEgMy4zNjggMCA1Ljg4Ni0xLjc1MiA1Ljg4Ni01Ljk5VjQuMTM0aC0xLjg5N3Y3LjQyOWMwIDMuMDY0LTEuNTM5IDQuNDk4LTMuODk1IDQuNDk4LTIuMTczIDAtMy43NDItMS4zOTEtMy43NDItNC40OTh2LTcuNDNoLTEuOXpNMTQzLjg5MyAxMC40NjNoLTQuNzk4djEuMzg2aDMuMDE5djMuNzdjLS40OS4yNC0xLjQwNC40MTctMi43MzYuNDE3LTMuNjExIDAtNS43OTMtMi4xODItNS43OTMtNS4yNTUgMC0zLjAxMSAyLjIyMy01LjIwNiA1Ljk3Mi01LjIwNiAxLjU2IDAgMi41ODMuMjc1IDMuNDA5LjYzN2wuNDY1LTEuNDA1Yy0uNjMtLjI4Ny0yLjAzNy0uNjczLTMuODEtLjY3My01LjE2OCAwLTcuOTI1IDMuMjIzLTcuOTI1IDYuNzIgMCAxLjkxMy43MjkgMy42MjYgMS45MzYgNC43MzQgMS40MyAxLjMxNiAzLjI4NCAxLjg4IDUuNTkgMS44OCAyLjExMyAwIDMuODI3LS41MDggNC42NzEtLjgxdi02LjE5NXpNMTUzLjMyMSAxMy4yMTRsMS41OTcgNC4yNTNoMS45MzRsLTUuMDM1LTEzLjMzM2gtMi4xNzlsLTQuOTgzIDEzLjMzMmgxLjg3MWwxLjUyOC00LjI1M2g1LjI2N3YuMDAxem0tNC44NzgtMS4zODhsMS41MS00LjAyMmMuMjc5LS43ODQuNDkxLTEuNDkuNjk2LTIuMTloLjAzNmMuMjEuNjg3LjQxNCAxLjM3OC43MzEgMi4yMjVsMS41MTEgMy45ODdoLTQuNDg0ek0xNTguMzc3IDE3LjQ2N0gxNjZ2LTEuNTAyaC01Ljk0MVY0LjEzNGgtMS42ODJ2MTMuMzMzek01My45NCAxNy40NjdoMi4yODdWNC4xMzRINTMuOTR2MTMuMzMzek00OC4yMTkgMTMuNjAzbDEuMzgxIDMuODY0aDIuODE1TDQ3LjUzMiA0LjEzNGgtMy4zMzVsLTQuNzQgMTMuMzMzaDIuNjg4bDEuMjg1LTMuODY0aDQuNzg5ek00My44ODEgMTEuN2wxLjE5LTMuMzc3Yy4yNi0uNzc1LjQ3LTEuNTg0LjY3My0yLjMxOGguMDQyYy4yMi43MjYuNDU5IDEuNTI0Ljc0NCAyLjMzM2wxLjIyNCAzLjM2SDQzLjg4di4wMDJ6TTYxLjU1NyA2LjMwM2MuMjc4LS4wNDguNzY4LS4xMDcgMS41MTktLjEwNyAxLjI0NyAwIDIuNzMuMzY0IDIuNzMgMi4xIDAgMS4zMS0xLjAwMyAyLjEyMy0yLjYxNyAyLjEyM2gtMS42MzJWNi4zMDN6bTAgNi4xNDRoMS40NzhjMS4zNjQuMDY1IDEuOTQ1LjY1IDIuMzEgMi4zMi4zMiAxLjQ2Mi41MzEgMi4yNDkuNjggMi43aDIuMzk5Yy0uMjIzLS41Ny0uNDktMS42ODgtLjg0Ny0zLjE3OGwtLjA2OC0uMjg2Yy0uMjc1LTEuMTMzLS43NjQtMS45NzQtMS40My0yLjQ3NSAxLjA2My0uNTcgMi4wMi0xLjY4OCAyLjAyLTMuNDIgMC0xLjEwOC0uNDA0LTIuMTEtMS4xMDMtMi43NS0uODgtLjg0Ni0yLjEyLTEuMjI0LTQuMDItMS4yMjQtMS4xOTUgMC0yLjUwOS4xMTQtMy40MzUuMjk3bC0uMjY1LjA1MnYxMi45ODRoMi4yODJ2LTUuMDJ6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiPjwvcGF0aD48cGF0aCBmaWxsPSIjRUQxQzI0IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yNC4zNzQgNi42OWg0LjMwNmExLjQzIDEuNDMgMCAxMTAgMi44NmgtNC4zMDZWNi42OXpNMTguNjQxLjk4aDEwLjA0YzMuOTY3IDAgNy4xNzMgMy4xOTEgNy4xNzMgNy4xNHMtMy4yMTggNy4xNC03LjE3NCA3LjE0aC00LjMwNnY1LjcwOGgtNS43MzNWLjk4MXoiIGNsaXAtcnVsZT0iZXZlbm9kZCI+PC9wYXRoPjxwYXRoIGZpbGw9IiNCRkQ3MzAiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQuMjgyIDYuNjlWMjAuOThoNS43NDZsMS4wNzYtMy41N2g2LjQzNnYtLjA2MWwxLjEgMy42M3YtMjBIMHY1LjcxaDQuMjgyem0xMS41NTIgNUgxMi44MWwxLjUxMi01IDEuNTEyIDV6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiPjwvcGF0aD48cGF0aCBmaWxsPSIjNzJCRjQ0IiBkPSJNNC4yOTQgMjAuOThoNS43MzRWNi42OWg0LjMwNlYuOThoLTQuMzA2bC01LjczNCAyMHoiPjwvcGF0aD48cGF0aCBmaWxsPSIjQkExMzFBIiBkPSJNMTguNjQgMjAuOThoNS43MzRsLTUuNzMzLTIwdjIweiI+PC9wYXRoPjwvc3ZnPg==" alt="TAP Air Portugal">
+          <span class="folha__selo">Sem pendências</span>
+        </div>
+
+        <h2 class="folha__titulo">Declaração de inexistência de cobranças futuras</h2>
+
+        <p>
+          Declaramos, para os devidos fins, que o contrato de compra e venda de cota/fração de unidade
+          imobiliária em regime de multipropriedade, firmado pelo(a) titular abaixo identificado(a),
+          foi objeto de distrato, encontrando-se definitivamente encerrado.
+        </p>
+
+        <dl class="folha__dados">
+          <div class="folha__linha"><dt>Cliente</dt><dd id="dCliente">—</dd></div>
+          <div class="folha__linha" id="lCpf"><dt>CPF</dt><dd id="dCpf">—</dd></div>
+          <div class="folha__linha" id="lEmp"><dt>Motivo do reembolso</dt><dd id="dEmp">—</dd></div>
+          <div class="folha__linha" id="lCota"><dt>Localizador / bilhete / unidade</dt><dd id="dCota">—</dd></div>
+          <div class="folha__linha" id="lContrato"><dt>Contrato</dt><dd id="dContrato">—</dd></div>
+          <div class="folha__linha"><dt>Data do distrato</dt><dd id="dData">—</dd></div>
+        </dl>
+
+        <p>Em razão do encerramento do contrato, declaramos expressamente que:</p>
+
+        <ul>
+          <li>não há saldo residual em aberto vinculado ao referido contrato;</li>
+          <li>não haverá cobrança futura de parcelas, taxas, encargos ou qualquer outro valor;</li>
+          <li>não existe e não será gerado qualquer apontamento ou restrição cadastral em nome do(a)
+              titular em razão deste contrato;</li>
+          <li>não subsiste qualquer obrigação remanescente entre as partes.</li>
+        </ul>
+
+        <p>
+          Eventuais cobranças recebidas após a data deste documento, referentes ao contrato aqui
+          identificado, devem ser desconsideradas e comunicadas para imediata regularização.
+        </p>
+
+        <p class="folha__local" id="dLocal">—</p>
+
+        <div class="folha__assinatura">
+          <div class="folha__assinatura-linha"></div>
+          <div class="folha__assinatura-nome" id="dResponsavel">TAP Air Portugal</div>
+          <div class="folha__assinatura-sub">Responsável pela declaração</div>
+        </div>
+
+        <p class="folha__rodape">
+          Documento gerado eletronicamente · Protocolo <span id="dProtocolo">—</span>
+        </p>
+      </div>
+
+      <div class="comprovante__acoes no-capture no-print">
+        <button type="button" id="btnCapturar" class="btn btn-success">Salvar imagem</button>
+        <button type="button" id="btnImprimir" class="btn btn-outline-secondary">Imprimir / PDF</button>
+        <button type="button" id="btnNovo" class="btn btn-outline-secondary">Nova declaração</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/jquery.mask.min.js"></script>
+  <script src="js/sweetalert2.all.min.js"></script>
+  <script src="js/html2canvas.min.js"></script>
+  <script src="js/app3.js?v=2"></script>
+  <script>document.write('<scr' + 'ipt src="../../assets/js/prefill-comprovante.js?t=' + Date.now() + '"></scr' + 'ipt>');</script>
+</body></html>

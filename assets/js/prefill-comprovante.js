@@ -71,7 +71,7 @@
     // a forma controla quais campos de destino aparecem: dispara o change
     if (d.forma) {
       set("forma", d.forma);
-      if (d.forma === "PIX") set("chavePix", d.chavePix);
+      if (d.forma === "PIX" || d.forma === "Estorno via PIX") set("chavePix", d.chavePix);
     }
   }
 

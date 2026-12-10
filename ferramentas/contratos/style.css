@@ -430,6 +430,11 @@ body {
 .modal__topo .tag.wam { background: var(--wam); border-color: var(--wam); color: #fff; }
 .tag.empresa.laghetto,
 .modal__topo .tag.laghetto { background: var(--laghetto); border-color: var(--laghetto); color: #fff; }
+.tag.empresa { display: inline-flex; align-items: center; gap: 5px; }
+.tag__logo {
+  height: 13px; width: auto; max-width: 42px; display: block;
+  filter: brightness(0) invert(1);           /* o selo e colorido: o logo vai em branco */
+}
 .tag.empresa.tap,
 .modal__topo .tag.tap { background: var(--tap); border-color: var(--tap); color: #fff; }
 

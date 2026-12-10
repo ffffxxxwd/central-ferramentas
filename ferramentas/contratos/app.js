@@ -253,7 +253,7 @@
     TAP: {
       rotulo: "TAP", classe: "tap",
       pagadora: "TAP Air Portugal",
-      logo: "",
+      logo: "images/logo-tap.svg",
       pasta: "", chave: "",
       comprovante: "comprovante-reembolso-tap", whatsapp: ""
     }
@@ -263,6 +263,16 @@
     var k = String((x && x.empresa) || x || "").trim().toUpperCase();
     return EMPRESAS[k] || EMPRESAS.GAV;
   }
+  /* Selo da empresa: o logo dela mais o nome. Se o arquivo faltar, o
+     <img> se esconde sozinho e sobra so o texto, como era antes. */
+  function seloEmpresa(x) {
+    var e = empresaDe(x);
+    var img = e.logo
+      ? '<img class="tag__logo" src="' + esc(e.logo) + '" alt="" onerror="this.style.display=\'none\'">'
+      : "";
+    return img + "<span>" + esc(e.rotulo) + "</span>";
+  }
+
   // " wam" / " laghetto" / "" — o sufixo de classe usado nos cards e tags
   function classeEmpresa(x) {
     var c = empresaDe(x).classe;
@@ -630,7 +640,7 @@
           ? '<div class="ficha__carimbo ' + carimbo.classe + '"><b>' + esc(carimbo.texto) + "</b></div>"
           : "") +
         '<div class="ficha__topo">' +
-          '<span class="tag empresa' + classeEmpresa(c) + '">' + esc(c.empresa) + "</span>" +
+          '<span class="tag empresa' + classeEmpresa(c) + '">' + seloEmpresa(c) + "</span>" +
           '<span class="tag id" title="Código da ficha">#' + esc(c.id) + "</span>" +
           '<span class="tag forma ' + (ehEstorno ? "estorno" : "pix") + '">' + esc(forma) + "</span>" +
           // os estados (pago/assinado/enviado/confirmado) NÃO viram selo aqui:
@@ -858,7 +868,7 @@
       return (
         '<div class="ficha' + classeEmpresa(r) + '">' +
           '<div class="ficha__topo">' +
-            '<span class="tag empresa' + classeEmpresa(r) + '">' + esc(r.empresa || "GAV") + "</span>" +
+            '<span class="tag empresa' + classeEmpresa(r) + '">' + seloEmpresa(r.empresa || "GAV") + "</span>" +
             '<span class="tag forma ' + (/estorno/i.test(r.forma || "") ? "estorno" : "pix") + '">' + esc(r.forma || "Reembolso") + "</span>" +
             '<span class="ficha__data">' + esc(dataBR(r.data)) + "</span>" +
             '<button type="button" class="ficha__acao" data-acao="abrir-comprovante" data-reemb="' + esc(r.id) + '" data-empresa="' + esc(r.empresa || "GAV") + '">Comprovante</button>' +
@@ -881,7 +891,7 @@
     emailSel = null;   // sair do modo e-mail ao trocar o conteúdo do painel
     $("mdNome").textContent = titulo;
     var tag = $("mdEmpresa");
-    tag.textContent = empresa || "";
+    tag.innerHTML = empresa ? seloEmpresa(empresa) : "";
     tag.className = "tag" + classeEmpresa(empresa);
     tag.style.display = empresa ? "" : "none";
     $("mdCorpo").innerHTML = corpoHTML;
@@ -2061,6 +2071,9 @@
     "Reembolso": "PIX",
     "Estorno Cartão": "Estorno no cartão",
     "Estorno PIX": "Estorno via PIX",
+    "Estorno TED": "Estorno TED",
+    "Reembolso + Estorno": "PIX",
+    "Reembolso + Estorno Cartão": "PIX",
     "Cheque": "Transferência bancária"
   };
 

@@ -103,8 +103,8 @@ $(document).ready(function() {
   selectForma.on('change', function() {
     $('.forma-campos').attr('hidden', true);
     const forma = selectForma.val();
-    if (forma === 'PIX') $('#camposPix').removeAttr('hidden');
-    else if (forma === 'Transferência bancária') $('#camposBanco').removeAttr('hidden');
+    if (forma === 'PIX' || forma === 'Estorno via PIX') $('#camposPix').removeAttr('hidden');
+    else if (forma === 'Transferência bancária' || forma === 'Estorno TED') $('#camposBanco').removeAttr('hidden');
   });
 
   // --- Utilitários ---
@@ -170,6 +170,13 @@ $(document).ready(function() {
       if (forma === 'PIX') {
         destino = $('#chavePix').val().trim();
       } else if (forma === 'Transferência bancária') {
+        const banco = $('#banco').val().trim();
+        const agencia = $('#agencia').val().trim();
+        const conta = $('#conta').val().trim();
+        destino = [banco, agencia && `Ag. ${agencia}`, conta && `C/C ${conta}`].filter(Boolean).join(' · ');
+      } else if (forma === 'Estorno via PIX') {
+        destino = $('#chavePix').val().trim();
+      } else if (forma === 'Estorno TED') {
         const banco = $('#banco').val().trim();
         const agencia = $('#agencia').val().trim();
         const conta = $('#conta').val().trim();
