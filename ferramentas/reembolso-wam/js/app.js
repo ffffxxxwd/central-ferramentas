@@ -100,7 +100,7 @@ $(document).ready(function() {
   selectForma.on('change', function() {
     $('.forma-campos').attr('hidden', true);
     const forma = selectForma.val();
-    if (forma === 'PIX' || forma === 'Estorno via PIX') $('#camposPix').removeAttr('hidden');
+    if (forma === 'PIX' || forma === 'Estorno via PIX' || forma === 'Saldo congelado') $('#camposPix').removeAttr('hidden');
     else if (forma === 'Transferência bancária' || forma === 'Estorno TED') $('#camposBanco').removeAttr('hidden');
   });
 
@@ -181,8 +181,9 @@ $(document).ready(function() {
       } else if (forma === 'Estorno no cartão') {
         destino = 'Estorno na fatura do cartão de origem';
       } else if (forma === 'Saldo congelado') {
-        // nao ha credito em conta: o valor fica retido como saldo do cliente
-        destino = 'Saldo congelado em nome do cliente';
+        // o valor fica retido, mas a chave de destino continua registrada:
+        // e pra la que vai quando o saldo for liberado
+        destino = $('#chavePix').val().trim() || 'Saldo congelado em nome do cliente';
       }
 
       Swal.fire({

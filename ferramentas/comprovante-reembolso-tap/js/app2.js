@@ -120,7 +120,7 @@ $(document).ready(function() {
   selectForma.on('change', function() {
     $('.forma-campos').attr('hidden', true);
     const forma = selectForma.val();
-    if (forma === 'PIX' || forma === 'Estorno via PIX') $('#camposPix').removeAttr('hidden');
+    if (forma === 'PIX' || forma === 'Estorno via PIX' || forma === 'Saldo congelado') $('#camposPix').removeAttr('hidden');
     else if (forma === 'Transferência bancária' || forma === 'Estorno TED') $('#camposBanco').removeAttr('hidden');
   });
 
