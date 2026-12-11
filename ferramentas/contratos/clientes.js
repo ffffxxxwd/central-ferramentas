@@ -26066,5 +26066,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/564--contrato.pdf" }
     ]
+  },
+  {
+    id: 565,
+    nome: "Wallace Ticianeli Gonçalves",
+    cpf: "436.737.018-60",
+    rg: "54752686 SSP - SP",
+    estadoCivil: "União estável",
+    profissao: "Empresário",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto 2 Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "39.673.888/0001-69",
+    empreendimento: "Porto 2 Life Resort",
+    bloco: "BLOCO 08",
+    apartamento: "0323",
+    andar: "2",
+    cota: "09",
+    fracao: "1/26",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 79.185,91",
+    valorPago: "R$ 3.990,00",
+    formaPagamentoEntrada: "Comissão de corretagem de R$ 3.990,00 integralmente no cartão VISA, crédito parcelado em 5x R$ 798,00 (Nº Documento 176931828, pela Rede), com primeiro vencimento em 08/01/2027. Sem boleto e sem PIX nesta corretagem. Sinal de Negócio de R$ 3.959,29 em 5x R$ 791,86 a partir de 10/06/2027. Saldo de R$ 71.236,62 em 91x R$ 782,82 a partir de 10/11/2027 — nada disso venceu.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-12-09",
+    telefone: "(14) 99677-2214",
+    email: "wallace.tg@hotmail.com",
+    endereco: "Rua Carmem Domingues Sparapan, 212, Jardim Paraíso II, Iacanga/SP, CEP 17182-162",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "CONTRATO Nº 374087. Porto 2 Life Resort, Bloco 08, 2º andar, apartamento 0323, Cota 09, 1 quarto. Area privativa 32,54 m2, comum 37,35 m2, total 69,89 m2. Fracao ideal 0,003439851570578%. Rua MA 01, Lote 03, s/n, Nossa Senhora do O - Muro Alto, Ipojuca/PE, CEP 55.900-000. Matricula R.9-2.929, livro 02-E, Registro Geral de Imoveis de Ipojuca/PE.\nDENTRO DO PRAZO DE ARREPENDIMENTO, VENCE EM 16/12/2026 — assinado em 09/12/2026 as 12:52:59. Hoje e 11/12/2026, restam cinco dias. E o caso mais folgado da leva, mas nao deixar passar.\nVALOR PAGO = R$ 3.990,00, a corretagem INTEIRA. Foi tudo no cartao VISA, credito parcelado em 5x R$ 798,00 (Nº Documento 176931828). Pela regra do cartao, conta o valor cheio mesmo com as parcelas ainda por cair — a primeira so vence em 08/01/2027.\nNAO HOUVE BOLETO NEM PIX nesta corretagem, diferente de quase todas as fichas da base: a corretagem inteira saiu numa unica transacao de cartao.\nNADA MAIS VENCEU: o sinal de R$ 3.959,29 comeca em 10/06/2027 e o saldo de R$ 71.236,62 em 10/11/2027. Valor total da venda R$ 79.185,91. Cancelando dentro do prazo, volta tudo e as parcelas do cartao nem chegam a ser cobradas.\nO INSTRUMENTO E O CARTAO, ENTAO A DEVOLUCAO E ESTORNO CARTAO. A JANELA DE CHARGEBACK ESTA BEM ABERTA: a compra foi em 09/12/2026, ha dois dias. Nao precisa de chave PIX.\nA FRACAO E 1/26, NAO 1/52: o contrato diz \"PERIODO DE UTILIZACAO 2 semanas por Ano-Calendario\". Mesmo caso das fichas 562 e 563. ATENCAO: as 49 fichas de Porto 2 Life que ja estao na base seguem com 1/52 e provavelmente estao erradas pelo mesmo motivo.\nUniao estavel, mas o contrato traz o companheiro como Nao informado em todos os campos — so ele assina.\nAssinado por ZapSign em 09/12/2026, documento 4797f636-780c-4fac-ae7e-afb495b27dd1, criado as 12:41:49 e concluido as 12:53:00 — onze minutos, com 4 de 4 assinaturas. Hash SHA256 do original no relatorio: 992b1f1d72cfa551575916ab26833b2fb25099c60f7e4dfb8417a1d68fdce133.\nCOMPROU EM PERNAMBUCO MORANDO EM SAO PAULO: o empreendimento e em Ipojuca/PE e ele mora em Iacanga/SP. Venda de balcao em viagem, mesmo padrao de varias fichas da base.\nVendedora: GAV Muro Alto 2 Empreendimento Imobiliario SPE Ltda., CNPJ 39.673.888/0001-69, Rua das Piscinas Naturais, s/n, Quadra A, Lote 08-A, Nossa Senhora do O - Vila do Porto, Ipojuca/PE, CEP 55.900-000.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/565--contrato.pdf" }
+    ]
   }
 ];
