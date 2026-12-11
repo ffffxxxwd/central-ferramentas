@@ -25992,5 +25992,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/562--contrato.pdf" }
     ]
+  },
+  {
+    id: 563,
+    nome: "Isadora Walter Files Guidolin",
+    cpf: "026.214.690-86",
+    rg: "02621469086 IGP - RS",
+    estadoCivil: "União estável",
+    profissao: "Gerente",
+    empresa: "GAV",
+    razaoSocial: "GAV Muro Alto Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "34.832.326/0001-05",
+    empreendimento: "Porto Alto Resort",
+    bloco: "BLOCO 03",
+    apartamento: "0215",
+    andar: "2",
+    cota: "22",
+    fracao: "1/26",
+    localizacao: "Ipojuca/PE",
+    valorTotal: "R$ 67.647,57",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Comissão de corretagem de R$ 3.990,00 dividida em PIX de R$ 1.000,00 em 06/11/2026 (Nº Documento 158146CI9O1K4U) e 4 boletos de R$ 747,50, totalizando R$ 2.990,00, com primeiro vencimento em 06/12/2026. Sinal de Negócio de R$ 3.382,37 em 5x R$ 676,47 a partir de 10/04/2027. Saldo de R$ 60.275,20 em 85x R$ 709,12 a partir de 10/09/2027 — nada disso venceu.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-11-06",
+    telefone: "(55) 99130-6919",
+    email: "isawfg21@gmail.com",
+    endereco: "Rua Pedro Almeida, 23, Nossa Senhora do Perpétuo Socorro, Santa Maria/RS, CEP 97043-490",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "CONTRATO Nº 368398. Porto Alto Resort, Bloco 03, 2º andar, apartamento 0215, Cota 22, 1 quarto. Area privativa 32,54 m2, comum 32 m2, total 64,54 m2. Fracao ideal 0,007927541780874%. Matricula 9.500, ficha 01, livro 02, Registro Geral de Imoveis de Ipojuca/PE (R-9).\nFORA DO PRAZO DE ARREPENDIMENTO: assinou em 06/11/2026 e hoje e 10/12/2026, 34 dias depois. O prazo de 7 dias venceu em 13/11/2026. E distrato comum, nao arrependimento.\nVALOR PAGO = R$ 1.000,00, o PIX de 06/11/2026 (Nº Documento 158146CI9O1K4U). CONFERIR SE O BOLETO DE 06/12/2026 FOI PAGO: o primeiro dos 4 boletos de R$ 747,50 venceu ha quatro dias. Se ela pagou, o valor sobe para R$ 1.747,50. PEDIR O COMPROVANTE ANTES DE FECHAR O VALOR.\nO PIX NAO E RATEADO: o Nº Documento 158146CI9O1K4U e exclusivo desta ficha. O prefixo 158146 aparece tambem na ficha 562, da Rubenita, mas prefixo e so o identificador do PSP — o sufixo e diferente, sao pagamentos separados.\nNADA MAIS VENCEU alem do boleto de dezembro: o sinal de R$ 3.382,37 comeca em 10/04/2027 e o saldo de R$ 60.275,20 em 10/09/2027. Valor total da venda R$ 67.647,57.\nO INSTRUMENTO E O PIX, ENTAO A DEVOLUCAO E POR REEMBOLSO. PRECISA DA CHAVE PIX DELA, o campo esta vazio.\nA FRACAO E 1/26, NAO 1/52: o contrato diz \"PERIODO DE UTILIZACAO 2 por Ano-Calendario\" e a clausula H.1.2 confirma — duas semanas por ano. Mesmo caso da ficha 562. As demais fichas de Porto Alto da base seguem com 1/52 e provavelmente estao erradas.\nA IDENTIDADE VEIO IGUAL AO CPF no contrato: 02621469086, orgao IGP-RS. Provavel erro de preenchimento do vendedor. PEDIR O RG DE VERDADE antes de gerar o distrato.\nUniao estavel, mas o contrato traz o companheiro como Nao informado em todos os campos — so ela assina.\nAssinado por ZapSign em 06/11/2026, documento a61b4069-9b68-4bb8-a965-8b16049c4a55, criado as 14:36:53 e concluido as 14:43:19 — seis minutos do comeco ao fim, com 4 de 4 assinaturas. Hash SHA256 do original no relatorio: 119b278bdce02263e96da4484a9df688c9247d12729364f5ac7640225271eb45.\nVendedora: GAV Muro Alto Empreendimento Imobiliario SPE Ltda., CNPJ 34.832.326/0001-05, Rua das Piscinas Naturais, s/n, Quadra A, Lote 08-A, Nossa Senhora do O - Vila do Porto, Ipojuca/PE, CEP 55.900-000. Mesma vendedora da ficha 562.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/563--contrato.pdf" }
+    ]
   }
 ];
