@@ -26029,5 +26029,42 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/563--contrato.pdf" }
     ]
+  },
+  {
+    id: 564,
+    nome: "Jose Fernando da Silva Filho",
+    cpf: "075.722.934-41",
+    rg: "07572293441 SDS - PE",
+    estadoCivil: "Casado",
+    profissao: "Operador de máquinas",
+    empresa: "GAV",
+    razaoSocial: "GAV Barra de São Miguel Empreendimento Imobiliário SPE Ltda.",
+    cnpj: "45.298.124/0001-33",
+    empreendimento: "Areya Barra Resort",
+    bloco: "Bloco 01",
+    apartamento: "451",
+    andar: "4",
+    cota: "29",
+    fracao: "1/52",
+    localizacao: "Barra de São Miguel/AL",
+    valorTotal: "R$ 29.782,96",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Comissão de corretagem de R$ 3.990,00. No cartão Mastercard, crédito à vista, R$ 1.000,00 em três transações no mesmo dia: R$ 500,00 (Nº Documento 197996190), R$ 10,00 (197401862) e R$ 490,00 (42836692), todas pela Rede, com primeiro vencimento em 16/12/2026. O restante em 5 boletos de R$ 598,00, totalizando R$ 2.990,00, com primeiro vencimento em 20/01/2027 — nenhum pago. Sinal de Negócio de R$ 1.489,14 em 4x R$ 372,28 a partir de 10/06/2027. Saldo de R$ 24.303,82 em 74x R$ 328,43 a partir de 10/10/2027 — nada disso venceu.",
+    formaReembolso: "Estorno Cartão",
+    dataAssinatura: "2026-11-16",
+    telefone: "(81) 99920-0170",
+    email: "luanyroberta467@gmail.com",
+    endereco: "Rua Antonio Pimentel, 926, Vila Santa Mônica, Paudalho/PE, CEP 55825-000",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "referente à comissão de corretagem",
+    observacoes: "CONTRATO Nº 370270. Areya Barra Resort, Bloco 01, 4º andar, apartamento 451, Cota 29, 1 quarto. Area privativa 35,37 m2, comum 41,29 m2, total 76,66 m2. Fracao ideal 0,00480993952993519%. Avenida Moema Cavalcante Bastos, 23 e Rua Denison Flores Corretor, 53, Barra Mar, Barra de Sao Miguel/AL, CEP 57.180-000. Registro R-14-25.065 e R-10-25.085, Livro 2, ficha 01, Primeiro Servico Notarial e Registral de Sao Miguel dos Campos/AL, ambos de 21/12/2023.\nFORA DO PRAZO DE ARREPENDIMENTO: assinou em 16/11/2026 e hoje e 10/12/2026, 24 dias depois. O prazo de 7 dias venceu em 23/11/2026. E distrato comum.\nVALOR PAGO = R$ 1.000,00, tudo no cartao. Foram TRES transacoes Mastercard credito a vista no mesmo dia, somando esse valor: R$ 500,00 (Nº Documento 197996190), R$ 10,00 (197401862) e R$ 490,00 (42836692). O R$ 10,00 solto parece teste de limite do POS antes de passar o resto.\nNENHUM BOLETO VENCEU: sao 5 de R$ 598,00 e o primeiro so cai em 20/01/2027. Pela regra do boleto, entra so o quitado — nada.\nNADA MAIS VENCEU: o sinal de R$ 1.489,14 comeca em 10/06/2027 e o saldo de R$ 24.303,82 em 10/10/2027. Valor total da venda R$ 29.782,96 — bem abaixo da media da base, cota de apartamento de 1 quarto.\nO INSTRUMENTO PRINCIPAL E O CARTAO, ENTAO A DEVOLUCAO E ESTORNO CARTAO. A JANELA DE CHARGEBACK AINDA ESTA ABERTA: a compra foi em 16/11/2026 e os 90 dias da bandeira vao ate meados de fevereiro de 2027. Da tempo, mas nao sobra muito — tratar com prioridade.\nA FRACAO E 1/52: o contrato diz \"PERIODO DE UTILIZACAO 1 semana(s) por Ano-Calendario\". Diferente das fichas 562 e 563, de Porto Alto, que sao de 2 semanas.\nO E-MAIL NAO E O DELE: o contrato traz luanyroberta467@gmail.com, nome de outra pessoa. Pode ser da esposa ou de quem acompanhou a venda. CONFIRMAR PARA ONDE MANDAR O DISTRATO antes de enviar qualquer coisa.\nA IDENTIDADE VEIO IGUAL AO CPF no contrato: 07572293441, orgao SDS-PE. Mesmo erro de preenchimento da ficha 563. PEDIR O RG DE VERDADE.\nCasado, mas o contrato traz a conjuge como Nao informada em todos os campos — so ele assina.\nAssinado por ZapSign em 16/11/2026, documento a2585ca5-af79-4a7d-ae8b-b7b61d61bc9a, criado as 22:31:31 e concluido as 22:37:28 — seis minutos, com 4 de 4 assinaturas. Hash SHA256 do original no relatorio: 18aecbb8aa93fab58df2dfa687c5c9437043de9c5c08eaacdc0375af7c40a2c1.\nVendedora: GAV Barra de Sao Miguel Empreendimento Imobiliario SPE Ltda., CNPJ 45.298.124/0001-33, Rua Eurides Cesar de Araujo, 24, Centro, Barra de Sao Miguel/AL, CEP 57.180-000.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/564--contrato.pdf" }
+    ]
   }
 ];
