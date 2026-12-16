@@ -126,6 +126,23 @@
           </div>
         </div>
 
+        <h2 class="panel__title mt-4">Personalização</h2>
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <label for="logoUpload" class="form-label">Logo <span class="opcional">(opcional)</span></label>
+            <input type="file" class="form-control" id="logoUpload" accept="image/*">
+            <small class="text-muted">Padrão: Azul Linhas Aéreas</small>
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="nomeEmpresa" class="form-label">Nome da empresa <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" id="nomeEmpresa" placeholder="Azul Linhas Aereas Brasileiras S.A.">
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="cnpjEmpresa" class="form-label">CNPJ <span class="opcional">(opcional)</span></label>
+            <input type="text" class="form-control" id="cnpjEmpresa" placeholder="09.296.295/0001-60">
+          </div>
+        </div>
+
         <button type="submit" class="btn btn-success w-100 py-2 mt-2">
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="me-2" viewBox="0 0 16 16" aria-hidden="true">
             <polyline points="3 8 6 11 13 4" stroke-linecap="round" stroke-linejoin="round"></polyline>
@@ -203,7 +220,7 @@
             Guarde este comprovante e o número de protocolo para acompanhamento.
           </p>
 
-          <p class="comprovante__cnpj">Azul Linhas Aereas Brasileiras S.A. · CNPJ 09.296.295/0001-60</p>
+          <p class="comprovante__cnpj" id="cpRodape">Azul Linhas Aereas Brasileiras S.A. · CNPJ 09.296.295/0001-60</p>
         </div>
 
         <!-- Ações — FORA da área capturada -->

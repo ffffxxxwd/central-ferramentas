@@ -7,6 +7,15 @@ $(document).ready(function() {
   const botaoOriginal = submitButton.html();
 
   let protocoloAtual = '';
+  let logoDataUrl = '';
+
+  $('#logoUpload').on('change', function() {
+    const file = this.files[0];
+    if (!file) { logoDataUrl = ''; return; }
+    const reader = new FileReader();
+    reader.onload = function(e) { logoDataUrl = e.target.result; };
+    reader.readAsDataURL(file);
+  });
 
   // Toast reutilizável (SweetAlert2)
   const Toast = Swal.mixin({
@@ -210,8 +219,20 @@ $(document).ready(function() {
           toggleLinha('#linhaDestino', '#cpDestino', destino);
           toggleLinha('#linhaProtocoloRef', '#cpProtocoloRef', $('#protocolo').val().trim());
 
+          // Personalização: logo, nome, CNPJ
+          if (logoDataUrl) {
+            $('.comprovante__logo').attr('src', logoDataUrl);
+          }
+          var nomeEmp = $('#nomeEmpresa').val().trim();
+          var cnpjEmp = $('#cnpjEmpresa').val().trim();
+          var rodape = (nomeEmp || 'Azul Linhas Aereas Brasileiras S.A.') + ' · CNPJ ' + (cnpjEmp || '09.296.295/0001-60');
+          $('#cpRodape').text(rodape);
+
           selectStatus.val('Efetivado');
           aplicarStatus();
+
+          // Torna textos editáveis no comprovante
+          $('#comprovante').find('dd, .comprovante__valor, .comprovante__titulo, .comprovante__sub, .comprovante__aviso, .comprovante__cnpj').attr('contenteditable', 'true');
 
           $('#formReembolso').attr('hidden', true);
           $('#reembolsoSucesso').removeAttr('hidden');
