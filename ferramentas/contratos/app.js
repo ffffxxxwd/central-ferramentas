@@ -256,6 +256,13 @@
       logo: "images/logo-tap.svg",
       pasta: "", chave: "",
       comprovante: "comprovante-reembolso-tap", whatsapp: ""
+    },
+    AZUL: {
+      rotulo: "Azul", classe: "azul",
+      pagadora: "Azul Linhas Aereas Brasileiras S.A.",
+      logo: "images/logo-azul.svg",
+      pasta: "", chave: "",
+      comprovante: "comprovante-reembolso-azul", whatsapp: ""
     }
   };
   // aceita a ficha inteira ou só o nome da empresa; desconhecido cai em GAV

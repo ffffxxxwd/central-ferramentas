@@ -90,6 +90,15 @@ window.FERRAMENTAS = [
     pronta: true
   },
   {
+    id: "comprovante-reembolso-azul",
+    nome: "Reembolso Azul",
+    descricao: "Comprovante de reembolso Azul Linhas Aereas: dados do passageiro, voo, valor e forma de devolucao.",
+    icone: "recibo",
+    categoria: "Financeiro",
+    url: "ferramentas/comprovante-reembolso-azul/index.html",
+    pronta: true
+  },
+  {
     id: "reembolso-wam",
     nome: "Reembolso WAM",
     descricao: "Central de Reembolsos WAM: preenche os dados do cliente e o valor e emite o comprovante de reembolso.",
