@@ -26214,5 +26214,81 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/568--contrato.pdf" }
     ]
+  },
+  /* ---------- 569 — GAV — GRAN GARDEN RESORT, Bloco C4 / 104B / Cota 46 ---------- */
+  {
+    id: 569,
+    nome: "GILMAR MENDONCA",
+    cpf: "493.936.699-53",
+    rg: "",
+    estadoCivil: "",
+    profissao: "",
+    endereco: "",
+    empresa: "GAV",
+    razaoSocial: "GAV GRAMADO TRES EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    cnpj: "50.094.155/0001-02",
+    empreendimento: "GRAN GARDEN RESORT",
+    bloco: "Bloco C4",
+    apartamento: "104B",
+    andar: "",
+    cota: "46",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "PIX R$ 1.000,00",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-10-28",
+    telefone: "(49) 3966-9953",
+    email: "",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Checklist do Multiproprietario assinado em 28/10/2026 as 16:38:01. Consultor: KATILLA SILVA PEREIRA. Validacao facial realizada. IP 177.174.194.170.\nFORA DO PRAZO DE ARREPENDIMENTO: assinado em 28/10/2026, prazo venceu em 04/11/2026. Hoje e 15/12/2026.\nPDF recebido e apenas o Checklist (Termo de Ciencia), nao o contrato completo.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/569--contrato.pdf" }
+    ]
+  },
+  /* ---------- 570 — GAV — GRAN GARDEN RESORT, Bloco B3 / 205 / Cota 27 ---------- */
+  {
+    id: 570,
+    nome: "LUIZA BIERGEIER PREDIGER",
+    cpf: "043.515.040-56",
+    rg: "6133842499",
+    estadoCivil: "Casado(a)",
+    profissao: "Autonomo(a)",
+    endereco: "Rua Santa Barbara, 168, Bairro Nova Esperanca, Fortaleza dos Valos/RS, CEP 98125-000",
+    empresa: "GAV",
+    razaoSocial: "GAV GRAMADO TRES EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    cnpj: "50.094.155/0001-02",
+    empreendimento: "GRAN GARDEN RESORT",
+    bloco: "Bloco B3",
+    apartamento: "205",
+    andar: "2",
+    cota: "27",
+    fracao: "1/52",
+    localizacao: "Gramado/RS",
+    valorTotal: "R$ 80.615,14",
+    valorPago: "R$ 1.000,00",
+    formaPagamentoEntrada: "Comissao de Corretagem de R$ 4.490,00: PIX R$ 1.000,00 em 13/12/2026 (Nº Documento RESN41971700938148955F45TAQ6C8393B85, Laranjinha Itau, CV 184966288) + 4x boleto R$ 872,50 a partir de 10/01/2027 (nao vencidos). Sinal de Negocio R$ 4.030,74 em 5x R$ 806,15 a partir de 10/05/2027. Saldo R$ 72.094,40 em 80x R$ 901,18 a partir de 10/10/2027 — nada disso venceu.",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2026-12-13",
+    telefone: "(55) 99135-6283",
+    email: "predigerluiza@gmail.com",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "CONTRATO N 374949. Gran Garden Resort, Bloco B3, 2o andar, apartamento 205, Cota 27, 2 quartos. Area privativa 86,2 m2. Fracao ideal 0,00909564433847692%. Estrada da Olaria, Bairro Mato Queimado, Gramado/RS, CEP 95.670-000. Registro Servico de Registro de Imoveis da Comarca de Gramado/RS, Livro n.o 02, Registro Geral, sob o registro n.o 59.387.\nDENTRO DO PRAZO DE ARREPENDIMENTO -- assinado em 13/12/2026 as 17:00:45 (ZapSign), vence em 20/12/2026. Hoje e 16/12/2026, restam 4 dias. PROTOCOLAR AGORA.\nVALOR PAGO: apenas o PIX de R$ 1.000,00 em 13/12/2026. Os 4 boletos de R$ 872,50 vencem a partir de 10/01/2027 e NAO foram pagos. Sinal e saldo tambem nao venceram.\nConsultor no recibo: WELLINGTON ANGNES. Documento ZapSign 382eb9b7-e6af-4a25-a2d0-999ec4be531b, 4 de 4 assinaturas, token 4AWKMXM91G679447E284. Hash SHA256 do original: e85c000e098d415a3412623d37739110b92444d1efcdd1a17a1eaf57552d31cc. IP compradora 191.38.237.50. Nascida em 02/03/2003.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/570--contrato.pdf" }
+    ]
   }
 ];
