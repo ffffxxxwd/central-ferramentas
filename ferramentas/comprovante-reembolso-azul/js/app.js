@@ -26,6 +26,14 @@ $(document).ready(function() {
     lerLogo(this, function(url) { $('.comprovante__logo').attr('src', url); });
   });
 
+  var logoAltura = 34;
+  function atualizarLogoTamanho() {
+    $('.comprovante__logo').css('height', logoAltura + 'px');
+    $('#logoTamanho').text(logoAltura + 'px');
+  }
+  $('#logoMais').on('click', function() { logoAltura = Math.min(120, logoAltura + 4); atualizarLogoTamanho(); });
+  $('#logoMenos').on('click', function() { logoAltura = Math.max(16, logoAltura - 4); atualizarLogoTamanho(); });
+
   // Toast reutilizável (SweetAlert2)
   const Toast = Swal.mixin({
     toast: true,
