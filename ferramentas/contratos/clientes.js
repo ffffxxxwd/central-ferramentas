@@ -26290,5 +26290,43 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/570--contrato.pdf" }
     ]
+  },
+  /* ---------- 571 — WAM — PRAIAS DO LAGO ECO RESORT, Bloco I / 006 / Cota 06 ---------- */
+  {
+    id: 571,
+    nome: "DAIANE MATOS GOMES DA SILVA",
+    cpf: "988.770.202-10",
+    rg: "1019855",
+    estadoCivil: "Casado(a)",
+    profissao: "Empresario",
+    endereco: "Rua Capitao Pisa Flores, 236, Parque dos Ipes, Pimenta Bueno/RO, CEP 76970-000",
+    empresa: "WAM",
+    razaoSocial: "NG20 EMPREENDIMENTOS IMOBILIARIOS S/A",
+    cnpj: "19.829.219/0001-26",
+    empreendimento: "PRAIAS DO LAGO ECO RESORT",
+    bloco: "Bloco I",
+    apartamento: "006",
+    andar: "",
+    cota: "06",
+    fracao: "3/52",
+    localizacao: "Caldas Novas/GO",
+    valorTotal: "R$ 46.446,75",
+    valorPago: "R$ 5.480,00",
+    formaPagamentoEntrada: "Intermediacao R$ 5.280,00 em 6x R$ 880,00 no cartao de credito CIELO. Cota: 4x R$ 50,00 boleto (15/08 a 15/11/2026, todas vencidas e presumivelmente pagas = R$ 200,00) + 88x R$ 525,53 boleto a partir de 15/12/2026 (primeira venceu ontem, restante nao venceu).",
+    formaReembolso: "Estorno Cartao",
+    dataAssinatura: "2026-07-21",
+    telefone: "(69) 99970-8574",
+    email: "DAYPB_@HOTMAIL.COM",
+    conjuge: {},
+    pix: "",
+    valorReembolso: "",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "Contrato WAM, Praias do Lago Eco Resort, Bloco I, apto 006, Cota 06, 3 semanas de uso por ano. Vendedora: NG20 Empreendimentos Imobiliarios S/A, CNPJ 19.829.219/0001-26. Intermediadora: WAM Comercializacao S.A., CNPJ 17.919.649/0001-03. Habite-se 2020001124 expedido em 20/11/2020. Matricula 29.684, Cartorio de Registro de Imoveis de Caldas Novas/GO. Gleba 03, Via Secundaria I, Fazenda Santo Antonio das Lajes, Caldas Novas/GO.\nFORA DO PRAZO DE ARREPENDIMENTO: assinado em 21/07/2026, prazo venceu em 28/07/2026. Hoje e 16/12/2026.\nVALOR PAGO: cartao R$ 5.280,00 (intermediacao, valor cheio) + 4 boletos de R$ 50,00 (cota, todos vencidos ago-nov/2026) = R$ 5.480,00. A primeira parcela de R$ 525,53 venceu em 15/12/2026 (ontem) -- status incerto, nao incluida no valorPago. Se paga, ajustar para R$ 6.005,53.\nGSign Document ID: 20GI5Z993N-PJP3TC7-N3I0MUCHBIKQI5-SEUBG. Conjuge anuente: Adesio Lessa Rodrigues, CPF 063.097.392-04. Regime separacao de bens. Inclui Passaporte Nautico Praia Clube (N 06-I006/06). Testemunhas: Leticia Santos, Alan Guilherme Guimaraes (CPF 416.740.568-77). Nascida em 22/07/1987.",
+    parcelas: [],
+    arquivos: [
+      { titulo: "Contrato", arquivo: "contratos-pdf/571--contrato.pdf" }
+    ]
   }
 ];
