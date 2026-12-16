@@ -9,12 +9,21 @@ $(document).ready(function() {
   let protocoloAtual = '';
   let logoDataUrl = '';
 
-  $('#logoUpload').on('change', function() {
-    const file = this.files[0];
-    if (!file) { logoDataUrl = ''; return; }
-    const reader = new FileReader();
-    reader.onload = function(e) { logoDataUrl = e.target.result; };
+  function lerLogo(input, cb) {
+    const file = input.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function(e) { cb(e.target.result); };
     reader.readAsDataURL(file);
+  }
+
+  $('#logoUpload').on('change', function() {
+    if (!this.files[0]) { logoDataUrl = ''; return; }
+    lerLogo(this, function(url) { logoDataUrl = url; });
+  });
+
+  $('#logoTrocar').on('change', function() {
+    lerLogo(this, function(url) { $('.comprovante__logo').attr('src', url); });
   });
 
   // Toast reutilizável (SweetAlert2)
