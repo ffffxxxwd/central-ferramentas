@@ -26328,5 +26328,53 @@ window.CLIENTES = [
     arquivos: [
       { titulo: "Contrato", arquivo: "contratos-pdf/571--contrato.pdf" }
     ]
+  },
+
+  // ── Ficha 572 ── Ediane Cristina de Lima Lisboa — Ilhas do Lago Eco Resort ──
+  {
+    id: 572,
+    nome: "Ediane Cristina de Lima Lisboa",
+    cpf: "653.255.752-87",
+    rg: "",
+    dataNascimento: "",
+    estadoCivil: "",
+    profissao: "",
+    empresa: "WAM",
+    razaoSocial: "Ilhas do Lago Incorporação SPE S.A.",
+    cnpj: "15.797.526/0001-11",
+    empreendimento: "Ilhas do Lago Eco Resort",
+    localizacao: "Caldas Novas/GO",
+    bloco: "",
+    unidade: "",
+    cota: "",
+    fracao: "1/52",
+    valorTotal: "",
+    valorPago: 55058.67,
+    entradas: [
+      { descricao: "Valor declarado pela cliente (sem comprovante)", valor: 55058.67 }
+    ],
+    formaPagamentoEntrada: "Valor declarado pela cliente: R$ 55.058,67 (sem detalhamento de forma de pagamento)",
+    formaReembolso: "Reembolso",
+    dataAssinatura: "2014-03-12",
+    telefone: "",
+    email: "herbert_cordeiro@hotmail.com",
+    endereco: "",
+    conjuge: {
+      nome: "",
+      cpf: "",
+      rg: "",
+      dataNascimento: "",
+      profissao: ""
+    },
+    dependentes: [],
+    status: "checklist",
+    prazo: "fora",
+    valorReembolso: "49552.80",
+    clausulaExtra: "",
+    assinaturaEmpresa: "",
+    referenciaValor: "",
+    observacoes: "FICHA INCOMPLETA — sem PDF de contrato, dados a partir de mensagem da cliente.\nContrato original Varandas Park em 12/03/2014, transferido para Ilhas do Lago Eco Resort em 15/05/2020.\nFORA DO PRAZO DE ARREPENDIMENTO: contrato de 2014.\nVALOR DECLARADO: R$ 55.058,67 (sem detalhamento de forma de pagamento — aguardando contrato para confirmar).\nVALOR DE REEMBOLSO: R$ 49.552,80 (90% do valor pago).\nForma de reembolso provisoria: Reembolso (sem informacao de pagamento por cartao).\nFaltam: RG, estado civil, profissao, endereco, telefone, bloco/unidade/cota, valorTotal, forma de pagamento detalhada.",
+    parcelas: [],
+    arquivos: []
   }
 ];
